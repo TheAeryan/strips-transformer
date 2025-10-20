@@ -1,0 +1,69 @@
+name: model-learning-transformers
+channels:
+  - pytorch
+  - nvidia          # needed only if keeping pytorch-cuda
+  - conda-forge
+  - defaults
+
+dependencies:
+  # Core
+  - python=3.11
+  - pip
+
+  # PyTorch (GPU). If you want CPU-only, REMOVE the next two lines
+  - pytorch=2.5.*
+  - pytorch-cuda=12.1
+
+  # Torch ecosystem
+  - torchvision
+  - torchaudio
+  - torchmetrics
+
+  # Numerics & utils
+  - numpy=2.3
+  - fsspec
+  - filelock
+  - requests
+  - urllib3
+  - charset-normalizer
+  - idna
+  - absl-py
+  - typing-extensions
+  - tqdm
+  - pyyaml
+  - setuptools
+  - wheel
+  - packaging
+  - importlib-metadata
+  - zstandard
+  - zlib
+  - xz
+  - tk
+  - yaml
+  - tzdata
+
+  # Logging / dashboards
+  - tensorboard
+  - werkzeug
+  - markdown
+  - jinja2
+  - grpcio
+  - protobuf
+
+  # Lightning
+  - lightning
+  - lightning-utilities
+
+  # Optional libs you had that are cross-platform
+  - networkx
+  - six
+
+  # From pip
+  - pip:
+      - antlr4-python3-runtime==4.7.2
+      - lifted-pddl==1.2.3
+      - multipledispatch==1.0.0
+      - pytorch-ranger==0.1.1
+      - sympy==1.13.1
+      - tarski==0.8.2
+      - torch-optimizer==0.3.0

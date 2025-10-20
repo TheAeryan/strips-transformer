@@ -1,0 +1,13 @@
+{
+  "name": "bw_2b_train_200",
+  "domain": "blocksworld",
+  "generation_mode": "random",
+  "problems": [
+    "blocksworld-2b-train-1",
+    "blocksworld-2b-train-2"
+  ],
+  "valid_traces": 40,
+  "invalid_traces": 160,
+  "length": 20,
+  "seed": 1
+}

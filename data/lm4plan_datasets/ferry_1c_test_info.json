@@ -1,0 +1,13 @@
+{
+  "name": "ferry_1c_test",
+  "domain": "ferry",
+  "generation_mode": "random",
+  "problems": [
+    "ferry-1c-test-1",
+    "ferry-1c-test-2"
+  ],
+  "valid_traces": 5000,
+  "invalid_traces": 5000,
+  "length": 50,
+  "seed": 2
+}

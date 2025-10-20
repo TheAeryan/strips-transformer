@@ -1,0 +1,20 @@
+;;; Ferry problem
+
+;;; Ferry problem with one car and two ports
+
+(define (problem ferry_0)
+(:domain ferry)
+
+(:objects c0 - car
+          p0 p1 - port)
+
+(:init
+    (in c0)
+    (at-ferry p1)
+)
+
+;;; When generating traces we don't care about the goal
+(:goal
+    (and)
+)
+)

@@ -1,0 +1,13 @@
+{
+  "name": "ferry_1c_train_100",
+  "domain": "ferry",
+  "generation_mode": "random",
+  "problems": [
+    "ferry-1c-train-1",
+    "ferry-1c-train-2"
+  ],
+  "valid_traces": 20,
+  "invalid_traces": 80,
+  "length": 20,
+  "seed": 1
+}

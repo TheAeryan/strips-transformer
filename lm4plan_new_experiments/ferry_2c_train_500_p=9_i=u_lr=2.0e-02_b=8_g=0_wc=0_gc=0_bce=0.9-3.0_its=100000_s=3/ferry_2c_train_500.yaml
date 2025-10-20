@@ -1,0 +1,2951 @@
+accuracy: 0.978
+correct:
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- false
+- false
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- false
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- false
+- true
+- true
+- true
+- false
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- false
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- false
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- false
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- false
+- true
+- true
+- true
+- true
+- true
+- true
+- false
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- true
+- false
+- true
+- true
+- true
+- true
+labels:
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 0
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+- 1
+traces:
+- [sail(2_3), sail(3_2), board(1_2), debark(1_2), board(1_2)]
+- [board(1_2), sail(2_3), sail(3_2), debark(1_2), board(0_2), sail(2_3), debark(0_3),
+  sail(3_2), sail(2_3), board(0_3), sail(3_2), sail(2_3), debark(0_3), board(0_3),
+  sail(3_2), debark(0_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), board(1_2),
+  debark(1_2), board(1_2), debark(1_2), sail(2_3)]
+- [board(1_2), sail(2_3), debark(1_3), sail(3_2), board(0_2), debark(0_2), sail(2_3),
+  sail(3_2)]
+- [board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2), debark(0_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(1_2), sail(2_3), sail(3_2),
+  sail(2_3), debark(1_3), sail(3_2), board(0_2), sail(2_3), sail(3_2), debark(0_2),
+  sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2),
+  sail(2_3)]
+- [sail(2_3), sail(3_2), board(1_2), debark(1_2), board(1_2), sail(2_3), debark(1_3),
+  board(1_3), debark(1_3), board(1_3), debark(1_3), board(1_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3)]
+- [board(1_2), debark(1_2), board(1_2), debark(1_2), sail(2_3), sail(3_2), board(1_2),
+  debark(1_2), board(1_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2),
+  debark(0_2), board(0_2), debark(0_2), sail(2_3), board(1_3), debark(1_3), board(1_3),
+  debark(1_3), sail(3_2)]
+- [board(1_2)]
+- [board(1_2), debark(1_2), sail(2_3), sail(3_2), board(1_2), sail(2_3), debark(1_3),
+  board(1_3)]
+- [board(1_2), debark(1_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2)]
+- [sail(2_3), sail(3_2), board(1_2), sail(2_3), debark(1_3), board(1_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2), board(0_2), sail(2_3),
+  debark(0_3)]
+- [board(1_2), debark(1_2), board(0_2), debark(0_2), board(1_2), debark(1_2), board(0_2),
+  debark(0_2), board(1_2), sail(2_3), debark(1_3), sail(3_2), board(0_2), debark(0_2),
+  sail(2_3), sail(3_2), sail(2_3), board(1_3), sail(3_2), debark(1_2)]
+- [board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2), sail(2_3), debark(0_3)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), board(1_2), debark(1_2)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(1_2),
+  debark(1_2), sail(2_3), sail(3_2), board(1_2), sail(2_3)]
+- [board(1_2), sail(2_3), debark(1_3), board(1_3), debark(1_3), sail(3_2), board(0_2),
+  sail(2_3), sail(3_2), debark(0_2), sail(2_3), board(1_3), sail(3_2), sail(2_3),
+  sail(3_2), debark(1_2), board(0_2), debark(0_2), board(0_2), debark(0_2)]
+- [board(0_2), debark(0_2), board(1_2), sail(2_3), sail(3_2), sail(2_3)]
+- [board(1_2), debark(1_2), board(1_2), debark(1_2), sail(2_3), sail(3_2), board(0_2),
+  debark(0_2), board(1_2), debark(1_2), board(1_2)]
+- [board(1_2), debark(1_2), board(0_2)]
+- [board(0_2), sail(2_3), debark(0_3), board(0_3), debark(0_3), sail(3_2), sail(2_3),
+  sail(3_2), board(1_2), sail(2_3), sail(3_2)]
+- [board(0_2), sail(2_3), debark(0_3), board(0_3)]
+- [board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2), debark(0_2), sail(2_3)]
+- [board(0_2), debark(0_2), board(1_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2),
+  sail(2_3)]
+- [sail(2_3), sail(3_2), board(1_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3),
+  board(1_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2), board(0_2), sail(2_3),
+  sail(3_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3), board(1_3), debark(1_3),
+  board(0_3), sail(3_2), debark(0_2)]
+- [board(1_2), debark(1_2), board(1_2), debark(1_2), sail(2_3), sail(3_2), board(0_2),
+  sail(2_3), sail(3_2), debark(0_2), board(1_2), debark(1_2), board(1_2), sail(2_3),
+  debark(1_3), sail(3_2), board(0_2), debark(0_2), board(0_2), debark(0_2), board(0_2),
+  debark(0_2), sail(2_3), board(1_3), sail(3_2), debark(1_2), sail(2_3)]
+- [board(0_2), debark(0_2), board(1_2)]
+- [board(1_2), sail(2_3), sail(3_2), debark(1_2), board(0_2), sail(2_3), debark(0_3),
+  board(0_3), debark(0_3), board(0_3), debark(0_3), sail(3_2), sail(2_3), board(0_3),
+  sail(3_2), debark(0_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), board(1_2),
+  debark(1_2), board(0_2), sail(2_3), sail(3_2)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), board(1_2), debark(1_2), sail(2_3),
+  sail(3_2), board(1_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2),
+  sail(2_3), board(1_3), sail(3_2), sail(2_3)]
+- [sail(2_3)]
+- [board(1_2), debark(1_2), board(0_2), sail(2_3), debark(0_3), board(0_3), debark(0_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(0_3), debark(0_3), board(0_3),
+  sail(3_2), debark(0_2), board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2),
+  sail(2_3), sail(3_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3), sail(3_2), board(1_2),
+  debark(1_2)]
+- [board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2), sail(2_3), sail(3_2),
+  sail(2_3), debark(0_3), sail(3_2), board(1_2), debark(1_2), sail(2_3), board(0_3),
+  debark(0_3), sail(3_2), sail(2_3), board(0_3), debark(0_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), board(0_3), debark(0_3), board(0_3), sail(3_2), debark(0_2),
+  board(1_2), debark(1_2)]
+- [board(1_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3), board(1_3), sail(3_2),
+  debark(1_2), board(0_2), sail(2_3), sail(3_2), debark(0_2), sail(2_3), sail(3_2),
+  board(1_2), debark(1_2), board(1_2), debark(1_2), board(0_2), sail(2_3), debark(0_3),
+  board(0_3), debark(0_3), sail(3_2), board(1_2), debark(1_2)]
+- [board(0_2), debark(0_2), board(1_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3),
+  sail(3_2), sail(2_3), sail(3_2)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  board(0_3), debark(0_3), board(0_3), sail(3_2), debark(0_2), board(0_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3), board(0_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2)]
+- [board(1_2), sail(2_3), debark(1_3), board(1_3), sail(3_2), debark(1_2), board(1_2),
+  sail(2_3), sail(3_2), debark(1_2), board(1_2), debark(1_2), board(1_2), debark(1_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(1_2), sail(2_3), debark(1_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(1_2), debark(1_2),
+  sail(2_3), sail(3_2), board(1_2), debark(1_2), board(0_2), debark(0_2), board(1_2),
+  sail(2_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), sail(3_2), sail(2_3),
+  debark(0_3), sail(3_2), board(1_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3),
+  board(0_3), sail(3_2), debark(0_2), sail(2_3), board(1_3), debark(1_3), board(1_3),
+  debark(1_3), sail(3_2), sail(2_3), sail(3_2)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2)]
+- [sail(2_3), sail(3_2), board(1_2), debark(1_2), board(0_2), sail(2_3), sail(3_2),
+  sail(2_3), debark(0_3), sail(3_2), sail(2_3), board(0_3), sail(3_2), sail(2_3),
+  sail(3_2), debark(0_2), board(1_2), debark(1_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), board(1_2)]
+- [board(1_2), debark(1_2), board(1_2), debark(1_2), board(0_2), debark(0_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(1_2), debark(1_2),
+  board(0_2), debark(0_2), sail(2_3), sail(3_2), board(1_2), sail(2_3), sail(3_2),
+  debark(1_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2), debark(0_2),
+  board(0_2), sail(2_3)]
+- [board(1_2), debark(1_2), board(0_2), debark(0_2), board(0_2), debark(0_2), board(0_2),
+  debark(0_2), board(1_2), sail(2_3), sail(3_2)]
+- [board(1_2), debark(1_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), board(1_2),
+  debark(1_2), board(1_2), sail(2_3), sail(3_2), debark(1_2), board(0_2), debark(0_2),
+  board(1_2), sail(2_3), sail(3_2), debark(1_2), board(1_2), sail(2_3), sail(3_2),
+  sail(2_3)]
+- [board(0_2), debark(0_2), board(0_2), debark(0_2), board(0_2), debark(0_2), board(1_2),
+  sail(2_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2), board(0_2), debark(0_2),
+  board(0_2), debark(0_2), sail(2_3), board(1_3), debark(1_3)]
+- [board(1_2), sail(2_3), debark(1_3), board(1_3), sail(3_2), sail(2_3), debark(1_3),
+  board(1_3), debark(1_3), board(1_3), debark(1_3), sail(3_2), board(0_2), sail(2_3),
+  debark(0_3), board(0_3), debark(0_3), board(1_3), debark(1_3)]
+- [board(1_2), debark(1_2), sail(2_3), sail(3_2), board(1_2), sail(2_3), sail(3_2),
+  sail(2_3), debark(1_3), board(1_3), debark(1_3), board(1_3), sail(3_2), sail(2_3),
+  debark(1_3), sail(3_2), sail(2_3), board(1_3), sail(3_2), debark(1_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2)]
+- [board(0_2), debark(0_2), board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3),
+  board(0_3), debark(0_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  board(0_3), debark(0_3), sail(3_2), board(1_2), sail(2_3), sail(3_2), debark(1_2),
+  sail(2_3), board(0_3), sail(3_2), sail(2_3), debark(0_3), sail(3_2), board(1_2),
+  sail(2_3), debark(1_3), sail(3_2), sail(2_3), board(1_3), debark(1_3), board(1_3),
+  sail(3_2), debark(1_2)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), debark(0_3), board(0_3), sail(3_2), debark(0_2),
+  board(1_2), debark(1_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3),
+  sail(3_2), sail(2_3), board(0_3), debark(0_3), board(0_3), sail(3_2), sail(2_3)]
+- [board(1_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(1_2), sail(2_3),
+  sail(3_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3), sail(3_2)]
+- [board(1_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3), board(1_3), debark(1_3),
+  board(1_3), sail(3_2)]
+- [board(1_2), debark(1_2), sail(2_3), sail(3_2), board(1_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), debark(1_3), board(1_3), debark(1_3), sail(3_2),
+  board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3)]
+- [sail(2_3), board(1_3), sail(3_2), debark(1_2), board(1_2), debark(1_2), sail(2_3),
+  sail(3_2), board(1_2), sail(2_3), debark(1_3), sail(3_2)]
+- [board(0_2), debark(0_2), sail(2_3), board(1_3), sail(3_2)]
+- [board(0_2), sail(2_3), debark(0_3), board(1_3), sail(3_2), sail(2_3), debark(1_3),
+  board(0_3), debark(0_3), board(1_3), sail(3_2), sail(2_3), sail(3_2), debark(1_2),
+  sail(2_3), sail(3_2), sail(2_3), board(0_3), debark(0_3), sail(3_2), board(1_2),
+  sail(2_3), debark(1_3), board(0_3), sail(3_2), sail(2_3), debark(0_3), sail(3_2),
+  sail(2_3)]
+- [board(0_2), debark(0_2), sail(2_3), board(1_3), debark(1_3), sail(3_2), board(0_2),
+  debark(0_2), sail(2_3), board(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), debark(1_3), board(1_3), debark(1_3), board(1_3), sail(3_2),
+  debark(1_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), sail(2_3)]
+- [sail(2_3), board(1_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3)]
+- [sail(2_3), board(1_3), debark(1_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  board(1_3), debark(1_3), board(0_3)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3),
+  board(1_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), board(0_3), debark(0_3), board(0_3), debark(0_3),
+  board(0_3), debark(0_3), sail(3_2), sail(2_3), board(0_3), debark(0_3), board(1_3),
+  sail(3_2), sail(2_3)]
+- [sail(2_3), board(1_3), debark(1_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  board(1_3), sail(3_2), sail(2_3), debark(1_3), board(0_3), debark(0_3), board(0_3),
+  sail(3_2), debark(0_2), board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3),
+  board(1_3), sail(3_2)]
+- [sail(2_3), board(1_3), sail(3_2), debark(1_2), board(0_2), sail(2_3), debark(0_3),
+  board(0_3), sail(3_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), board(0_3),
+  sail(3_2), sail(2_3), sail(3_2), debark(0_2), board(0_2), debark(0_2), board(1_2),
+  debark(1_2), sail(2_3)]
+- [board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3), board(1_3), debark(1_3),
+  board(1_3), sail(3_2), debark(1_2), board(1_2), debark(1_2), board(0_2), sail(2_3),
+  debark(0_3), sail(3_2), sail(2_3), board(0_3), sail(3_2), debark(0_2), board(1_2),
+  debark(1_2), board(1_2), debark(1_2), board(0_2), sail(2_3), sail(3_2), debark(0_2)]
+- [sail(2_3), sail(3_2)]
+- [board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2), board(0_2),
+  sail(2_3), debark(0_3), sail(3_2), sail(2_3), board(0_3), sail(3_2), debark(0_2),
+  sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3),
+  board(1_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), sail(2_3), board(1_3),
+  debark(1_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), board(0_3), debark(0_3),
+  board(0_3), sail(3_2), debark(0_2)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2), sail(2_3), sail(3_2),
+  debark(0_2), board(0_2), debark(0_2), sail(2_3)]
+- [board(0_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3), board(0_3), sail(3_2),
+  debark(0_2), board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3), board(1_3),
+  sail(3_2), sail(2_3), sail(3_2), debark(1_2), board(0_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(3_2)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), board(1_3), sail(3_2),
+  sail(2_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(1_3),
+  debark(1_3), board(1_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2), board(0_2),
+  debark(0_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3), board(0_3),
+  sail(3_2), debark(0_2)]
+- [sail(2_3), board(1_3), sail(3_2), sail(2_3), debark(1_3), board(1_3), sail(3_2),
+  debark(1_2), board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3), board(0_3),
+  sail(3_2), debark(0_2), sail(2_3), sail(3_2), board(1_2), sail(2_3), debark(1_3),
+  sail(3_2), sail(2_3), board(1_3)]
+- [sail(2_3), board(1_3), sail(3_2), sail(2_3), sail(3_2), debark(1_2), board(0_2),
+  debark(0_2), board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2), sail(2_3),
+  debark(0_3), board(0_3), sail(3_2), debark(0_2), board(1_2), sail(2_3), debark(1_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(0_2),
+  board(0_2)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2),
+  sail(2_3), debark(0_3), board(0_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3)]
+- [sail(2_3), board(1_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2),
+  sail(2_3), board(1_3), sail(3_2), debark(1_2), board(0_2), sail(2_3), debark(0_3),
+  sail(3_2), board(1_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(1_2),
+  board(1_2), sail(2_3)]
+- [board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2), sail(2_3),
+  sail(3_2), sail(2_3), board(1_3), sail(3_2), debark(1_2), board(0_2)]
+- [sail(2_3), board(1_3), debark(1_3), sail(3_2), board(0_2), sail(2_3), sail(3_2),
+  debark(0_2), sail(2_3), board(1_3), debark(1_3), board(1_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), debark(1_2), board(1_2), debark(1_2), board(0_2),
+  debark(0_2), sail(2_3), sail(3_2), board(1_2)]
+- [sail(2_3), board(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  debark(1_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), board(0_3), sail(3_2), sail(2_3), debark(0_3), board(1_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), board(1_3), sail(3_2),
+  debark(1_2), board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2), debark(0_2),
+  board(1_2), sail(2_3), debark(1_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), sail(2_3), board(1_3),
+  sail(3_2), debark(1_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(1_2),
+  debark(1_2)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2), sail(2_3),
+  debark(0_3), sail(3_2), sail(2_3), board(1_3), debark(1_3), board(1_3), debark(1_3),
+  board(0_3), debark(0_3), sail(3_2), sail(2_3), board(0_3), debark(0_3), sail(3_2),
+  sail(2_3), board(0_3)]
+- [sail(2_3), sail(3_2), sail(2_3), board(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2), board(0_2),
+  sail(2_3), sail(3_2), debark(0_2), sail(2_3), board(1_3), debark(1_3), board(1_3),
+  debark(1_3)]
+- [board(0_2), sail(2_3), sail(3_2)]
+- [board(0_2), sail(2_3), sail(3_2), debark(0_2), sail(2_3), board(1_3), debark(1_3),
+  board(1_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), sail(2_3),
+  debark(0_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(0_3), debark(0_3)]
+- [board(0_2), debark(0_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2),
+  sail(2_3), debark(0_3), board(1_3), debark(1_3), sail(3_2), sail(2_3), board(1_3),
+  debark(1_3), sail(3_2), sail(2_3), board(0_3), debark(0_3), board(1_3), sail(3_2),
+  debark(1_2), sail(2_3), sail(3_2), sail(2_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), sail(2_3), sail(3_2),
+  board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), board(0_3), debark(0_3), board(0_3), sail(3_2), debark(0_2),
+  board(0_2), sail(2_3)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), debark(0_2), board(0_2), sail(2_3), sail(3_2), debark(0_2),
+  board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), board(1_3), debark(1_3),
+  board(1_3), sail(3_2), debark(1_2), sail(2_3), sail(3_2)]
+- [board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2), debark(0_2), sail(2_3),
+  board(1_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2),
+  board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3),
+  board(0_3), debark(0_3)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2), debark(0_2), board(0_2),
+  debark(0_2), board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2), sail(2_3),
+  debark(0_3), board(1_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3),
+  board(0_3), debark(0_3), board(1_3), sail(3_2), debark(1_2), sail(2_3), board(0_3),
+  sail(3_2)]
+- [board(0_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3), board(0_3), debark(0_3),
+  board(1_3), debark(1_3), board(0_3), sail(3_2), debark(0_2), board(0_2), debark(0_2),
+  board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2), sail(2_3), sail(3_2),
+  sail(2_3), debark(0_3), board(0_3), debark(0_3), board(1_3), debark(1_3), board(1_3)]
+- [sail(2_3), board(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3)]
+- [board(0_2), debark(0_2), board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3),
+  sail(3_2), board(0_2), debark(0_2), sail(2_3), board(1_3), sail(3_2), sail(2_3),
+  debark(1_3), board(1_3), sail(3_2), debark(1_2), board(1_2), debark(1_2), board(0_2)]
+- [board(0_2), sail(2_3), debark(0_3), board(1_3), debark(1_3), sail(3_2), sail(2_3),
+  board(1_3), sail(3_2), sail(2_3), sail(3_2), debark(1_2), board(1_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), debark(1_2), sail(2_3), board(0_3), sail(3_2),
+  sail(2_3), debark(0_3), board(0_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), board(1_3), debark(1_3),
+  sail(3_2), board(0_2), sail(2_3), sail(3_2), debark(0_2), sail(2_3), sail(3_2),
+  board(0_2), sail(2_3), debark(0_3), board(1_3), debark(1_3), board(1_3), sail(3_2),
+  debark(1_2)]
+- [board(0_2), sail(2_3), debark(0_3), board(1_3), debark(1_3), sail(3_2), sail(2_3),
+  board(1_3), debark(1_3), board(1_3), debark(1_3), board(1_3), sail(3_2), sail(2_3),
+  debark(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(0_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2)]
+- [sail(2_3), board(1_3), sail(3_2), sail(2_3), debark(1_3), board(1_3), sail(3_2),
+  debark(1_2), board(1_2), debark(1_2), sail(2_3), sail(3_2), board(1_2), debark(1_2),
+  board(1_2), debark(1_2), sail(2_3), sail(3_2)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(1_3), sail(3_2), debark(1_2),
+  board(0_2)]
+- [sail(2_3), board(1_3), debark(1_3), board(1_3), debark(1_3), sail(3_2), board(0_2),
+  debark(0_2), board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3), sail(3_2),
+  sail(2_3), board(1_3), sail(3_2), debark(1_2), sail(2_3), sail(3_2), board(1_2),
+  debark(1_2), sail(2_3)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), sail(3_2), sail(2_3)]
+- [sail(2_3), board(1_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2), board(0_2),
+  sail(2_3), sail(3_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2),
+  debark(0_2), board(0_2), debark(0_2), board(0_2), sail(2_3), sail(3_2), debark(0_2),
+  board(0_2), sail(2_3), sail(3_2), sail(2_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), board(1_3), debark(1_3), board(1_3), sail(3_2), sail(2_3),
+  debark(1_3), sail(3_2), board(0_2), debark(0_2), sail(2_3), board(1_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(1_2), board(1_2), debark(1_2)]
+- [board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  board(0_3), debark(0_3), board(1_3), debark(1_3), board(1_3), debark(1_3), board(0_3),
+  debark(0_3), board(1_3), debark(1_3), board(0_3), sail(3_2), debark(0_2), board(0_2),
+  debark(0_2), sail(2_3), board(1_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(0_3), debark(0_3), sail(3_2),
+  sail(2_3), board(0_3), sail(3_2), debark(0_2), board(0_2), sail(2_3), sail(3_2),
+  debark(0_2), sail(2_3), sail(3_2)]
+- [board(0_2), sail(2_3), sail(3_2), debark(0_2), sail(2_3), sail(3_2), board(0_2),
+  debark(0_2), sail(2_3), board(1_3), sail(3_2), debark(1_2)]
+- [board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3),
+  board(1_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(0_2)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2),
+  debark(0_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3),
+  board(0_3), sail(3_2), debark(0_2), debark(0_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(1_2), debark(1_2), board(1_2),
+  sail(2_3), debark(1_3), board(1_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2),
+  sail(2_3), board(0_2)]
+- [board(1_2), debark(1_2), board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(2_3)]
+- [board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2), debark(0_2), board(1_2),
+  debark(1_2), board(1_2), sail(2_3), debark(1_2)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), debark(1_2)]
+- [board(1_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3),
+  board(1_3), sail(3_2), debark(1_2), board(0_2), debark(0_2), board(1_2), sail(2_3),
+  debark(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), debark(0_2)]
+- [board(1_2), sail(2_3), sail(3_2), debark(1_2), board(0_2), debark(0_2), board(0_2),
+  debark(0_2), board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), sail(3_2),
+  board(1_2), sail(2_3), debark(1_3), board(0_3), debark(0_3), board(1_3), debark(1_3),
+  sail(3_2), sail(2_3), debark(1_2)]
+- [board(1_2), debark(1_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), board(1_2), sail(2_3), debark(1_3), sail(3_2), board(0_2), debark(0_2),
+  board(1_2)]
+- [board(1_2), debark(1_2), sail(2_3), sail(3_2), board(1_2), sail(2_3), sail(3_2),
+  debark(1_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), board(1_2), debark(1_2),
+  board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2), sail(2_3),
+  sail(3_2), board(1_2), debark(1_2), board(0_2), sail(2_3), sail(3_2), debark(0_2),
+  debark(1_2)]
+- [board(1_2), sail(2_3), debark(1_3), board(1_3), sail(3_2), sail(2_3), debark(1_3),
+  sail(3_2), board(0_2), debark(0_2), sail(2_3), board(1_3), sail(3_2), debark(1_2),
+  sail(2_3), sail(3_2), board(1_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2)]
+- [board(0_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3), sail(3_2), board(1_2),
+  debark(1_2), sail(2_3), board(0_3), debark(0_3), sail(3_2), board(1_2), debark(1_2),
+  sail(2_3), sail(3_2), sail(3_2)]
+- [board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), board(0_3), debark(0_3),
+  board(0_3), debark(0_3), board(0_3), debark(0_3), debark(1_2)]
+- [sail(2_3), sail(3_2), board(1_2), sail(2_3), debark(1_3), board(1_3), sail(3_2),
+  debark(1_2), board(0_2), debark(0_2), board(1_2), sail(2_3), sail(3_2), sail(2_3),
+  debark(1_3), board(1_3), sail(3_2), sail(2_3), debark(1_3), board(0_2)]
+- [board(0_2), debark(0_2), board(1_2), debark(1_2), board(0_2), debark(0_2), board(1_2),
+  sail(2_3), debark(1_3), debark(0_2)]
+- [board(0_2), sail(2_3), debark(0_3), board(0_3), debark(0_3), sail(3_2), sail(2_3),
+  board(0_3), debark(0_3), sail(3_2), sail(2_3), board(0_3), sail(3_2), debark(0_2),
+  board(1_2), debark(1_2), sail(2_3), debark(0_3)]
+- [board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2), board(0_3)]
+- [board(1_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  board(1_2)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  sail(3_2), sail(2_3), board(0_3), debark(0_3), board(0_3), debark(0_3), sail(2_3)]
+- [board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2), board(0_2),
+  sail(2_3), sail(3_2), sail(2_3), debark(0_3), board(0_3), sail(3_2), sail(2_3),
+  debark(0_3), board(0_3), debark(0_3), sail(3_2), board(1_2), sail(2_3), debark(1_3),
+  board(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3),
+  board(0_2)]
+- [board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(1_2), debark(1_2),
+  sail(2_3), sail(3_2), board(0_3)]
+- [board(1_2), debark(1_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), board(1_2),
+  sail(2_3), sail(3_2), debark(1_2), sail(2_3), sail(3_2), board(1_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(1_3)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2),
+  sail(2_3), debark(0_3), board(0_3), sail(3_2), debark(0_2), board(1_2), debark(1_2),
+  board(1_2), debark(1_2), board(0_2), debark(0_2), board(1_2), sail(2_3), debark(1_3),
+  sail(2_3)]
+- [board(1_2), sail(2_3), sail(3_2), debark(1_2), board(1_2), sail(2_3), sail(3_2),
+  debark(1_2), sail(2_3), sail(3_2), board(1_2), debark(1_2), board(0_2), debark(0_2),
+  board(1_2), sail(2_3), debark(1_3), board(1_3), debark(1_3), board(1_3), sail(3_2),
+  sail(2_3), sail(3_2), debark(1_2), board(1_3)]
+- [board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3), board(0_3), sail(3_2),
+  debark(0_2), sail(2_3), sail(3_2), board(1_2), debark(1_2), sail(2_3), sail(3_2),
+  board(1_2), debark(1_2), board(0_2), board(1_2)]
+- [board(1_2), debark(1_2), sail(2_3), sail(3_2), board(1_2), debark(1_2), board(0_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), sail(3_2), debark(0_2),
+  sail(2_3), sail(3_2), board(1_2), debark(1_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), board(0_2), board(1_3)]
+- [board(0_2), debark(0_2), board(1_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3),
+  board(1_3), sail(3_2), sail(2_3), sail(3_2), debark(1_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3),
+  sail(3_2), sail(2_3), board(0_3), debark(0_3), debark(1_2)]
+- [board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  debark(0_3), board(0_3), debark(0_3), debark(0_2)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), debark(1_3)]
+- [sail(2_3), sail(3_2), board(1_2), debark(1_2), board(0_2), board(0_3)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), sail(3_2), board(1_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  sail(3_2), board(1_2), sail(2_3), sail(3_2), debark(1_2), board(1_2), sail(2_3),
+  debark(1_3), board(1_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3),
+  board(0_3), sail(2_3)]
+- [board(1_2), board(0_2)]
+- [board(1_2), sail(2_3), sail(3_2), debark(1_2), board(0_2), sail(2_3), debark(0_3),
+  board(0_3), debark(0_3), board(0_3), sail(3_2), debark(0_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), board(0_2), debark(0_2), board(1_2), debark(1_2), sail(3_2)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), sail(2_3),
+  sail(3_2), debark(0_2), board(1_2), debark(1_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), board(1_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3),
+  debark(1_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), board(1_2), debark(1_2), board(1_2),
+  debark(1_2), board(1_2), sail(2_3), debark(1_3), board(1_3), debark(1_3), board(1_3),
+  sail(3_2), sail(2_3), debark(1_3), board(1_3), debark(1_3), sail(3_2), sail(2_3),
+  board(1_3), debark(1_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), debark(0_3)]
+- [sail(2_3), sail(3_2), board(1_3)]
+- [board(1_2), sail(2_3), debark(1_3), board(1_3), sail(3_2), debark(1_2), board(1_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2), board(0_2),
+  sail(2_3), sail(3_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3), board(0_3),
+  sail(3_2), sail(2_3), sail(3_2), debark(0_2), board(0_2), debark(0_2), board(0_3)]
+- [board(1_2), sail(2_3), sail(3_2), debark(1_2), sail(3_2)]
+- [sail(2_3), sail(3_2), board(1_2), debark(1_2), sail(2_3), sail(3_2), board(1_2),
+  debark(1_2), board(0_2), sail(2_3), sail(3_2), debark(0_2), board(1_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(1_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), debark(1_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2),
+  board(1_2), sail(2_3), sail(3_2), debark(1_2), board(0_2), debark(0_2), board(1_2),
+  sail(2_3), debark(1_3), board(1_3), sail(3_2), sail(2_3), debark(1_3), board(1_2)]
+- [board(1_2), sail(2_3), debark(1_3), sail(3_2), sail(3_2)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), board(1_2), sail(2_3), debark(1_3),
+  board(1_3), sail(3_2), sail(2_3), debark(1_3), board(1_3), sail(3_2), sail(2_3),
+  debark(1_3), board(1_3), sail(3_2), debark(1_2), board(0_2), debark(0_2), board(0_2),
+  debark(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(1_2), debark(1_2),
+  sail(3_2)]
+- [board(1_2), sail(2_3), board(1_2)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3),
+  board(0_3), sail(3_2), debark(0_2), board(0_2), debark(0_2), board(0_2), debark(0_2),
+  board(0_2), debark(0_2), board(0_2), sail(2_3), sail(3_2), debark(0_2), debark(0_3)]
+- [board(1_2), sail(2_3), sail(3_2), debark(1_2), board(0_2), debark(0_2), board(0_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2), board(1_2), debark(1_2),
+  board(0_2), sail(2_3), sail(3_2), debark(1_2)]
+- [sail(2_3), sail(3_2), board(0_2), debark(1_3)]
+- [board(1_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(1_3), debark(1_3), sail(3_2),
+  sail(2_3), sail(3_2), board(0_2), sail(3_2)]
+- [sail(2_3), sail(3_2), board(1_2), debark(1_2), board(1_2), sail(2_3), debark(1_3),
+  sail(2_3)]
+- [board(1_2), debark(1_2), board(1_2), debark(1_2), debark(1_3)]
+- [board(0_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3), board(0_3), debark(0_3),
+  sail(3_2), board(1_2), debark(1_2), board(1_2), sail(2_3), sail(3_2), debark(0_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), board(1_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(2_3)]
+- [board(0_2), debark(0_2), board(1_2), debark(1_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), sail(3_2), debark(0_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), sail(2_3),
+  sail(3_2), sail(2_3), debark(0_3), board(0_3), board(0_2)]
+- [board(1_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3),
+  sail(3_2), board(0_2), sail(2_3), debark(0_3), sail(3_2), debark(1_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(1_3)]
+- [board(0_2), debark(0_2), board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3),
+  board(0_3), debark(0_3), board(0_3), debark(0_3), sail(3_2), debark(1_3)]
+- [board(0_2), debark(0_2), board(0_2), debark(0_2), board(0_2), sail(2_3), sail(3_2),
+  debark(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(1_2), debark(1_2),
+  board(1_2), sail(2_3), sail(3_2), debark(1_2), board(0_2), debark(0_2), board(1_2),
+  debark(1_2), board(0_2), sail(3_2)]
+- [board(1_2), sail(2_3), board(1_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), board(1_3)]
+- [board(0_2), debark(0_2), board(1_2), debark(1_2), board(0_2), sail(2_3), debark(0_3),
+  board(0_2)]
+- [board(1_2), debark(1_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), board(1_2),
+  debark(1_2), sail(2_3), sail(3_2), board(1_2), debark(1_2), board(0_2), debark(0_2),
+  board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2),
+  debark(0_2), board(1_2), sail(2_3), sail(3_2), debark(1_2), sail(2_3), board(0_2)]
+- [board(1_2), debark(1_2), board(1_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2),
+  sail(2_3), debark(1_3), sail(3_2), board(0_2), sail(2_3), sail(3_2), debark(0_2),
+  board(0_2), debark(0_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), debark(1_2)]
+- [board(1_2), sail(2_3), sail(3_2), debark(1_2), board(1_2), debark(1_2), board(1_2),
+  debark(1_2), board(1_2), debark(1_2), sail(2_3), sail(3_2), board(1_3)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3),
+  sail(3_2), sail(2_3), board(0_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2),
+  board(1_2), board(1_2)]
+- [board(1_2), sail(2_3), debark(1_3), board(1_3), sail(3_2), debark(1_2), sail(2_3),
+  sail(3_2), board(1_2), debark(1_2), board(0_2), debark(0_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(3_2)]
+- [sail(2_3), sail(3_2), board(1_2), debark(1_2), board(0_2), sail(2_3), debark(0_3),
+  sail(3_2), board(1_2), debark(1_2), board(1_2), sail(2_3), sail(3_2), sail(2_3),
+  debark(1_3), board(1_3), debark(1_3), board(0_3), sail(3_2), debark(0_2), board(0_2),
+  debark(0_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2), debark(0_2),
+  debark(0_2)]
+- [board(1_2), sail(2_3), sail(3_2), debark(0_3)]
+- [board(1_2), debark(1_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  sail(3_2), board(1_2), debark(1_2), board(1_2), debark(1_2), board(1_2), debark(1_2),
+  board(1_2), sail(2_3), sail(3_2), board(1_2)]
+- [board(1_2), debark(1_2), debark(1_2)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), sail(3_2), board(1_2),
+  debark(1_2), board(1_2), sail(2_3), sail(3_2), debark(1_2), board(1_2), sail(2_3),
+  sail(3_2), sail(2_3), debark(1_3), board(1_3), debark(1_3), sail(3_2), sail(2_3),
+  sail(3_2), debark(0_2)]
+- [board(1_2), debark(1_2), board(1_2), sail(2_3), sail(3_2), debark(1_2), board(1_2),
+  debark(1_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), board(1_2), debark(1_2),
+  board(1_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(0_2)]
+- [board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2), sail(2_3), debark(0_3),
+  sail(3_2), sail(2_3), sail(3_2), debark(0_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(1_2), debark(1_2), board(1_2),
+  debark(1_2), board(1_2), sail(2_3), debark(0_2)]
+- [sail(2_3), sail(3_2), board(1_2), sail(2_3), debark(1_3), sail(3_2), board(0_2),
+  debark(0_2), board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3), sail(3_2),
+  sail(2_3), board(1_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3),
+  board(1_3), sail(3_2), debark(1_2), sail(3_2)]
+- [board(1_2), sail(2_3), sail(3_2), debark(1_2), sail(2_3), sail(3_2), board(0_2),
+  sail(2_3), sail(3_2), debark(0_2), board(0_2), debark(0_2), board(1_2), debark(1_2),
+  board(1_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3), board(1_3), debark(1_3),
+  board(1_3), sail(3_2), debark(1_2), debark(1_2)]
+- [board(1_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3), board(1_3), debark(1_3),
+  debark(0_2)]
+- [board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3), debark(0_3)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), sail(3_2), board(1_2),
+  debark(1_2), sail(2_3), board(0_3), sail(3_2), sail(2_3), debark(0_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(2_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  debark(0_3)]
+- [board(0_2), sail(2_3), sail(3_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), board(1_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3), sail(2_3)]
+- [board(1_2), debark(1_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), board(1_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2),
+  board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(0_3)]
+- [board(1_2), sail(2_3), sail(3_2), debark(1_2), board(1_2), debark(1_2), debark(0_3)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), board(1_2), board(1_2)]
+- [sail(2_3), sail(3_2), board(1_2), debark(1_2), debark(1_2)]
+- [board(1_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3), debark(1_2)]
+- [sail(2_3), sail(3_2), board(1_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(1_2),
+  board(0_2), sail(2_3), debark(0_3), sail(3_2), board(1_2), sail(2_3), debark(1_3),
+  sail(3_2), board(0_3)]
+- [board(1_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), debark(1_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), board(0_2), sail(2_3), board(0_2)]
+- [board(1_2), debark(1_2), board(1_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3),
+  sail(3_2), board(0_2), sail(2_3), sail(3_2), debark(1_3)]
+- [board(0_2), debark(0_2), board(1_2), sail(2_3), debark(1_3), board(1_3), debark(1_3),
+  sail(3_2), sail(2_3), board(1_3), sail(3_2), debark(1_2), board(1_2), debark(1_2),
+  board(1_2), debark(1_2), board(1_2), debark(1_2), board(0_2), debark(0_2), board(1_2),
+  debark(1_2), debark(0_3)]
+- [board(1_2), sail(2_3), debark(1_3), board(1_3), debark(1_3), board(1_3), debark(1_3),
+  board(1_3), debark(1_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), board(1_3),
+  debark(0_3)]
+- [board(0_2), debark(0_2), board(1_2), debark(1_2), board(0_2), debark(0_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2), sail(2_3),
+  debark(0_3), board(0_3), sail(3_2), debark(0_2), board(1_2), sail(2_3), board(0_3)]
+- [board(1_2), debark(1_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2),
+  debark(0_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), board(0_2)]
+- [board(0_2), debark(0_2), board(1_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3),
+  sail(3_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2),
+  sail(2_3), debark(0_3), board(0_3), debark(0_3), board(0_3), debark(0_3), board(0_3),
+  debark(0_3), board(0_3), sail(3_2), sail(2_3), sail(2_3)]
+- [board(0_2), debark(0_2), board(0_2), debark(0_2), board(0_2), sail(2_3), sail(3_2),
+  sail(2_3), debark(0_3), board(0_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2),
+  sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), debark(0_2)]
+- [board(0_2), debark(0_2), board(1_2), debark(1_2), debark(0_2)]
+- [board(0_2), debark(0_2), board(1_2), debark(1_2), board(1_2), debark(1_2), board(1_2),
+  debark(1_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), board(0_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(0_3)]
+- [board(1_2), sail(2_3), sail(3_2), debark(1_2), board(0_2), debark(0_2), sail(2_3),
+  sail(3_2), board(0_2), debark(0_2), board(1_2), debark(1_2), board(0_2), board(0_3)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2),
+  sail(2_3), debark(0_3), sail(3_2), sail(2_3), sail(3_2), board(1_2), debark(1_2),
+  sail(2_3), sail(3_2), sail(2_3), board(0_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  debark(0_3), debark(0_2)]
+- [board(0_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), board(1_2), sail(2_3), debark(1_3), board(0_3),
+  debark(0_3), board(1_3), debark(1_3), sail(2_3)]
+- [board(1_2), sail(2_3), sail(3_2), debark(1_2), board(0_2), debark(0_2), board(1_2),
+  debark(1_2), board(1_2), sail(2_3), sail(3_2), sail(2_3), board(1_2)]
+- [board(0_2), debark(0_2), board(1_2), debark(1_2), board(1_2), sail(2_3), debark(1_3),
+  sail(3_2), board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2), sail(2_3),
+  debark(0_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(0_3),
+  debark(0_3), board(0_2)]
+- [board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), board(0_3), debark(0_3),
+  board(0_3), debark(0_3), board(0_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2),
+  board(1_2), debark(1_2), board(0_2), sail(2_3), debark(0_3), board(0_3), debark(1_3)]
+- [board(1_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3), board(1_3), debark(1_3),
+  board(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3), board(1_3),
+  debark(1_3), board(1_3), debark(1_3), sail(3_2), board(0_2), sail(2_3), debark(1_2)]
+- [board(0_2), debark(0_2), board(1_2), debark(1_2), sail(2_3), sail(3_2), board(0_2),
+  sail(2_3), debark(0_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(0_3),
+  debark(0_3), sail(3_2), board(1_2), sail(2_3), sail(3_2), debark(1_2), board(1_2),
+  debark(1_2), sail(2_3), board(0_3), sail(3_2), sail(2_3), debark(0_3), debark(1_2)]
+- [board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(3_2)]
+- [board(0_2), sail(2_3), debark(0_3), sail(3_2), board(1_2), debark(1_2), sail(2_3),
+  sail(3_2), sail(2_3), board(0_3), debark(0_3), sail(3_2), sail(2_3), sail(3_2),
+  sail(2_3), board(0_3), sail(3_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), board(1_2), sail(3_2)]
+- [board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2), sail(2_3), debark(0_3),
+  sail(3_2), board(1_2), debark(1_3)]
+- [board(0_2), debark(0_2), board(1_2), debark(1_2), board(1_2), debark(1_2), board(0_2),
+  debark(0_2), board(1_2), debark(1_2), board(1_2), debark(1_2), board(1_2), debark(1_2),
+  board(0_2), debark(0_2), debark(0_2)]
+- [board(1_2), sail(2_3), sail(3_2), debark(1_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), board(1_2), debark(1_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2),
+  board(1_2), debark(1_2), board(0_2), debark(0_2), board(1_2), debark(0_2)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2),
+  board(1_2), debark(1_2), board(0_2), debark(0_2), board(0_2), debark(0_2), board(1_2),
+  sail(2_3), debark(1_3), board(1_3), debark(1_3), board(1_3), sail(3_2), sail(2_3),
+  debark(1_3), board(1_3), debark(1_3), sail(3_2), board(0_2), debark(1_3)]
+- [board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3), sail(3_2), board(1_2),
+  debark(1_2), board(1_2), debark(1_2), board(1_2), sail(2_3), sail(3_2), debark(1_2),
+  board(1_2), sail(2_3), sail(3_2), debark(1_2), board(1_2), debark(1_2), board(1_2),
+  sail(2_3), debark(1_3), sail(3_2), sail(2_3), board(1_3), debark(0_2)]
+- [board(1_2), sail(2_3), debark(1_3), board(1_3), debark(1_3), sail(3_2), board(0_2),
+  debark(0_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), board(0_3)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3),
+  sail(3_2), debark(0_3)]
+- [board(0_2), debark(0_2), board(1_2), debark(1_2), sail(2_3), sail(3_2), board(0_2),
+  debark(0_2), board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), sail(3_2),
+  board(1_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3), board(1_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), debark(0_2)]
+- [board(0_2), sail(2_3), sail(3_2), board(0_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(1_2), debark(1_2),
+  board(0_2), sail(2_3), sail(3_2), debark(0_2), board(1_2), sail(2_3), debark(1_3),
+  board(1_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(0_2),
+  board(0_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3),
+  board(1_2)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3),
+  board(0_3), sail(3_2), sail(2_3), debark(0_3), board(0_3), debark(0_3), board(0_3),
+  sail(3_2), sail(2_3), debark(0_3), board(0_3), debark(0_2)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3),
+  debark(0_3)]
+- [board(1_2), debark(1_2), board(1_2), debark(1_2), board(0_2), sail(2_3), debark(0_3),
+  board(0_3), sail(3_2), sail(2_3), debark(0_3), sail(3_2), board(0_3)]
+- [sail(2_3), sail(3_2), board(1_2), sail(2_3), debark(1_3), sail(3_2), board(0_2),
+  sail(2_3), sail(3_2), debark(0_2), board(0_2), sail(2_3), sail(3_2), sail(2_3),
+  debark(0_3), board(1_3), sail(3_2), debark(1_2), sail(2_3), board(0_3), sail(3_2),
+  debark(0_3)]
+- [sail(2_3), board(0_2)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(1_3)]
+- [board(0_2), sail(2_3), debark(0_3), board(0_3), debark(0_3), board(0_3), sail(3_2),
+  debark(0_2), board(1_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3), board(1_3),
+  sail(3_2), sail(2_3), debark(1_3), board(1_3), sail(3_2), debark(1_2), board(0_2),
+  sail(2_3), board(1_3)]
+- [board(0_2), debark(0_2), board(0_2), debark(0_2), board(1_2), debark(1_2), board(0_2),
+  sail(2_3), debark(0_3), sail(3_2), board(1_2), debark(1_2), sail(2_3), board(1_2)]
+- [board(1_2), sail(2_3), debark(1_3), board(1_3), sail(3_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(1_2), board(0_2), sail(2_3),
+  sail(3_2), debark(0_2), board(1_2), debark(1_2), sail(2_3), sail(3_2), board(1_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(1_3)]
+- [board(0_2), sail(2_3), debark(0_3), sail(3_2), board(1_2), debark(1_2), sail(2_3),
+  sail(3_2), board(1_2), sail(2_3), debark(0_2)]
+- [board(0_2), debark(0_2), board(1_2), debark(1_2), board(0_2), debark(0_2), board(0_2),
+  sail(2_3), debark(0_3), board(0_3), debark(0_3), board(0_3), sail(3_2), sail(2_3),
+  debark(0_3), board(0_3), debark(0_2)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  debark(0_3), board(0_3), sail(3_2), sail(2_3), board(1_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2),
+  sail(2_3), sail(3_2), sail(2_3), debark(0_3), sail(3_2), board(1_2), debark(1_2),
+  board(0_3)]
+- [board(0_2), sail(2_3), debark(0_3), sail(3_2), board(1_2), debark(1_2), sail(2_3),
+  board(0_3), debark(0_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(0_3),
+  debark(0_3), board(0_3), sail(3_2), debark(0_2), board(1_3)]
+- [board(1_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), board(0_3), debark(0_3),
+  board(0_3), debark(0_3), board(0_3), sail(3_2), debark(0_2), sail(2_3), sail(3_2),
+  board(1_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3), debark(1_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), board(1_2), sail(2_3), debark(1_3), sail(3_2),
+  sail(2_3), debark(1_2)]
+- [sail(2_3), debark(0_2)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2),
+  board(1_2), sail(2_3), debark(1_3), board(1_3), debark(1_3), sail(3_2), sail(2_3),
+  board(1_3), sail(3_2), debark(1_2), board(0_2), sail(2_3), sail(3_2), debark(0_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(0_2)]
+- [board(1_2), sail(2_3), debark(1_3), sail(3_2), board(0_2), sail(2_3), sail(3_2),
+  debark(0_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2),
+  sail(2_3), board(1_3), sail(3_2), sail(2_3), sail(3_2), debark(1_2), board(1_2),
+  debark(1_2), board(0_2), debark(0_2), board(1_2), board(1_2)]
+- [board(0_2), debark(0_2), board(0_2), debark(0_2), board(0_2), debark(0_2), board(0_2),
+  debark(0_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), sail(3_2), debark(0_2),
+  board(1_2), board(0_3)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), sail(3_2), debark(0_2), board(1_2),
+  debark(1_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), sail(3_2),
+  board(1_2), debark(1_2), board(1_2), sail(2_3), debark(0_2)]
+- [sail(2_3), sail(3_2), board(1_2), sail(2_3), debark(1_3), board(1_3), sail(3_2),
+  debark(1_2), sail(2_3), sail(3_2), board(1_2), sail(2_3), debark(1_3), sail(3_2),
+  board(0_2), sail(2_3), debark(0_3), board(1_3), sail(3_2), board(1_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), sail(2_3),
+  sail(3_2), debark(0_2), board(1_2), debark(0_3)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3),
+  board(0_3), debark(0_3), board(0_3), debark(0_3), sail(3_2), sail(2_3), sail(3_2),
+  sail(3_2)]
+- [board(1_2), board(0_3)]
+- [board(1_2), debark(1_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2),
+  sail(2_3), sail(3_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), board(0_3),
+  board(1_3)]
+- [board(1_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3), board(1_3), debark(1_3),
+  sail(3_2), sail(2_3), debark(1_3)]
+- [board(0_2), sail(2_3), debark(0_3), board(0_3), debark(0_3), sail(3_2), board(1_2),
+  debark(1_2), sail(2_3), sail(3_2), sail(2_3), board(0_3), debark(0_3), board(0_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), debark(1_2)]
+- [sail(2_3), sail(3_2), board(1_2), sail(2_3), sail(3_2), debark(1_2), board(1_2),
+  debark(1_2), sail(2_3), sail(3_2), board(1_2), sail(2_3), debark(1_3), board(1_3),
+  debark(1_3), board(1_3), debark(1_3), sail(3_2), sail(2_3), debark(1_2)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2),
+  sail(2_3), sail(3_2), debark(0_2), board(1_2), debark(1_2), sail(2_3), sail(2_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(1_2), sail(2_3), debark(1_3),
+  debark(0_2)]
+- [sail(2_3), sail(3_2), board(1_2), debark(1_2), board(1_2), sail(2_3), sail(3_2),
+  debark(1_2), board(1_2), debark(1_2), board(1_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), debark(1_2), board(1_2), sail(2_3), sail(3_2), debark(1_2), board(1_2),
+  sail(2_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2), board(0_2), board(0_3)]
+- [board(0_2), sail(2_3), debark(0_3), sail(3_2), board(1_2), sail(2_3), debark(1_3),
+  sail(3_2), sail(2_3), board(0_3), debark(0_3), board(1_3), debark(1_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), debark(1_2)]
+- [board(0_2), sail(2_3), debark(0_3), sail(2_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(1_2),
+  sail(2_3), debark(1_3), board(1_3), debark(1_3), sail(3_2), sail(2_3), board(1_3),
+  sail(3_2), debark(0_2)]
+- [board(0_2), debark(0_2), board(1_2), sail(2_3), sail(3_2), debark(1_2), sail(2_3),
+  sail(3_2), board(1_2), sail(2_3), debark(1_3), board(1_3), sail(3_2), debark(1_2),
+  sail(3_2)]
+- [board(1_2), sail(2_3), debark(1_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  board(1_3), debark(1_3), board(0_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  debark(0_3), board(1_3), debark(1_3), board(1_3), debark(1_3), board(1_3), debark(1_3),
+  board(1_2)]
+- [sail(2_3), sail(3_2), sail(3_2)]
+- [sail(2_3), sail(2_3)]
+- [board(0_2), sail(2_3), sail(3_2), debark(0_2), board(1_2), debark(1_2), sail(2_3),
+  sail(3_2), board(0_2), debark(0_2), sail(3_2)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  board(0_3), sail(3_2), debark(0_2), board(0_2), sail(2_3), sail(3_2), debark(0_2),
+  board(0_2), debark(0_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3),
+  sail(3_2), sail(2_3), board(1_2)]
+- [board(1_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2), board(0_2),
+  debark(0_2), board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), sail(3_2),
+  sail(2_3), board(0_3), debark(0_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  board(1_3), debark(0_2)]
+- [board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2), debark(0_2), sail(2_3),
+  sail(3_2), board(1_2), debark(0_2)]
+- [board(1_2), sail(2_3), sail(3_2), debark(1_2), board(1_2), sail(2_3), sail(3_2),
+  sail(2_3), debark(1_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), board(0_3),
+  sail(3_2), debark(0_2), sail(2_3), board(1_3), sail(3_2), sail(2_3), debark(1_3),
+  sail(3_2), sail(2_3), board(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3),
+  board(0_3), debark(0_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(0_3),
+  sail(3_2), debark(0_2), board(1_2), debark(1_2), board(0_2), debark(0_2), sail(3_2)]
+- [board(1_2), sail(2_3), debark(1_3), board(1_3), debark(1_3), board(1_3), sail(3_2),
+  sail(2_3), sail(3_2), debark(1_2), board(1_2), sail(2_3), debark(1_3), board(1_3),
+  debark(1_3), board(1_3), debark(1_3), board(1_3), sail(3_2), debark(1_2), board(0_2),
+  sail(2_3), sail(3_2), board(1_3)]
+- [sail(2_3), sail(3_2), sail(2_3), debark(1_2)]
+- [board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2),
+  sail(2_3), sail(3_2), board(0_3)]
+- [board(0_2), sail(2_3), debark(0_3), board(0_3), debark(0_3), board(0_3), debark(0_3),
+  board(0_3), debark(0_3), sail(3_2), board(1_2), sail(2_3), debark(1_3), board(1_3),
+  sail(3_2), debark(1_2), sail(2_3), sail(3_2), board(1_2), debark(1_2), board(0_3)]
+- [board(1_2), sail(2_3), sail(3_2), debark(1_2), board(1_2), sail(2_3), sail(3_2),
+  debark(1_2), board(0_2), debark(0_2), board(1_2), sail(2_3), debark(1_3), sail(3_2),
+  sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(0_3), board(1_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), board(1_2), debark(1_2), sail(2_3),
+  sail(3_2), board(1_2), debark(1_2), debark(0_3)]
+- [sail(2_3), sail(3_2), board(1_2), sail(2_3), debark(1_3), sail(3_2), board(0_2),
+  sail(3_2)]
+- [board(1_2), debark(1_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), sail(2_3),
+  sail(3_2), board(0_2), debark(0_2), sail(2_3), debark(0_3)]
+- [board(1_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3), board(1_3), debark(1_3),
+  board(1_3), debark(1_3), sail(3_2), board(0_2), debark(0_2), sail(2_3), board(1_3),
+  sail(3_2), debark(1_2), board(1_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), sail(2_3),
+  sail(3_2), board(1_2)]
+- [board(0_2), sail(2_3), debark(0_3), sail(3_2), board(1_2), debark(1_2), board(1_2),
+  board(1_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(1_2), debark(1_2), board(0_2),
+  sail(2_3), debark(0_3), board(0_3), debark(0_3), sail(3_2), board(1_2), debark(1_2),
+  sail(2_3), board(0_3), sail(3_2), board(1_2)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(1_2), sail(2_3), sail(3_2), debark(1_2),
+  board(1_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3), board(1_3), sail(3_2),
+  debark(1_2), sail(2_3), sail(3_2), board(1_2), debark(1_2), board(0_2), sail(2_3),
+  sail(3_2), sail(2_3), debark(0_3), sail(3_2), board(1_2), debark(0_3)]
+- [board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), board(1_2), debark(1_2), board(1_2), debark(0_2)]
+- [sail(2_3), sail(3_2), board(0_2), board(0_3)]
+- [board(1_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2), board(0_2),
+  sail(2_3), sail(3_2), debark(0_2), board(0_2), sail(2_3), sail(3_2), debark(0_2),
+  board(0_2), debark(0_2), sail(2_3), board(1_3), sail(3_2), debark(1_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(1_3)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2), debark(0_3)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), board(1_2),
+  sail(2_3), debark(1_3), board(1_3), debark(1_3), board(1_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), board(1_3), debark(1_3),
+  debark(1_3)]
+- [board(0_2), sail(2_3), debark(0_3), board(0_3), debark(0_3), sail(3_2), board(1_2),
+  debark(1_2), board(1_2), sail(2_3), sail(3_2), debark(1_2), sail(2_3), board(0_3),
+  debark(0_3), board(0_3), debark(0_3), sail(3_2), sail(2_3), board(0_3), debark(0_3),
+  board(0_3), debark(0_3), sail(3_2), sail(2_3), board(0_3), sail(3_2), sail(2_3),
+  board(1_2)]
+- [sail(2_3), sail(3_2), board(1_2), debark(1_2), sail(2_3), sail(3_2), debark(1_3)]
+- [board(1_2), sail(2_3), debark(1_3), board(0_2)]
+- [sail(2_3), sail(3_2), board(1_2), board(1_3)]
+- [board(1_2), sail(2_3), sail(3_2), debark(1_2), board(0_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), debark(0_2), board(1_2), sail(2_3), debark(1_3), board(1_3),
+  sail(3_2), sail(2_3), debark(1_3), board(1_3), sail(3_2), debark(1_2), board(0_2),
+  sail(2_3), debark(0_3), board(0_3), sail(3_2), debark(0_2), board(0_2), sail(3_2)]
+- [board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), debark(0_2), sail(2_3), sail(3_2), board(0_2), debark(0_2),
+  board(1_2), sail(2_3), debark(1_3), sail(3_2), board(0_2), board(0_2)]
+- [board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2),
+  sail(2_3), debark(0_3), board(0_3), debark(0_3), board(0_3), debark(0_3), board(0_3),
+  debark(0_3), board(0_3), debark(0_3), sail(3_2), board(1_2), sail(2_3), sail(3_2),
+  debark(1_2), board(1_2), debark(0_2)]
+- [board(1_2), sail(2_3), debark(1_3), board(1_3), sail(3_2), debark(1_2), sail(2_3),
+  sail(3_2), board(1_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2),
+  debark(1_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(1_2), debark(1_2),
+  board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  debark(0_2)]
+- [board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2), sail(2_3),
+  sail(3_2), board(1_2), debark(1_2), sail(2_3), board(0_2)]
+- [board(1_2), sail(2_3), debark(1_3), sail(2_3)]
+- [board(1_2), debark(1_2), sail(2_3), sail(3_2), board(1_2), sail(2_3), debark(1_3),
+  board(1_3), sail(3_2), debark(1_2), debark(0_3)]
+- [board(1_2), sail(2_3), sail(3_2), debark(1_2), sail(2_3), sail(3_2), board(0_2),
+  sail(2_3), sail(3_2), board(1_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), board(1_2), sail(2_3), debark(1_3),
+  board(1_3), debark(1_3), board(1_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2),
+  sail(3_2)]
+- [board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(1_3)]
+- [board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), board(1_2), debark(1_2), debark(1_2)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(0_2),
+  board(0_2), sail(2_3), debark(0_3), sail(3_2), board(1_2), sail(2_3), sail(3_2),
+  board(1_3)]
+- [board(0_2), debark(0_2), board(0_2), sail(2_3), sail(3_2), sail(3_2)]
+- [board(0_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3), sail(3_2), board(1_2),
+  debark(1_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(1_2), debark(1_2),
+  board(1_2), debark(1_2), sail(2_3), sail(3_2), board(1_2), debark(1_2), sail(2_3),
+  sail(3_2), sail(2_3), board(0_3), sail(3_2), sail(2_3), board(0_2)]
+- [board(1_2), debark(1_2), board(1_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3),
+  board(1_3), debark(1_3), board(1_3), debark(1_3), sail(3_2), board(1_3)]
+- [sail(2_3), board(1_3), sail(3_2), sail(2_3), debark(1_3), board(1_3), sail(3_2),
+  board(1_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2),
+  debark(0_2), board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2), debark(0_2),
+  board(0_2), sail(3_2)]
+- [sail(2_3), board(1_3), debark(1_3), board(1_3), debark(1_3), board(1_3), debark(1_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(1_3), debark(1_3),
+  sail(3_2), board(0_2), debark(0_2), sail(2_3), board(1_3), debark(1_3), board(0_2)]
+- [sail(2_3), board(1_3), sail(3_2), debark(1_2), board(0_2), sail(2_3), debark(0_3),
+  sail(3_2), sail(2_3), board(0_2)]
+- [board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3), board(1_3), debark(1_2)]
+- [sail(2_3), board(1_3), debark(1_3), board(1_3), debark(1_3), sail(3_2), board(0_2),
+  sail(2_3), debark(0_3), board(1_3), sail(3_2), sail(2_3), sail(3_2), debark(1_2),
+  board(1_2), debark(1_2), board(1_2), sail(2_3), debark(1_3), sail(3_2), debark(1_2)]
+- [sail(2_3), board(1_3), sail(3_2), sail(2_3), sail(3_2), debark(1_2), board(1_2),
+  sail(2_3), debark(1_3), board(1_3), debark(1_3), board(1_3), sail(3_2), debark(1_2),
+  sail(2_3), sail(3_2), board(1_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3),
+  board(1_3), debark(1_3), sail(3_2), board(0_2), debark(0_2), sail(2_3), debark(1_2)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2),
+  sail(2_3), board(1_3), debark(1_3), board(1_3), debark(1_3), board(1_3), sail(3_2),
+  sail(2_3), debark(1_3), sail(3_2), sail(2_3), board(1_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), debark(1_2), board(0_2), debark(0_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(3_2)]
+- [sail(2_3), board(1_3), sail(3_2), sail(2_3), sail(3_2), debark(1_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3)]
+- [board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3), debark(0_3)]
+- [board(0_2), sail(2_3), sail(3_2), debark(0_2), sail(2_3), board(1_3), debark(1_3),
+  sail(3_2), board(0_2), debark(1_3)]
+- [board(0_2), sail(2_3), debark(0_3), board(0_3), debark(0_3), board(1_3), debark(1_3),
+  board(1_3), debark(1_3), board(1_3), sail(3_2), debark(1_2), board(1_2), debark(1_2),
+  sail(2_3), board(0_3), sail(3_2), debark(0_2), board(1_2), sail(2_3), board(1_3)]
+- [board(0_2), debark(0_2), sail(2_3), board(1_3), sail(3_2), sail(2_3), debark(1_3),
+  sail(3_2), sail(2_3), board(1_3), debark(1_3), board(1_3), debark(1_3), sail(3_2),
+  sail(2_3), board(1_3), debark(1_3), board(1_3), sail(3_2), sail(2_3), debark(1_3),
+  sail(3_2), board(0_2), debark(0_2), sail(2_3), board(1_3), sail(3_2), sail(2_3),
+  board(1_3)]
+- [board(0_2), debark(0_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2),
+  debark(0_2), sail(2_3), board(1_3), debark(1_3), sail(3_2), board(0_2), sail(2_3),
+  sail(3_2), debark(0_2), board(0_2), sail(3_2)]
+- [sail(2_3), sail(3_2), sail(2_3), board(1_3), debark(1_3), board(1_3), sail(3_2),
+  debark(1_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  debark(0_3), sail(2_3)]
+- [sail(2_3), board(1_3), debark(1_3), sail(3_2), sail(2_3), board(1_3), sail(3_2),
+  sail(2_3), debark(1_3), sail(3_2), board(0_2), debark(0_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), board(1_3), debark(1_3), sail(3_2), board(0_2),
+  debark(0_2), board(0_2), debark(1_2)]
+- [board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), board(0_2), sail(2_3), debark(0_3), board(0_3), debark(0_3), board(1_3),
+  sail(3_2), debark(1_2), board(0_2)]
+- [board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(2_3)]
+- [sail(2_3), board(1_3), sail(3_2), debark(1_2), board(1_2), sail(2_3), sail(3_2),
+  sail(2_3), debark(1_3), debark(0_2)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2),
+  board(0_2)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2), debark(0_2),
+  debark(0_3)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), sail(3_2), debark(0_2)]
+- [board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2), debark(0_2), sail(2_3),
+  board(1_3), debark(1_3), board(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), debark(1_2), board(0_2), sail(2_3), debark(0_3),
+  sail(3_2), sail(2_3), sail(3_2), board(1_2), debark(1_2), sail(2_3), sail(3_2),
+  board(0_2)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3),
+  sail(3_2), board(0_2), debark(0_2), debark(1_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  board(0_3), debark(0_3), board(0_3), debark(0_3), board(0_3), sail(3_2), sail(2_3),
+  sail(3_2), debark(0_2), board(0_2), debark(0_2), sail(2_3), board(1_3), debark(1_3),
+  board(0_2)]
+- [sail(2_3), board(1_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2), board(0_2),
+  sail(2_3), sail(3_2), debark(0_2), sail(2_3), board(1_3), sail(3_2), debark(1_2),
+  board(1_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3), board(1_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), debark(1_3), board(1_3), sail(3_2), sail(2_3),
+  debark(1_3), debark(1_3)]
+- [sail(2_3), board(1_3), debark(1_3), sail(3_2), sail(2_3), debark(0_2)]
+- [board(0_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3), board(1_3), debark(1_3),
+  sail(3_2), sail(2_3), board(0_3), debark(0_3), sail(3_2), sail(2_3), board(1_3),
+  sail(3_2), debark(1_2), board(1_2), debark(1_2), board(1_2), debark(1_2), sail(2_3),
+  board(0_3), debark(0_3), sail(3_2), board(1_2), debark(1_3)]
+- [board(0_2), sail(2_3), debark(0_3), board(1_3), debark(1_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), board(0_3), debark(0_3), board(1_3), debark(0_2)]
+- [board(0_2), debark(0_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2),
+  sail(2_3), debark(0_3), sail(3_2), sail(2_3), board(0_3), sail(3_2), debark(0_2),
+  board(0_2), debark(0_2), board(0_2), board(0_3)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2), sail(2_3), sail(2_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), board(1_3), sail(3_2),
+  sail(2_3), debark(1_3), board(1_3), sail(3_2), debark(1_2), sail(2_3), sail(3_2),
+  board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3), board(0_3), debark(0_3),
+  sail(3_2), board(1_2), board(1_2)]
+- [board(0_2), debark(0_2), board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3),
+  sail(3_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2), sail(2_3),
+  sail(3_2), sail(2_3), debark(0_3), debark(0_2)]
+- [board(0_2), debark(0_2), board(0_2), board(1_3)]
+- [board(0_2), debark(0_2), sail(2_3), board(1_3), sail(3_2), sail(2_3), debark(1_3),
+  debark(1_3)]
+- [board(0_2), sail(2_3), debark(0_3), board(1_3), debark(1_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(1_3), sail(3_2),
+  sail(2_3), sail(3_2), debark(1_2), sail(2_3), sail(3_2), board(1_2), sail(2_3),
+  debark(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(1_3), debark(0_3)]
+- [sail(2_3), board(1_3), sail(3_2), sail(2_3), debark(1_3), board(1_3), sail(3_2),
+  debark(1_2), board(1_2), debark(1_2), board(1_2), debark(1_2), sail(2_3), sail(3_2),
+  board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3), board(0_3), debark(0_3),
+  board(0_3), sail(2_3)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), board(1_3), debark(1_3),
+  board(1_3), sail(3_2), debark(1_2), board(1_2), debark(1_3)]
+- [board(0_2), debark(0_2), debark(0_3)]
+- [sail(2_3), sail(2_3)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), sail(2_3), board(1_3), debark(1_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(0_3), sail(3_2),
+  debark(0_2), sail(2_3), board(1_3), debark(1_3), debark(1_2)]
+- [sail(2_3), board(1_3), debark(1_3), sail(3_2), board(0_2), debark(0_2), board(0_2),
+  sail(2_3), sail(3_2), sail(2_3), debark(0_3), board(1_3), sail(3_2), debark(1_2),
+  sail(2_3), board(0_3), sail(3_2), board(0_3)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), sail(2_3), board(1_3), sail(3_2),
+  sail(2_3), debark(1_3), board(1_3), sail(3_2), debark(1_2), board(1_2), sail(2_3),
+  sail(3_2), debark(1_2), debark(0_3)]
+- [sail(2_3), sail(3_2), debark(1_3)]
+- [sail(2_3), board(1_3), debark(1_3), board(1_3), debark(1_3), sail(3_2), sail(2_3),
+  board(1_3), debark(1_3), sail(3_2), board(0_2), sail(2_3), sail(3_2), debark(1_3)]
+- [sail(2_3), board(0_2)]
+- [board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2), debark(0_2), sail(2_3),
+  sail(3_2), board(0_2), debark(0_2), sail(2_3), board(1_3), sail(3_2), debark(1_2),
+  board(1_2), debark(1_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2),
+  sail(2_3), sail(3_2), debark(0_2), board(1_2), board(0_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), board(0_2)]
+- [board(0_2), sail(2_3), debark(0_3), board(1_3), debark(1_3), board(0_3), debark(0_3),
+  board(0_3), debark(0_3), board(0_3), board(1_2)]
+- [sail(2_3), sail(3_2), sail(2_3), board(1_3), sail(3_2), sail(2_3), debark(1_3),
+  board(1_3), debark(1_3), sail(3_2), debark(1_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), board(1_3), debark(1_3),
+  sail(3_2), board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), debark(0_2)]
+- [sail(2_3), board(1_3), sail(3_2), debark(1_2), board(1_2), debark(1_2), sail(2_3),
+  sail(3_2), board(0_2), debark(0_2), board(1_2), debark(1_2), sail(2_3), sail(3_2),
+  board(0_2), sail(2_3), debark(1_2)]
+- [board(0_2), sail(2_3), debark(0_3), board(1_3), sail(3_2), sail(3_2)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  board(1_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2), board(0_2), sail(2_3),
+  debark(0_3), board(1_3), debark(1_3), sail(3_2), sail(2_3), board(1_3), sail(3_2),
+  debark(1_2), sail(2_3), board(0_3), sail(3_2), debark(0_2), board(0_2), debark(0_2),
+  debark(1_2)]
+- [sail(2_3), board(1_3), debark(1_3), sail(3_2), board(0_2), debark(0_2), debark(0_3)]
+- [sail(2_3), board(1_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2), sail(3_2)]
+- [board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), board(1_2)]
+- [sail(2_3), board(1_3), debark(1_3), board(1_3), debark(1_3), board(1_3), debark(1_3),
+  sail(3_2), sail(3_2)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3),
+  debark(1_2)]
+- [board(0_2), sail(2_3), debark(0_3), board(1_3), sail(3_2), debark(1_2), board(1_2),
+  debark(1_2), sail(2_3), sail(3_2), board(1_2), debark(1_2), board(1_2), debark(1_2),
+  board(1_2), debark(1_2), board(1_2), sail(2_3), debark(1_3), sail(3_2), sail(3_2)]
+- [sail(2_3), board(1_3), debark(1_3), board(1_3), sail(3_2), debark(1_2), sail(2_3),
+  sail(2_3)]
+- [board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3),
+  board(1_3), debark(1_3), board(1_3), sail(3_2), debark(1_2), sail(2_3), board(0_3),
+  debark(0_3), board(0_3), debark(1_2)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), board(1_3), debark(1_3),
+  board(1_3), sail(3_2), sail(2_3), board(0_2)]
+- [sail(2_3), board(1_3), sail(3_2), sail(2_3), sail(3_2), debark(1_2), board(1_2),
+  board(0_2)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), sail(2_3),
+  board(1_3), debark(1_3), sail(3_2), sail(2_3), board(1_3), sail(3_2), debark(1_2),
+  board(1_2), debark(1_2), board(1_2), sail(2_3), sail(3_2), debark(1_2), sail(2_3),
+  sail(3_2), debark(0_2)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), board(1_3), debark(1_3),
+  board(1_3), sail(3_2), sail(2_3), sail(3_2), debark(1_2), sail(3_2)]
+- [board(0_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3),
+  board(1_3), sail(3_2), sail(2_3), sail(3_2), debark(1_2), board(1_2), debark(1_2),
+  sail(2_3), sail(3_2), board(1_2), debark(1_2), board(1_2), sail(2_3), sail(3_2),
+  sail(2_3), debark(1_3), debark(1_3)]
+- [sail(2_3), sail(3_2), sail(2_3), board(1_3), debark(1_3), board(1_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), debark(1_3), board(1_3), sail(3_2), debark(1_2),
+  board(0_2), debark(0_2), board(1_2), debark(1_2), board(0_2), sail(2_3), debark(0_3),
+  board(0_3), board(0_2)]
+- [sail(2_3), board(1_3), debark(1_3), board(1_3), sail(3_2), debark(1_2), board(0_2),
+  sail(2_3), sail(3_2), debark(0_2), board(1_2), debark(1_2), sail(2_3), sail(3_2),
+  board(1_3)]
+- [board(0_2), debark(0_2), sail(2_3), board(1_3), sail(3_2), sail(2_3), debark(1_3),
+  board(1_3), sail(3_2), sail(2_3), sail(3_2), debark(1_3)]
+- [sail(2_3), sail(3_2), board(0_2), board(1_2)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), board(1_3), sail(3_2),
+  debark(1_2), sail(2_3), board(0_3), debark(0_3), sail(3_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), board(1_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), board(1_3), debark(1_3), board(1_3), debark(1_3), board(0_3),
+  debark(0_3), sail(2_3)]
+- [board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2), debark(0_2), board(0_2),
+  sail(2_3), debark(0_3), board(0_3), debark(0_3), board(1_2)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2),
+  debark(1_3)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), debark(1_3)]
+- [sail(2_3), sail(3_2), sail(2_3), board(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), debark(1_2), board(1_2), debark(1_2), sail(2_3),
+  sail(3_2), board(1_2), debark(1_2), board(0_2), sail(2_3), board(1_2)]
+- [board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2), debark(0_2), board(0_2),
+  sail(2_3), sail(3_2), debark(0_2), board(0_2), debark(0_2), sail(2_3), board(1_3),
+  sail(3_2), debark(1_2), board(1_3)]
+- [board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2), sail(2_3), sail(3_2),
+  debark(0_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), debark(0_2), board(0_2), debark(0_2), board(0_2),
+  debark(0_2), sail(2_3), board(1_3), debark(1_3), sail(3_2), board(0_3)]
+- [sail(2_3), board(1_2)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3),
+  board(1_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(1_3),
+  debark(1_3), sail(3_2), sail(2_3), board(1_3), board(0_2)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(1_2)]
+- [board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2), sail(2_3), debark(0_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(1_3), sail(3_2), debark(1_2),
+  sail(2_3), debark(1_2)]
+- [board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2),
+  board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3), board(1_3), sail(3_2),
+  sail(2_3), debark(1_3), board(1_3), debark(0_2)]
+- [sail(2_3), board(1_3), debark(1_3), board(1_3), debark(1_3), board(1_3), debark(1_3),
+  sail(3_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), board(1_3),
+  debark(1_3), sail(3_2), sail(2_3), board(1_3), debark(1_3), board(1_3), sail(3_2),
+  debark(1_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), board(1_2), debark(1_2),
+  sail(2_3), board(0_2)]
+- [board(0_2), sail(2_3), sail(3_2), debark(0_2), sail(2_3), sail(3_2), board(1_3)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), board(1_3), debark(1_3),
+  board(1_3), debark(1_3), board(0_3), sail(3_2), sail(2_3), debark(0_3), sail(3_2),
+  sail(2_3), board(1_3), debark(1_3), board(0_3), sail(3_2), sail(2_3), sail(3_2),
+  debark(0_2), sail(2_3), sail(3_2), sail(2_3), board(0_3)]
+- [sail(2_3), sail(3_2), sail(2_3), board(1_3), sail(3_2), sail(2_3), sail(3_2), debark(1_2),
+  debark(1_2)]
+- [board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2), debark(0_2), board(0_2),
+  debark(0_2), sail(2_3), sail(3_2), sail(2_3), board(1_3), sail(3_2), debark(1_2),
+  board(1_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), board(0_2), debark(0_2), sail(2_3), debark(0_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2),
+  debark(0_2), board(0_2), debark(0_2), board(0_2), debark(0_2), board(0_2), debark(0_2),
+  sail(2_3), sail(3_2), board(0_2), debark(0_2), sail(2_3), board(1_3), debark(1_3),
+  board(1_3), debark(1_3), board(0_2)]
+- [sail(2_3), board(1_3), sail(3_2), debark(1_2), sail(2_3), sail(3_2), board(1_2),
+  board(1_2)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_3)]
+- [sail(2_3), board(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3),
+  board(1_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), debark(0_2), board(0_2), debark(0_2), board(0_2),
+  debark(0_2), sail(2_3), sail(3_2), debark(0_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(1_3), sail(3_2), sail(2_3),
+  debark(1_3), board(1_3), sail(3_2), debark(1_2), sail(2_3), sail(3_2), board(0_2),
+  debark(0_2), board(1_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2),
+  board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  board(0_2)]
+- [board(0_2), sail(2_3), sail(3_2), debark(0_2), debark(0_3)]
+- [board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3),
+  board(0_3), sail(3_2), debark(0_2), sail(2_3), board(1_3), sail(3_2), sail(2_3),
+  debark(1_3), board(1_3), sail(3_2), debark(1_2), board(1_2), sail(2_3), board(0_2)]
+- [board(0_2), debark(0_2), debark(0_2)]
+- [sail(2_3), board(1_3), sail(3_2), debark(1_2), board(0_2), debark(0_2), board(1_2),
+  debark(1_2), board(1_2), debark(1_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2),
+  board(0_2), debark(0_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), board(0_2)]
+- [board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2), sail(2_3), debark(0_3),
+  sail(3_2), sail(2_3), board(1_3), debark(1_3), board(1_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3), debark(1_3)]
+- [board(0_2), debark(0_2), sail(2_3), board(1_2)]
+- [board(0_2), sail(2_3), board(0_3)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3),
+  board(1_3), debark(1_3), sail(3_2), board(0_2), sail(2_3), sail(3_2), sail(2_3),
+  debark(0_3), sail(3_2), sail(2_3), board(1_3), sail(3_2), debark(1_2), board(1_2),
+  debark(1_2), board(1_2), debark(1_2), board(1_2), board(0_2)]
+- [board(0_2), sail(2_3), sail(3_2), board(0_2)]
+- [sail(2_3), sail(3_2), sail(2_3), board(1_3), sail(3_2), debark(1_2), board(0_2),
+  debark(0_2), board(0_2), debark(0_2), board(0_2), debark(0_2), board(1_2), sail(2_3),
+  sail(3_2), sail(2_3), debark(1_3), board(1_3), sail(3_2), debark(1_2), board(1_2),
+  sail(2_3), sail(3_2), debark(1_2), sail(2_3), sail(3_2), debark(1_2)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), board(1_3), debark(1_3),
+  board(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(1_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(1_2), debark(1_2), board(1_2),
+  sail(2_3), board(1_3)]
+- [sail(2_3), board(1_3), sail(2_3)]
+- [board(0_2), sail(2_3), sail(3_2), debark(0_2), sail(2_3), board(1_3), sail(3_2),
+  sail(2_3), debark(1_3), board(1_3), board(0_2)]
+- [board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3),
+  board(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3),
+  board(0_3), sail(3_2), debark(0_2), debark(1_3)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3),
+  board(1_3), debark(1_3), sail(3_2), sail(2_3), board(0_3), debark(0_3), sail(3_2),
+  sail(2_3), sail(3_2), debark(0_2)]
+- [sail(2_3), sail(3_2), sail(2_3), board(1_3), sail(3_2), sail(2_3), debark(1_3),
+  sail(3_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3), board(0_3),
+  sail(3_2), debark(0_2), sail(2_3), board(0_3)]
+- [board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), board(1_3), sail(3_2),
+  sail(2_3), debark(1_3), sail(3_2), sail(2_3), board(1_3), debark(1_3), board(0_3),
+  sail(3_2), sail(2_3), debark(0_3), board(0_3), debark(0_3), board(0_3), debark(0_3),
+  board(0_3), debark(0_3), board(0_3), debark(1_3)]
+- [board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2), sail(2_3),
+  sail(3_2), sail(2_3), board(1_3), sail(3_2), sail(2_3), debark(1_3), board(1_3),
+  debark(1_3), board(1_3), sail(3_2), debark(1_2), board(0_2), sail(2_3), sail(3_2),
+  board(0_3)]
+- [sail(2_3), board(1_3), sail(3_2), debark(1_2), board(0_2), debark(0_2), sail(2_3),
+  sail(3_2), board(1_2), board(0_3)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), board(0_3), debark(0_3),
+  board(0_3), sail(3_2), debark(0_2), sail(2_3), debark(1_2)]
+- [board(0_2), debark(0_2), sail(2_3), board(1_3), board(0_2)]
+- [board(0_2), debark(0_2), board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3),
+  board(1_3), sail(3_2), sail(2_3), sail(3_2), debark(1_2), sail(2_3), sail(3_2),
+  board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  board(0_3), debark(0_3), board(0_3), debark(0_3), sail(3_2), sail(2_3), sail(3_2),
+  debark(0_2)]
+- [board(0_2), debark(0_2), sail(2_3), board(1_3), sail(3_2), board(1_2)]
+- [board(0_2), debark(0_2), sail(2_3), board(1_3), sail(3_2), sail(2_3), debark(1_3),
+  board(1_3), sail(3_2), sail(2_3), sail(3_2), debark(1_2), sail(2_3), sail(3_2),
+  board(1_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3), board(1_3), debark(1_3),
+  board(1_3), sail(3_2), sail(2_3), sail(3_2), debark(0_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), debark(0_2), board(0_2), board(0_2)]
+- [board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  board(1_3), debark(1_3), board(1_3), sail(3_2), debark(1_2), board(1_2), sail(2_3),
+  debark(1_3), board(1_3), sail(3_2), debark(1_2), sail(2_3), board(0_3), debark(0_3),
+  board(0_3), sail(3_2), debark(0_2), debark(0_3)]
+- [board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3),
+  board(1_3), sail(3_2), debark(1_2), sail(2_3), board(1_2)]
+- [board(0_2), debark(0_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3),
+  board(0_3), debark(0_3), board(1_3), debark(1_3), board(0_3), debark(0_3), board(1_3),
+  debark(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(0_3), sail(3_2),
+  debark(0_3)]
+- [board(0_2), debark(0_2), sail(2_3), board(1_3), debark(1_3), board(1_3), debark(1_3),
+  sail(3_2), board(0_3)]
+- [sail(2_3), board(1_3), sail(3_2), debark(1_2), board(0_2), sail(2_3), debark(0_3),
+  board(0_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2), debark(1_2)]
+- [board(0_2), sail(2_3), debark(0_3), board(1_3), sail(3_2), debark(1_2), board(1_2),
+  debark(1_2), board(1_2), debark(1_2), board(0_2)]
+- [board(0_2), sail(2_3), debark(0_3), board(1_3), debark(1_3), sail(3_2), sail(2_3),
+  board(0_3), sail(3_2), debark(0_2), board(0_2), debark(0_2), board(0_2), sail(2_3),
+  debark(0_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(1_3), debark(1_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(0_2)]
+- [sail(2_3), board(1_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), board(0_2), debark(0_2), board(0_2), sail(2_3), sail(3_2), debark(0_2),
+  board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(3_2)]
+- [board(0_2), board(1_2)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2),
+  debark(0_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2), sail(2_3),
+  debark(0_3), sail(3_2), sail(2_3), board(0_3), debark(0_3), board(0_3), sail(3_2),
+  sail(2_3), sail(3_2), debark(0_2), board(0_2), sail(2_3), board(0_3)]
+- [sail(2_3), board(1_3), debark(1_3), sail(3_2), board(0_2), debark(0_2), sail(2_3),
+  board(1_3), debark(1_3), sail(3_2), sail(2_3), board(1_3), debark(1_3), sail(3_2),
+  sail(2_3), board(1_3), debark(1_3), board(1_3), sail(3_2), debark(1_2), board(0_2),
+  sail(2_3), sail(3_2), debark(0_2), debark(1_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  board(0_3), debark(0_3), board(0_3), sail(3_2), debark(0_2), board(0_2), sail(2_3),
+  debark(0_3), board(1_3), board(1_3)]
+- [sail(2_3), board(1_3), sail(3_2), debark(1_2), board(1_2), debark(1_2), debark(1_2)]
+- [sail(2_3), board(1_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(1_3), sail(3_2), sail(2_3), debark(1_3),
+  board(1_3), debark(1_3), sail(3_2), sail(2_3), board(0_2)]
+- [sail(2_3), sail(3_2), board(0_2), sail(3_2)]
+- [board(0_2), debark(0_2), sail(2_3), board(1_3), sail(3_2), sail(2_3), sail(3_2),
+  debark(1_2), sail(2_3), sail(3_2), board(1_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), debark(1_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  sail(3_2), board(1_2), sail(2_3), debark(1_3), debark(0_2)]
+- [board(0_2), debark(0_2), sail(2_3), board(1_3), sail(3_2), debark(1_2), sail(2_3),
+  sail(3_2), board(1_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), board(1_3), debark(1_3), board(1_3), debark(1_3),
+  sail(3_2), board(0_2), debark(0_2), board(0_3)]
+- [board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3), board(0_3), sail(3_2),
+  sail(2_3), debark(0_3), board(0_3), sail(3_2), debark(0_2), sail(2_3), board(1_3),
+  debark(1_3), sail(3_2), board(0_2), debark(0_2), sail(2_3), board(1_3), sail(3_2),
+  debark(1_2), debark(1_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2),
+  debark(0_2), debark(0_3)]
+- [sail(2_3), board(1_3), debark(1_3), board(1_3), debark(1_3), board(0_2)]
+- [board(0_2), sail(2_3), sail(3_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), sail(2_3), sail(3_2),
+  sail(2_3), board(1_3), debark(1_3), board(1_3), debark(1_3), sail(3_2), board(0_2),
+  debark(0_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), sail(2_3), debark(0_2)]
+- [board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), sail(3_2), board(0_2)]
+- [sail(2_3), sail(3_2), board(1_3)]
+- [board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3),
+  sail(3_2), sail(2_3), board(0_3), debark(0_3), board(0_3), sail(2_3)]
+- [board(0_2), board(0_3)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), sail(2_3), board(1_3), debark(1_3),
+  board(1_3), debark(1_3), board(1_3), sail(3_2), debark(1_2), sail(2_3), sail(3_2),
+  board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2), board(1_2),
+  debark(1_2), sail(2_3), sail(3_2), board(1_2), board(1_2)]
+- [sail(2_3), board(1_3), sail(3_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3),
+  sail(3_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  board(0_3), sail(3_2), debark(0_2), sail(2_3), board(1_3), sail(3_2), debark(1_2),
+  sail(2_3), debark(0_2)]
+- [sail(2_3), board(1_3), debark(1_3), sail(3_2), board(0_2), sail(2_3), sail(3_2),
+  sail(2_3), debark(0_3), board(1_3), debark(1_3), sail(3_2), sail(2_3), board(0_3),
+  sail(3_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2),
+  board(0_2), sail(2_3), debark(1_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  board(0_3), debark(0_3), board(1_3), debark(1_3), board(0_3), debark(0_3), board(1_3),
+  debark(1_3), board(0_3), board(1_2)]
+- [board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2), debark(0_2), board(0_2),
+  sail(2_3), debark(0_3), board(0_3), debark(0_3), sail(2_3)]
+- [board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2),
+  debark(0_2), board(0_2), sail(2_3), debark(0_3), board(0_3), debark(0_3), sail(3_2),
+  sail(2_3), board(1_3), debark(1_3), board(0_3), sail(3_2), debark(0_2), sail(2_3),
+  sail(3_2), board(0_2), debark(0_2), sail(2_3), board(0_3)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3),
+  board(0_3), debark(0_3), sail(3_2), sail(2_3), board(1_3), sail(3_2), sail(2_3),
+  sail(3_2), debark(1_2), sail(2_3), board(0_3), sail(3_2), sail(2_3), sail(3_2),
+  debark(0_2), board(0_2), sail(2_3), sail(2_3)]
+- [board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3), board(1_3), debark(1_3),
+  board(1_3), sail(3_2), sail(2_3), debark(1_3), board(1_3), sail(3_2), sail(2_3),
+  debark(1_3), board(1_3), debark(1_3), sail(3_2), board(0_2), sail(2_3), sail(3_2),
+  debark(0_2), board(0_2), debark(1_2)]
+- [sail(2_3), sail(3_2), sail(2_3), board(1_3), sail(3_2), sail(2_3), sail(3_2), debark(1_2),
+  board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2), debark(0_2), sail(2_3),
+  sail(3_2), board(1_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(1_2)]
+- [board(0_2), sail(2_3), debark(0_3), board(0_3), debark(0_3), board(0_3), debark(0_3),
+  sail(3_2), sail(2_3), board(0_3), sail(3_2), debark(0_2), board(0_2), sail(2_3),
+  debark(0_3), board(0_3), sail(3_2), debark(0_2), sail(2_3), board(1_3), board(0_2)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3),
+  board(1_3), sail(3_2), debark(1_2), board(1_2), sail(2_3), sail(3_2), debark(1_2),
+  sail(2_3), board(0_3), debark(0_2)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2),
+  debark(0_2), board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), board(1_3),
+  sail(3_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3), board(0_3), sail(3_2),
+  debark(0_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2),
+  sail(2_3), debark(1_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(1_3), debark(1_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(1_2)]
+- [board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2), debark(0_2), sail(2_3),
+  sail(3_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3), board(0_3),
+  debark(0_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2),
+  sail(2_3), board(0_3), sail(3_2), debark(1_3)]
+- [board(0_2), sail(2_3), debark(0_3), board(1_3), sail(3_2), sail(2_3), sail(3_2),
+  debark(1_2), board(1_2), sail(2_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), board(0_3), debark(0_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), board(0_3), debark(0_3), board(0_3), debark(0_3), sail(3_2),
+  debark(0_2)]
+- [sail(2_3), board(1_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  board(1_3), sail(3_2), debark(1_2), board(1_2), debark(1_2), board(0_2), debark(0_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(1_2), sail(2_3), debark(1_3),
+  debark(1_2)]
+- [sail(2_3), board(1_3), debark(1_3), board(1_3), sail(3_2), sail(2_3), sail(3_2),
+  sail(2_3), debark(1_3), board(1_3), sail(3_2), debark(1_2), sail(2_3), sail(3_2),
+  board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), board(0_3), debark(0_3),
+  board(1_2)]
+- [sail(2_3), board(1_3), debark(1_3), sail(3_2), sail(2_3), board(1_3), debark(1_3),
+  board(1_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(0_2),
+  sail(2_3), board(1_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3),
+  board(1_2)]
+- [board(0_2), debark(0_2), board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3),
+  sail(3_2), sail(2_3), board(1_3), sail(3_2), debark(1_2), board(1_2), sail(2_3),
+  debark(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3)]
+- [board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3), board(1_3), sail(3_2),
+  sail(2_3), sail(3_2), debark(1_2), board(0_2), debark(0_2), board(0_2), debark(0_2),
+  board(1_2), sail(2_3), debark(1_3), board(1_3), sail(3_2), sail(2_3), sail(3_2),
+  debark(1_2), board(0_2), sail(2_3), board(1_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), board(1_3)]
+- [board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2), sail(2_3), board(1_3),
+  debark(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(1_3), sail(3_2),
+  debark(1_2), sail(2_3), sail(3_2), board(1_2), debark(1_2), board(1_2), debark(1_2),
+  sail(3_2)]
+- [board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3), board(1_3), debark(1_3),
+  sail(3_2), sail(2_3), board(0_3), debark(0_3), sail(3_2), sail(2_3), board(0_3),
+  sail(3_2), debark(1_2)]
+- [sail(2_3), sail(3_2), board(0_3)]
+- [sail(2_3), board(1_3), sail(3_2), debark(1_2), board(0_2), debark(0_2), sail(2_3),
+  sail(3_2), board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2), debark(0_2),
+  board(0_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3), board(0_3), debark(0_3),
+  board(1_2)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), debark(1_2)]
+- [board(0_2), debark(0_2), sail(2_3), board(1_3), sail(3_2), debark(1_2), sail(2_3),
+  sail(3_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), board(1_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(0_3), sail(3_2), sail(2_3), sail(3_2),
+  debark(0_2), board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3), board(0_3),
+  board(1_2)]
+- [board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2), sail(2_3),
+  board(1_3), debark(1_3), sail(3_2), sail(2_3), board(1_3), sail(3_2), sail(2_3),
+  sail(3_2), debark(1_2), board(0_2), sail(2_3), sail(2_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  sail(3_2), sail(2_3), board(0_3), debark(0_3), sail(3_2), sail(2_3), board(1_3),
+  debark(1_3), board(0_3), sail(3_2), debark(1_2)]
+- [sail(2_3), board(1_3), debark(1_3), board(1_3), sail(3_2), debark(1_2), sail(2_3),
+  sail(3_2), board(0_2), debark(0_2), sail(2_3), sail(3_2), board(1_2), debark(1_2),
+  board(1_2), debark(1_2), board(0_2), sail(2_3), debark(0_3), sail(3_2), board(1_2),
+  sail(2_3), debark(1_3), debark(0_2)]
+- [board(0_2), sail(2_3), debark(0_3), board(1_3), debark(1_3), sail(3_2), sail(2_3),
+  board(0_3), sail(3_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3), board(0_3),
+  sail(3_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), board(1_3), sail(3_2),
+  sail(2_3), sail(3_2), debark(1_2), debark(1_3)]
+- [sail(2_3), board(1_3), sail(3_2), sail(2_3), debark(1_3), board(1_3), sail(3_2),
+  sail(2_3), sail(3_2), board(1_3)]
+- [sail(2_3), board(1_3), debark(1_3), board(1_3), debark(1_3), board(1_3), debark(1_3),
+  board(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3), board(1_3),
+  debark(1_3), sail(3_2), sail(3_2)]
+- [board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2), sail(2_3),
+  board(1_3), debark(0_3)]
+- [sail(2_3), board(1_3), debark(1_3), sail(3_2), sail(2_3), board(1_3), debark(1_3),
+  sail(2_3)]
+- [board(0_2), sail(2_3), sail(3_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(0_2),
+  board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3), board(0_3), debark(0_3),
+  sail(3_2), sail(2_3), board(1_3), debark(1_3), board(0_3), sail(3_2), board(1_3)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2), sail(2_3), sail(3_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), sail(3_2), debark(0_2),
+  board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2), debark(0_2), debark(0_2)]
+- [board(0_2), sail(2_3), debark(0_3), board(1_3), debark(1_3), board(0_3), sail(3_2),
+  debark(0_2), board(0_2), sail(2_3), debark(0_3), board(0_3), sail(3_2), debark(0_2),
+  sail(2_3), board(1_3), sail(3_2), debark(1_2), board(0_2), sail(2_3), sail(3_2),
+  sail(2_3), debark(0_3), sail(3_2), debark(1_3)]
+- [board(0_2), debark(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2),
+  sail(2_3), sail(3_2), board(0_3)]
+- [sail(2_3), board(1_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), debark(1_3),
+  sail(3_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), sail(3_2), sail(2_3), debark(0_3),
+  board(0_3), debark(0_3), board(1_3), debark(1_3), board(0_2)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), sail(2_3), board(1_3), sail(3_2),
+  debark(1_2), sail(2_3), sail(3_2), board(0_2), debark(0_3)]
+- [board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3), board(0_3), debark(0_3),
+  board(0_3), sail(3_2), sail(2_3), board(0_2)]
+- [board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), board(1_3), debark(1_3),
+  sail(2_3)]
+- [sail(2_3), board(1_3), debark(1_3), board(1_3), debark(1_3), board(1_3), debark(1_3),
+  board(1_3), sail(3_2), debark(1_2), sail(2_3), sail(3_2), board(0_2), debark(0_2),
+  board(0_2), debark(0_2), board(0_2), debark(0_2), board(1_3)]
+- [board(0_2), debark(0_2), board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2),
+  sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(0_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(0_2), sail(2_3),
+  board(1_3), debark(1_3), sail(3_2), sail(2_3), board(1_3), debark(1_3), sail(3_2),
+  board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2), debark(0_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), board(1_3)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(1_3), debark(1_3),
+  sail(3_2), board(0_2), sail(2_3), debark(0_3), debark(1_2)]
+- [board(0_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), debark(0_2), board(0_2),
+  debark(0_2), board(0_2), sail(2_3), sail(3_2), debark(0_2), board(0_2), debark(0_2),
+  board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), board(1_3), sail(3_2),
+  sail(2_3), debark(1_3), board(1_3), debark(1_3), board(0_3), debark(0_3), board(1_3),
+  sail(2_3)]
+- [board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3), board(1_3), board(0_3)]
+- [board(0_2), debark(0_2), board(0_2), sail(2_3), sail(3_2), debark(0_2), sail(2_3),
+  sail(3_2), sail(2_3), sail(3_2), sail(2_3), sail(3_2), sail(2_3), board(1_3), sail(3_2),
+  sail(2_3), debark(1_3), sail(3_2), debark(1_2)]
+- [sail(2_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3),
+  board(1_3), debark(1_3), board(0_3), debark(0_3), board(0_3), sail(3_2), debark(0_2),
+  board(0_2), sail(2_3), debark(0_3), sail(3_2), sail(2_3), board(1_3), debark(1_3),
+  board(1_3), board(0_3)]
+- [sail(2_3), sail(3_2), board(0_2), debark(0_2), board(0_2), debark(0_2), sail(2_3),
+  board(1_3), debark(1_3), sail(3_2), sail(2_3), sail(3_2), board(0_2), debark(0_2),
+  board(0_2), debark(0_2), board(0_2), sail(2_3), debark(0_3), sail(3_2), board(1_3)]
+- [sail(2_3), sail(3_2), board(0_2), sail(2_3), debark(0_3), board(0_3), debark(0_3),
+  board(0_3), debark(0_3), board(0_3), sail(3_2), sail(2_3), debark(0_3), board(1_3),
+  sail(3_2), board(1_2)]
+- [board(0_2), sail(2_3), sail(3_2), debark(0_2), sail(2_3), sail(3_2), board(0_2),
+  sail(2_3), sail(3_2), debark(0_2), sail(2_3), sail(3_2), board(0_2), debark(0_2),
+  board(0_2), debark(0_2), sail(2_3), board(1_3), sail(3_2), sail(2_3), debark(1_3),
+  board(1_3), debark(1_3), board(1_3), debark(1_3), sail(3_2), board(0_2), board(1_2)]
+predictions:
+- [0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 0]
+- [0]
+- [0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0]
+- [0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0]
+- [0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  1]
+- [0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 1]
+- [0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 1]
+- [0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 1]
+- [0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 1]
+- [0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 1]
+- [0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 1]
+- [0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 1]
+- [0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 1]
+- [0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 1]
+- [0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 1]
+- [0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0]
+- [0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 1]
+- [0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 1]
+- [0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 1]
+- [0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  1]
+- [0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  0, 1]
+- [0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+  1]
