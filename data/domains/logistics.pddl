@@ -1,6 +1,6 @@
 (define (domain logistics)
 
-(:requirements :typing)
+(:requirements :typing :negative-preconditions)
 
 (:types  
          city location thing - object

@@ -1,0 +1,86 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 47,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p47 p46)",
+        "(move p46 p45)",
+        "(move p45 p44)",
+        "(move p44 p37)",
+        "(move p37 p36)",
+        "(move p36 p29)",
+        "(move p29 p22)",
+        "(move p22 p15)",
+        "(move p15 p8)",
+        "(move p8 p9)",
+        "(move p9 p10)",
+        "(move p10 p3)",
+        "(move p3 p4)",
+        "(move p4 p5)",
+        "(move p5 p6)",
+        "(move p6 p7)",
+        "(move p7 p14)"
+      ],
+      "search": "bfs",
+      "status": "solved",
+      "wall_time_sec": 0.0007691429927945137
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 21,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p47 p46)",
+        "(move p46 p45)",
+        "(move p45 p44)",
+        "(move p44 p37)",
+        "(move p37 p36)",
+        "(move p36 p29)",
+        "(move p29 p22)",
+        "(move p22 p15)",
+        "(move p15 p8)",
+        "(move p8 p9)",
+        "(move p9 p10)",
+        "(move p10 p3)",
+        "(move p3 p4)",
+        "(move p4 p5)",
+        "(move p5 p6)",
+        "(move p6 p7)",
+        "(move p7 p14)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.0019441340118646622
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 21,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p47 p46)",
+        "(move p46 p45)",
+        "(move p45 p44)",
+        "(move p44 p37)",
+        "(move p37 p36)",
+        "(move p36 p29)",
+        "(move p29 p22)",
+        "(move p22 p15)",
+        "(move p15 p8)",
+        "(move p8 p9)",
+        "(move p9 p10)",
+        "(move p10 p3)",
+        "(move p3 p4)",
+        "(move p4 p5)",
+        "(move p5 p6)",
+        "(move p6 p7)",
+        "(move p7 p14)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.0010006120428442955
+    }
+  }
+}

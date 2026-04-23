@@ -4,7 +4,7 @@
 ;;; a non-empty precondition due to the parser used
 
 (define (domain toy_domain)
-  (:requirements :strips :typing)
+  (:requirements :strips :typing :negative-preconditions)
   (:types object)
   (:predicates 
         (p)

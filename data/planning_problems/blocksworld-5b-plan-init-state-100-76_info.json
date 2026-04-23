@@ -1,0 +1,65 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 745,
+      "max_nodes": 1000000,
+      "plan": [
+        "(unstack b3 b4)",
+        "(put-down b3)",
+        "(unstack b2 b5)",
+        "(stack b2 b3)",
+        "(unstack b5 b1)",
+        "(stack b5 b2)",
+        "(pick-up b4)",
+        "(stack b4 b1)"
+      ],
+      "search": "bfs",
+      "status": "solved",
+      "wall_time_sec": 0.003848528955131769
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 29,
+      "max_nodes": 1000000,
+      "plan": [
+        "(unstack b3 b4)",
+        "(put-down b3)",
+        "(unstack b2 b5)",
+        "(stack b2 b3)",
+        "(unstack b5 b1)",
+        "(stack b5 b2)",
+        "(pick-up b4)",
+        "(stack b4 b1)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.0021792789921164513
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 112,
+      "max_nodes": 1000000,
+      "plan": [
+        "(unstack b2 b5)",
+        "(put-down b2)",
+        "(unstack b5 b1)",
+        "(stack b5 b2)",
+        "(unstack b3 b4)",
+        "(put-down b3)",
+        "(pick-up b4)",
+        "(stack b4 b1)",
+        "(unstack b5 b2)",
+        "(put-down b5)",
+        "(pick-up b2)",
+        "(stack b2 b3)",
+        "(pick-up b5)",
+        "(stack b5 b2)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.0015586179215461016
+    }
+  }
+}

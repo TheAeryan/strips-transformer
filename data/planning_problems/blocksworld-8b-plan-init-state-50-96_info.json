@@ -1,0 +1,85 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 138911,
+      "max_nodes": 1000000,
+      "plan": [
+        "(unstack b3 b6)",
+        "(put-down b3)",
+        "(unstack b6 b4)",
+        "(stack b6 b3)",
+        "(unstack b4 b1)",
+        "(put-down b4)",
+        "(unstack b7 b5)",
+        "(stack b7 b6)",
+        "(unstack b5 b2)",
+        "(stack b5 b4)",
+        "(unstack b1 b8)",
+        "(stack b1 b5)",
+        "(pick-up b8)",
+        "(stack b8 b7)"
+      ],
+      "search": "bfs",
+      "status": "solved",
+      "wall_time_sec": 0.6911629328969866
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 64,
+      "max_nodes": 1000000,
+      "plan": [
+        "(unstack b3 b6)",
+        "(put-down b3)",
+        "(unstack b6 b4)",
+        "(stack b6 b3)",
+        "(unstack b4 b1)",
+        "(put-down b4)",
+        "(unstack b7 b5)",
+        "(stack b7 b6)",
+        "(unstack b1 b8)",
+        "(stack b1 b5)",
+        "(pick-up b8)",
+        "(stack b8 b7)",
+        "(unstack b1 b5)",
+        "(put-down b1)",
+        "(unstack b5 b2)",
+        "(stack b5 b4)",
+        "(pick-up b1)",
+        "(stack b1 b5)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.0039106858894228935
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 107,
+      "max_nodes": 1000000,
+      "plan": [
+        "(unstack b3 b6)",
+        "(put-down b3)",
+        "(unstack b6 b4)",
+        "(stack b6 b3)",
+        "(unstack b7 b5)",
+        "(stack b7 b6)",
+        "(unstack b4 b1)",
+        "(put-down b4)",
+        "(unstack b1 b8)",
+        "(stack b1 b5)",
+        "(pick-up b8)",
+        "(stack b8 b7)",
+        "(unstack b1 b5)",
+        "(put-down b1)",
+        "(unstack b5 b2)",
+        "(stack b5 b4)",
+        "(pick-up b1)",
+        "(stack b1 b5)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.004584125010296702
+    }
+  }
+}

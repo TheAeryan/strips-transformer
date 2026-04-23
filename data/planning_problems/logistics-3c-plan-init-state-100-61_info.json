@@ -1,0 +1,85 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 23743,
+      "max_nodes": 1000000,
+      "plan": [
+        "(fly ap0 a2 a1)",
+        "(load t0 p0 l00)",
+        "(drive t0 l00 a0 c0)",
+        "(load ap0 p1 a1)",
+        "(fly ap0 a1 a0)",
+        "(unload t0 p0 a0)",
+        "(load ap0 p0 a0)",
+        "(unload ap0 p1 a0)",
+        "(fly ap0 a0 a2)",
+        "(load t0 p1 a0)",
+        "(drive t0 a0 l00 c0)",
+        "(unload ap0 p0 a2)",
+        "(load t2 p0 a2)",
+        "(drive t2 a2 l20 c2)",
+        "(unload t2 p0 l20)",
+        "(unload t0 p1 l00)"
+      ],
+      "search": "bfs",
+      "status": "solved",
+      "wall_time_sec": 0.1087095148395747
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 115,
+      "max_nodes": 1000000,
+      "plan": [
+        "(load t0 p0 l00)",
+        "(drive t0 l00 a0 c0)",
+        "(unload t0 p0 a0)",
+        "(fly ap0 a2 a0)",
+        "(load ap0 p0 a0)",
+        "(fly ap0 a0 a1)",
+        "(load ap0 p1 a1)",
+        "(fly ap0 a1 a0)",
+        "(unload ap0 p1 a0)",
+        "(fly ap0 a0 a2)",
+        "(load t0 p1 a0)",
+        "(drive t0 a0 l00 c0)",
+        "(unload ap0 p0 a2)",
+        "(load t2 p0 a2)",
+        "(drive t2 a2 l20 c2)",
+        "(unload t2 p0 l20)",
+        "(unload t0 p1 l00)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.0037089879624545574
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 628,
+      "max_nodes": 1000000,
+      "plan": [
+        "(drive t0 l00 a0 c0)",
+        "(fly ap0 a2 a1)",
+        "(load ap0 p1 a1)",
+        "(fly ap0 a1 a0)",
+        "(unload ap0 p1 a0)",
+        "(load t0 p1 a0)",
+        "(drive t0 a0 l00 c0)",
+        "(unload t0 p1 l00)",
+        "(load t0 p0 l00)",
+        "(drive t0 l00 a0 c0)",
+        "(unload t0 p0 a0)",
+        "(load ap0 p0 a0)",
+        "(fly ap0 a0 a2)",
+        "(unload ap0 p0 a2)",
+        "(load t2 p0 a2)",
+        "(drive t2 a2 l20 c2)",
+        "(unload t2 p0 l20)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.016553852939978242
+    }
+  }
+}

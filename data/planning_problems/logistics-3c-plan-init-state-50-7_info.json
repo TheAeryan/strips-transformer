@@ -1,0 +1,53 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 3077,
+      "max_nodes": 1000000,
+      "plan": [
+        "(load t1 p1 l10)",
+        "(drive t1 l10 a1 c1)",
+        "(unload t1 p1 a1)",
+        "(load ap0 p1 a1)",
+        "(fly ap0 a1 a0)",
+        "(unload ap0 p1 a0)"
+      ],
+      "search": "bfs",
+      "status": "solved",
+      "wall_time_sec": 0.014807673171162605
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 36,
+      "max_nodes": 1000000,
+      "plan": [
+        "(load t1 p1 l10)",
+        "(drive t1 l10 a1 c1)",
+        "(unload t1 p1 a1)",
+        "(load ap0 p1 a1)",
+        "(fly ap0 a1 a0)",
+        "(unload ap0 p1 a0)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.0019062790088355541
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 142,
+      "max_nodes": 1000000,
+      "plan": [
+        "(load t1 p1 l10)",
+        "(drive t1 l10 a1 c1)",
+        "(unload t1 p1 a1)",
+        "(load ap0 p1 a1)",
+        "(fly ap0 a1 a0)",
+        "(unload ap0 p1 a0)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.0033108058851212263
+    }
+  }
+}

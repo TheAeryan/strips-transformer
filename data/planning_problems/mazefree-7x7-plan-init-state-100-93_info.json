@@ -1,0 +1,86 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 48,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p44 p45)",
+        "(move p45 p38)",
+        "(move p38 p39)",
+        "(move p39 p40)",
+        "(move p40 p47)",
+        "(move p47 p48)",
+        "(move p48 p49)",
+        "(move p49 p42)",
+        "(move p42 p35)",
+        "(move p35 p34)",
+        "(move p34 p27)",
+        "(move p27 p20)",
+        "(move p20 p13)",
+        "(move p13 p6)",
+        "(move p6 p5)",
+        "(move p5 p4)",
+        "(move p4 p3)"
+      ],
+      "search": "bfs",
+      "status": "solved",
+      "wall_time_sec": 0.000772212166339159
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 19,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p44 p45)",
+        "(move p45 p38)",
+        "(move p38 p39)",
+        "(move p39 p40)",
+        "(move p40 p47)",
+        "(move p47 p48)",
+        "(move p48 p49)",
+        "(move p49 p42)",
+        "(move p42 p35)",
+        "(move p35 p34)",
+        "(move p34 p27)",
+        "(move p27 p20)",
+        "(move p20 p13)",
+        "(move p13 p6)",
+        "(move p6 p5)",
+        "(move p5 p4)",
+        "(move p4 p3)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.0018681311048567295
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 22,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p44 p45)",
+        "(move p45 p38)",
+        "(move p38 p39)",
+        "(move p39 p40)",
+        "(move p40 p47)",
+        "(move p47 p48)",
+        "(move p48 p49)",
+        "(move p49 p42)",
+        "(move p42 p35)",
+        "(move p35 p34)",
+        "(move p34 p27)",
+        "(move p27 p20)",
+        "(move p20 p13)",
+        "(move p13 p6)",
+        "(move p6 p5)",
+        "(move p5 p4)",
+        "(move p4 p3)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.0013849139213562012
+    }
+  }
+}

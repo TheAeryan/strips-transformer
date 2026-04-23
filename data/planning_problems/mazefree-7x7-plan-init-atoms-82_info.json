@@ -1,0 +1,86 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 47,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p5 p4)",
+        "(move p4 p3)",
+        "(move p3 p2)",
+        "(move p2 p9)",
+        "(move p9 p16)",
+        "(move p16 p23)",
+        "(move p23 p30)",
+        "(move p30 p29)",
+        "(move p29 p36)",
+        "(move p36 p43)",
+        "(move p43 p44)",
+        "(move p44 p45)",
+        "(move p45 p46)",
+        "(move p46 p47)",
+        "(move p47 p48)",
+        "(move p48 p41)",
+        "(move p41 p42)"
+      ],
+      "search": "bfs",
+      "status": "solved",
+      "wall_time_sec": 0.0007676759269088507
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 21,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p5 p4)",
+        "(move p4 p3)",
+        "(move p3 p2)",
+        "(move p2 p9)",
+        "(move p9 p16)",
+        "(move p16 p23)",
+        "(move p23 p30)",
+        "(move p30 p29)",
+        "(move p29 p36)",
+        "(move p36 p43)",
+        "(move p43 p44)",
+        "(move p44 p45)",
+        "(move p45 p46)",
+        "(move p46 p47)",
+        "(move p47 p48)",
+        "(move p48 p41)",
+        "(move p41 p42)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.0019504488445818424
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 22,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p5 p4)",
+        "(move p4 p3)",
+        "(move p3 p2)",
+        "(move p2 p9)",
+        "(move p9 p16)",
+        "(move p16 p23)",
+        "(move p23 p30)",
+        "(move p30 p29)",
+        "(move p29 p36)",
+        "(move p36 p43)",
+        "(move p43 p44)",
+        "(move p44 p45)",
+        "(move p45 p46)",
+        "(move p46 p47)",
+        "(move p47 p48)",
+        "(move p48 p41)",
+        "(move p41 p42)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.000849525909870863
+    }
+  }
+}

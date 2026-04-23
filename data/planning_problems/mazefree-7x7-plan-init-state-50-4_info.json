@@ -1,0 +1,86 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 45,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p2 p1)",
+        "(move p1 p8)",
+        "(move p8 p15)",
+        "(move p15 p22)",
+        "(move p22 p23)",
+        "(move p23 p24)",
+        "(move p24 p25)",
+        "(move p25 p26)",
+        "(move p26 p33)",
+        "(move p33 p34)",
+        "(move p34 p35)",
+        "(move p35 p28)",
+        "(move p28 p21)",
+        "(move p21 p20)",
+        "(move p20 p13)",
+        "(move p13 p6)",
+        "(move p6 p7)"
+      ],
+      "search": "bfs",
+      "status": "solved",
+      "wall_time_sec": 0.0009115920402109623
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 22,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p2 p1)",
+        "(move p1 p8)",
+        "(move p8 p15)",
+        "(move p15 p22)",
+        "(move p22 p23)",
+        "(move p23 p24)",
+        "(move p24 p25)",
+        "(move p25 p26)",
+        "(move p26 p33)",
+        "(move p33 p34)",
+        "(move p34 p35)",
+        "(move p35 p28)",
+        "(move p28 p21)",
+        "(move p21 p20)",
+        "(move p20 p13)",
+        "(move p13 p6)",
+        "(move p6 p7)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.001906955149024725
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 22,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p2 p1)",
+        "(move p1 p8)",
+        "(move p8 p15)",
+        "(move p15 p22)",
+        "(move p22 p23)",
+        "(move p23 p24)",
+        "(move p24 p25)",
+        "(move p25 p26)",
+        "(move p26 p33)",
+        "(move p33 p34)",
+        "(move p34 p35)",
+        "(move p35 p28)",
+        "(move p28 p21)",
+        "(move p21 p20)",
+        "(move p20 p13)",
+        "(move p13 p6)",
+        "(move p6 p7)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.0008342929650098085
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 45,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p45 p44)",
+        "(move p44 p37)",
+        "(move p37 p36)",
+        "(move p36 p29)",
+        "(move p29 p22)",
+        "(move p22 p15)",
+        "(move p15 p8)",
+        "(move p8 p1)",
+        "(move p1 p2)",
+        "(move p2 p3)",
+        "(move p3 p4)",
+        "(move p4 p5)",
+        "(move p5 p6)",
+        "(move p6 p13)",
+        "(move p13 p20)",
+        "(move p20 p27)",
+        "(move p27 p34)"
+      ],
+      "search": "bfs",
+      "status": "solved",
+      "wall_time_sec": 0.0007385129574686289
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 22,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p45 p44)",
+        "(move p44 p37)",
+        "(move p37 p36)",
+        "(move p36 p29)",
+        "(move p29 p22)",
+        "(move p22 p15)",
+        "(move p15 p8)",
+        "(move p8 p1)",
+        "(move p1 p2)",
+        "(move p2 p3)",
+        "(move p3 p4)",
+        "(move p4 p5)",
+        "(move p5 p6)",
+        "(move p6 p13)",
+        "(move p13 p20)",
+        "(move p20 p27)",
+        "(move p27 p34)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.0019261420238763094
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 22,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p45 p44)",
+        "(move p44 p37)",
+        "(move p37 p36)",
+        "(move p36 p29)",
+        "(move p29 p22)",
+        "(move p22 p15)",
+        "(move p15 p8)",
+        "(move p8 p1)",
+        "(move p1 p2)",
+        "(move p2 p3)",
+        "(move p3 p4)",
+        "(move p4 p5)",
+        "(move p5 p6)",
+        "(move p6 p13)",
+        "(move p13 p20)",
+        "(move p20 p27)",
+        "(move p27 p34)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.0028254049830138683
+    }
+  }
+}

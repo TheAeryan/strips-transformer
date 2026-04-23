@@ -1,0 +1,86 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 4535585,
+      "max_nodes": 1000000,
+      "plan": null,
+      "search": "bfs",
+      "status": "out_of_states",
+      "wall_time_sec": 18.69301638752222
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 123,
+      "max_nodes": 1000000,
+      "plan": [
+        "(board c2 p0)",
+        "(sail p0 p5)",
+        "(debark c2 p5)",
+        "(board c1 p5)",
+        "(sail p5 p3)",
+        "(debark c1 p3)",
+        "(board c4 p3)",
+        "(sail p3 p4)",
+        "(debark c4 p4)",
+        "(board c5 p4)",
+        "(sail p4 p3)",
+        "(debark c5 p3)",
+        "(board c6 p3)",
+        "(sail p3 p5)",
+        "(debark c6 p5)",
+        "(board c3 p5)",
+        "(sail p5 p0)",
+        "(debark c3 p0)",
+        "(sail p0 p1)",
+        "(board c0 p1)",
+        "(sail p1 p0)",
+        "(debark c0 p0)",
+        "(sail p0 p5)",
+        "(board c7 p5)",
+        "(sail p5 p6)",
+        "(debark c7 p6)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.005072648636996746
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 212,
+      "max_nodes": 1000000,
+      "plan": [
+        "(board c2 p0)",
+        "(sail p0 p5)",
+        "(debark c2 p5)",
+        "(board c1 p5)",
+        "(sail p5 p3)",
+        "(debark c1 p3)",
+        "(board c4 p3)",
+        "(sail p3 p4)",
+        "(debark c4 p4)",
+        "(board c5 p4)",
+        "(sail p4 p3)",
+        "(debark c5 p3)",
+        "(board c6 p3)",
+        "(sail p3 p5)",
+        "(debark c6 p5)",
+        "(board c3 p5)",
+        "(sail p5 p0)",
+        "(debark c3 p0)",
+        "(sail p0 p1)",
+        "(board c0 p1)",
+        "(sail p1 p0)",
+        "(debark c0 p0)",
+        "(sail p0 p5)",
+        "(board c7 p5)",
+        "(sail p5 p6)",
+        "(debark c7 p6)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.0039841849356889725
+    }
+  }
+}

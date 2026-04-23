@@ -1,0 +1,92 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 13797501,
+      "max_nodes": 1000000,
+      "plan": null,
+      "search": "bfs",
+      "status": "out_of_states",
+      "wall_time_sec": 75.35300932638347
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 461,
+      "max_nodes": 1000000,
+      "plan": [
+        "(load t2 p2 l20)",
+        "(drive t2 l20 a2 c2)",
+        "(unload t2 p2 a2)",
+        "(drive t1 a1 l10 c1)",
+        "(load t1 p0 l10)",
+        "(drive t1 l10 a1 c1)",
+        "(unload t1 p0 a1)",
+        "(drive t3 a3 l30 c3)",
+        "(load t3 p3 l30)",
+        "(drive t3 l30 a3 c3)",
+        "(unload t3 p3 a3)",
+        "(drive t4 a4 l40 c4)",
+        "(load t4 p1 l40)",
+        "(drive t4 l40 a4 c4)",
+        "(unload t4 p1 a4)",
+        "(fly ap0 a0 a1)",
+        "(load ap0 p0 a1)",
+        "(fly ap0 a1 a0)",
+        "(unload ap0 p0 a0)",
+        "(fly ap0 a0 a2)",
+        "(load ap0 p2 a2)",
+        "(fly ap0 a2 a3)",
+        "(load ap0 p3 a3)",
+        "(unload ap0 p2 a3)",
+        "(fly ap0 a3 a4)",
+        "(load ap0 p1 a4)",
+        "(unload ap0 p3 a4)",
+        "(fly ap0 a4 a0)",
+        "(unload ap0 p1 a0)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.014989573508501053
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 7457,
+      "max_nodes": 1000000,
+      "plan": [
+        "(fly ap0 a0 a2)",
+        "(load t2 p2 l20)",
+        "(drive t2 l20 a2 c2)",
+        "(unload t2 p2 a2)",
+        "(load ap0 p2 a2)",
+        "(fly ap0 a2 a3)",
+        "(unload ap0 p2 a3)",
+        "(drive t3 a3 l30 c3)",
+        "(load t3 p3 l30)",
+        "(drive t3 l30 a3 c3)",
+        "(unload t3 p3 a3)",
+        "(load ap0 p3 a3)",
+        "(fly ap0 a3 a4)",
+        "(unload ap0 p3 a4)",
+        "(drive t4 a4 l40 c4)",
+        "(load t4 p1 l40)",
+        "(drive t4 l40 a4 c4)",
+        "(unload t4 p1 a4)",
+        "(load ap0 p1 a4)",
+        "(fly ap0 a4 a0)",
+        "(unload ap0 p1 a0)",
+        "(drive t1 a1 l10 c1)",
+        "(fly ap0 a0 a1)",
+        "(load t1 p0 l10)",
+        "(drive t1 l10 a1 c1)",
+        "(unload t1 p0 a1)",
+        "(load ap0 p0 a1)",
+        "(fly ap0 a1 a0)",
+        "(unload ap0 p0 a0)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.211987080052495
+    }
+  }
+}

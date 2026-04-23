@@ -1,0 +1,87 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 23868,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move t1 p5 p2)",
+        "(move t2 p8 p5)",
+        "(move t7 p9 p8)",
+        "(move t5 p6 p9)",
+        "(move t2 p5 p6)",
+        "(move t1 p2 p5)",
+        "(move t8 p3 p2)",
+        "(move t2 p6 p3)",
+        "(move t5 p9 p6)",
+        "(move t7 p8 p9)",
+        "(move t1 p5 p8)",
+        "(move t3 p4 p5)",
+        "(move t4 p7 p4)",
+        "(move t1 p8 p7)",
+        "(move t7 p9 p8)",
+        "(move t5 p6 p9)"
+      ],
+      "search": "bfs",
+      "status": "solved",
+      "wall_time_sec": 0.16607294045388699
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 62,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move t1 p5 p2)",
+        "(move t2 p8 p5)",
+        "(move t7 p9 p8)",
+        "(move t5 p6 p9)",
+        "(move t2 p5 p6)",
+        "(move t1 p2 p5)",
+        "(move t8 p3 p2)",
+        "(move t2 p6 p3)",
+        "(move t5 p9 p6)",
+        "(move t7 p8 p9)",
+        "(move t1 p5 p8)",
+        "(move t3 p4 p5)",
+        "(move t4 p7 p4)",
+        "(move t1 p8 p7)",
+        "(move t7 p9 p8)",
+        "(move t5 p6 p9)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.004816116765141487
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 479,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move t8 p3 p2)",
+        "(move t5 p6 p3)",
+        "(move t7 p9 p6)",
+        "(move t2 p8 p9)",
+        "(move t1 p5 p8)",
+        "(move t3 p4 p5)",
+        "(move t4 p7 p4)",
+        "(move t1 p8 p7)",
+        "(move t2 p9 p8)",
+        "(move t7 p6 p9)",
+        "(move t5 p3 p6)",
+        "(move t8 p2 p3)",
+        "(move t3 p5 p2)",
+        "(move t2 p8 p5)",
+        "(move t7 p9 p8)",
+        "(move t5 p6 p9)",
+        "(move t2 p5 p6)",
+        "(move t3 p2 p5)",
+        "(move t8 p3 p2)",
+        "(move t2 p6 p3)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.007420303300023079
+    }
+  }
+}

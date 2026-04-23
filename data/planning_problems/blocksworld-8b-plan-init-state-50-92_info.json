@@ -1,0 +1,86 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 1952643,
+      "max_nodes": 1000000,
+      "plan": null,
+      "search": "bfs",
+      "status": "out_of_states",
+      "wall_time_sec": 10.956237122183666
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 171,
+      "max_nodes": 1000000,
+      "plan": [
+        "(unstack b6 b7)",
+        "(put-down b6)",
+        "(unstack b7 b1)",
+        "(put-down b7)",
+        "(unstack b3 b2)",
+        "(stack b3 b7)",
+        "(unstack b1 b8)",
+        "(stack b1 b2)",
+        "(pick-up b8)",
+        "(stack b8 b6)",
+        "(pick-up b4)",
+        "(stack b4 b8)",
+        "(unstack b1 b2)",
+        "(put-down b1)",
+        "(unstack b2 b5)",
+        "(put-down b2)",
+        "(pick-up b1)",
+        "(stack b1 b2)",
+        "(pick-up b5)",
+        "(stack b5 b4)",
+        "(unstack b1 b2)",
+        "(put-down b1)",
+        "(pick-up b2)",
+        "(stack b2 b5)",
+        "(pick-up b1)",
+        "(stack b1 b2)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.007311756024137139
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 1139,
+      "max_nodes": 1000000,
+      "plan": [
+        "(unstack b6 b7)",
+        "(put-down b6)",
+        "(unstack b7 b1)",
+        "(put-down b7)",
+        "(unstack b3 b2)",
+        "(stack b3 b7)",
+        "(unstack b1 b8)",
+        "(stack b1 b2)",
+        "(pick-up b8)",
+        "(stack b8 b6)",
+        "(pick-up b4)",
+        "(stack b4 b8)",
+        "(unstack b1 b2)",
+        "(put-down b1)",
+        "(unstack b2 b5)",
+        "(put-down b2)",
+        "(pick-up b1)",
+        "(stack b1 b2)",
+        "(pick-up b5)",
+        "(stack b5 b4)",
+        "(unstack b1 b2)",
+        "(put-down b1)",
+        "(pick-up b2)",
+        "(stack b2 b5)",
+        "(pick-up b1)",
+        "(stack b1 b2)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.012996242847293615
+    }
+  }
+}

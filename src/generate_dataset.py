@@ -17,7 +17,7 @@ NOTE2: this code works even for PDDL domains with negative preconditions (i.e., 
 import argparse
 from pathlib import Path
 from copy import deepcopy
-from random import choice, randint
+from random import choice, randint, sample, random
 import itertools
 import yaml
 import json
@@ -25,24 +25,11 @@ import os
 from os.path import dirname, abspath
 from lifted_pddl import Parser
 from lightning.pytorch import seed_everything
+from concurrent.futures import ProcessPoolExecutor, as_completed
 
 import sys
 
 from constants_and_utils import DATASET_EXTENSION, FlowStyleList, remove_if_exists
-
-def parse_problem(x):
-    """
-    x can be either a string or a list of strings.
-    """
-    if ',' in x:
-        x = x.replace(' ', '').split(',')
-        # Check each element in the list is a string
-        if not all(isinstance(elem, str) for elem in x):
-            raise argparse.ArgumentTypeError("All elements in the list must be strings.")
-        return x
-    else:
-        x = x.replace(' ','')
-        return [x]
 
 def parse_length(x):
     """
@@ -63,8 +50,8 @@ def parse_length(x):
             # Make sure each part is an integer and min < max
             try:
                 a, b = int(parts[0]), int(parts[1])
-                if a >= b:
-                    raise argparse.ArgumentTypeError("Minimum length must be less than maximum length.")
+                if a > b:
+                    raise argparse.ArgumentTypeError("Minimum length must be less or equal than maximum length.")
                 return (a, b)
             except ValueError:
                 raise argparse.ArgumentTypeError(error_msg)
@@ -74,35 +61,47 @@ def parse_length(x):
 
 def parse_args():
     parser = argparse.ArgumentParser(description="Generate a dataset from a PDDL domain and problem.")
+    parser.add_argument('--partial-grounding', action='store_true', help=("If true, we do partial grounding. To obtain the set of ground actions, we execute N traces, each with M actions from the initial state of each problem"
+                                                                          "and store all the ground actions that are applicable. Then the set of ground actions is formed by those actions that were applicable in at least one state."
+                                                                          "Finally, we ensure that the set of ground actions is the same for each problem, otherwise raising an exception."))
+    parser.add_argument('--assert-same-actions', action='store_true', help="Only used if --partial-grounding. If true, we ensure all the dataset problems have the same set of applicable ground actions, and raise an Exception otherwise.")
     parser.add_argument('--name', type=str, required=True, help='Name of the dataset (without the YAML extension), e.g., "bw_train_0".')
     parser.add_argument('--domains-dir', type=Path, default='data/domains', help='Path to the domains directory.')
-    parser.add_argument('--problems-dir', type=Path, default='data/problems', help='Path to the problems directory.')
+    parser.add_argument('--problems-dir', type=Path, default='data/dataset_problems', help='Path to the problems directory uses for generating the dataset traces.')
     parser.add_argument('--datasets-dir', type=Path, default='data/datasets', help='Path to the datasets directory.')
     parser.add_argument('--mode', choices=('missing', 'supersede'), default='missing', help='What to do if the dataset already exists. "missing" will do nothing, while "supersede" will overwrite the existing dataset.')
     parser.add_argument('--domain', type=str, required=True, help='Name of the domain file, without PDDL extension (e.g., "blocksworld").')
-    parser.add_argument('--problems', type=parse_problem, required=True, help=('Name of the problem files to generate traces from, without PDDL extension, separated by commas (e.g., "blocksworld_0, blocksworld_1").'
-                                                                               'If the generation mode is "exhaustive", this must be a single problem file.'))
+    parser.add_argument('--problems', nargs='+', required=True, help=('Name of the problem files to generate traces from, without PDDL extension, separated by spaces (e.g., "blocksworld_0 blocksworld_1").'))
     parser.add_argument('--verbose', action='store_true')
-   
-    subparsers = parser.add_subparsers(title='generation_mode', dest='generation_mode', required=True, help='Choose the generation mode: random or exhaustive.')
 
-    # <Random generation>
-    random_parser = subparsers.add_parser('random',help='Traces are generated at random.')
-    random_parser.add_argument('--valid-traces', type=int, required=True, help='Total number of valid traces to generate across all problems.')
-    random_parser.add_argument('--invalid-traces', type=int, required=True, help='Total number of invalid traces to generate across all problems.')
-    random_parser.add_argument('--length', type=parse_length, required=True, help=('Either a single integer, representing the maximum length of each trace,'
-                                                                            'or a range in the form "min,max", representing the minimum and maximum length of each trace.'))
-    random_parser.add_argument('--seed', type=int, default=1, help='Random seed for reproducibility.')
-
-    # <Exhaustive generation>
-    exhaustive_parser = subparsers.add_parser('exhaustive', help='Traces are generated exhaustively, with Breadth-First Search.')
+    parser.add_argument('--valid-traces', type=int, default=0, help='Total number of valid traces to generate across all problems.')
+    parser.add_argument('--invalid-traces', type=int, default=0, help='Total number of invalid traces to generate across all problems.')
+    parser.add_argument('--mixed-traces', type=int, default=0, help='Total number of mixed traces (i.e., traces with possibly several invalid actions) to generate across all problems.')
+    parser.add_argument('--mixed-traces-valid-perc', type=float, default=-1, help="Percentage of actions in mixed traces that are valid (i.e., with label 0). If -1, we use the real underlying distribution.")
     
+    parser.add_argument('--length', type=parse_length, required=True, help=('Either a single integer, representing the maximum length of each trace,'
+                                                                            'or a range in the form "min,max", representing the minimum and maximum length of each trace.'
+                                                                            'Lenght is without considering the setup actions added to the trace.'))
+    parser.add_argument('--seed', type=int, default=1, help='Random seed for reproducibility.')
+
+    # <Init setup actions>
+    parser.add_argument('--setup-init', type=str, required=True, choices=('all_true', 'state', 'atoms'), help=("Setup actions for the init state. If 'all_true', we don't add any setup init actions (since we assume the init state is all true)."
+                                                                                                                "If 'state', we add to the start of each trace the action init-sX, if the init state of the trace is from the problem pX."
+                                                                                                                "If 'atoms', we add to the start of each trace the action init-start and, then, actions init-<atom> for each atom in the init state of the trace "
+                                                                                                                "that is included in the init-atoms-problem file provided."))
+    parser.add_argument('--init-atoms-problem', type=Path, default=None, help=("Only used if --setup-inint is 'atoms'. Name (without .PDDL) of the problem containing in :init all the atoms used to create the init-<atom> setup actions."))
+
+    # <Goal setup actions>
+    parser.add_argument('--setup-goal', type=str, choices=('none', 'atoms'), required=True, help='If "atoms", we add setup goal actions to the trace.')
+    parser.add_argument('--goal-atoms-problem', type=Path, default=None, help=('Only used if --setup-goal is "atoms". Name (without .PDDL) of the problem containing in :init all the atoms used to create the goal-<atom> setup actions.'))
+
     args = parser.parse_args()
     return args
 
 def validate_and_process_args(args):
-    if args.generation_mode not in ['random', 'exhaustive']:
-        raise argparse.ArgumentTypeError(f"Invalid generation mode '{args.generation_mode}'. Choose either 'random' or 'exhaustive'.")
+    # >> Make sure we don't forget --partial-grounding for logistics
+    if args.domain in {'npuzzle'} and not args.partial_grounding:
+        raise Exception(">> Use --partial-grounding when generating datasets for npuzzle!!") 
 
     # Convert from names to paths and make sure they exist
     args.domain = args.domains_dir / (args.domain + '.pddl')
@@ -115,18 +114,57 @@ def validate_and_process_args(args):
         if not problem.is_file():
             raise FileNotFoundError(f"Problem file '{problem}' does not exist.")
 
-    if args.generation_mode == 'exhaustive' and len(args.problems) != 1:
-        raise argparse.ArgumentTypeError("In exhaustive generation mode, only one problem file is allowed.")
+    if args.setup_init == 'atoms':
+        assert args.init_atoms_problem is not None, "--init-atoms-problem must be provided if --setup-init is 'atoms'."
+        args.init_atoms_problem = args.problems_dir / args.init_atoms_problem.with_suffix('.pddl')
+
+        if not args.init_atoms_problem.is_file():
+            raise FileNotFoundError(f"Init atoms problem file '{args.init_atoms_problem}' does not exist.")
+    else:
+        args.init_atoms_problem = None
+
+    if args.setup_goal == 'atoms':
+        assert args.goal_atoms_problem is not None, "--goal-atoms-problem must be provided if --setup-goal is 'atoms'."
+        args.goal_atoms_problem = args.problems_dir / args.goal_atoms_problem.with_suffix('.pddl')
+
+        if not args.goal_atoms_problem.is_file():
+            raise FileNotFoundError(f"Goal atoms problem file '{args.goal_atoms_problem}' does not exist.")
+    else:
+        args.goal_atoms_problem = None
+
+    assert args.mixed_traces_valid_perc == -1 or (args.mixed_traces_valid_perc > 0 and args.mixed_traces_valid_perc < 1), "--mixed-traces-valid-perc must be between 0 and 1 or equal to -1"
 
 def action_to_str(action):
     """
-    Helper function to convert an action from a tuple ('action_name', (obj1, obj2, ...)) to a string representation 'action_name(obj1_obj2_...)'.
+    Helper function to convert an action from a tuple ('action_name', (obj1, obj2, ...)) to a string representation 'action_name___obj1_obj2_...---'.
     
     NOTE: we use '_' instead of ',' to separate objects because YAML already uses commas to separate list elements.
+          Also, we use ___ and --- instead of parentheses, since PDDL does not support parentheses in action names.
     """
     action_name, params = action
-    return f"{action_name}({'_'.join(map(str, params))})"
+    return f"{action_name}___{'_'.join(map(str, params))}---"
 
+def atom_to_str(atom):
+    """
+    Helper function to convert an atom from a tuple (pred_name, (obj1, obj2, ...)) to a string representation 'pred_name___obj1_obj2_...---'.
+    """
+    pred_name, obj_inds = atom
+    return f"{pred_name}___{'_'.join(map(str, obj_inds))}---"
+
+def get_applicable_actions_as_list(parser):
+    """
+    Helper function to get the list of applicable actions where each action is represented as a tuple (action_name, parameters).
+    Lifted PDDL example output:
+        {'put-down': (), 'stack': (), 'pick-up': ((2,),), 'unstack': ((0, 1),(2,3))}
+    Associated str output:
+        (('pick-up',(2,)), ('unstack',(0,1)), ('unstack',(2,3)))
+
+    NOTE: for reproducibility, we always return the actions in the same order.
+    """
+    app_actions_dict = parser.get_applicable_actions()
+    app_actions = tuple(sorted((name, params) for name, param_tuples in app_actions_dict.items() for params in param_tuples if len(params) == len(set(params))))
+
+    return app_actions
 
 def get_ground_actions(parsers):
     """
@@ -169,26 +207,73 @@ def get_ground_actions(parsers):
     return ground_actions_list[0] # We can use the first one since they are all the same
 
 
-def get_applicable_actions_as_list(parser):
+def _get_partial_grounding_one_problem(domain, problem, num_traces, num_actions):
     """
-    Helper function to get the list of applicable actions where each action is represented as a tuple (action_name, parameters).
-    Lifted PDDL example output:
-        {'put-down': (), 'stack': (), 'pick-up': ((2,),), 'unstack': ((0, 1),(2,3))}
-    Associated str output:
-        (('pick-up',(2,)), ('unstack',(0,1)), ('unstack',(2,3)))
+    Compute the partial grounding (set of ground actions) for a single parser.
+    This runs in a separate process.
+    """
+    # Parse the current problem
+    curr_parser = Parser()
+    curr_parser.parse_domain(domain)
+    curr_parser.parse_problem(problem)
 
-    NOTE: for reproducibility, we always return the actions in the same order.
-    """
-    app_actions_dict = parser.get_applicable_actions()
-    actions = []
-    for name, param_tuples in app_actions_dict.items():
-        # skip any action with no applicable parameterizations
-        for params in param_tuples:
-            if len(params) == len(set(params)): # We skip actions with repeated parameters
-                actions.append((name, params))
+    # Backup init state of the problem
+    init_state = curr_parser.atoms
+    partial_actions = set()
+
+    for _ in range(num_traces):
+        curr_parser.set_current_state(init_state)
+
+        for _ in range(num_actions):
+            # Obtain the set of applicable actions
+            app_actions = get_applicable_actions_as_list(curr_parser)
+
+            if not app_actions:
+                # No more actions applicable in this state
+                break
+
+            # Execute a random action
+            chosen_action = choice(app_actions)
+            curr_parser.set_current_state(curr_parser.get_next_state(*chosen_action))
+
+            # Add the set of applicable actions to the partial grounding
+            partial_actions.update(app_actions)
+
+    return sorted(partial_actions)
+
+
+def get_partial_grounding(args, num_traces, num_actions, max_workers=-1):
+    if max_workers == -1:
+        max_workers = int(os.environ.get("SLURM_CPUS_PER_TASK", os.cpu_count() or 1)) # If the variable SLURM_CPUS_PER_TASK is not set, we use the number of CPUs available in the system
+    assert max_workers >= 1
     
-    return tuple(sorted(actions))
-    
+    # Compute partial grounding for each parser in parallel
+    with ProcessPoolExecutor(max_workers=max_workers) as executor:
+        futures = [
+            executor.submit(_get_partial_grounding_one_problem, args.domain, problem, num_traces, num_actions)
+            for problem in args.problems
+        ]
+        partial_actions_list = [f.result() for f in futures]
+
+    # If args.assert_same_actions, check that all sets of partial actions are the same
+    if args.assert_same_actions:
+        first = partial_actions_list[0]
+        if not all(pa == first for pa in partial_actions_list[1:]):
+            raise ValueError("[Error] The different problems have different sets of partial ground actions!")
+        
+        all_partial_actions = first
+
+    # Merge the set of ground actions of all the problems -> an action is applicable if it is applicable in at least one problem
+    else:
+        all_partial_actions_set = set()
+        for curr_actions in partial_actions_list:
+            all_partial_actions_set.update(set(curr_actions))
+
+        all_partial_actions = sorted(all_partial_actions_set)
+
+    return all_partial_actions
+
+
 def get_next_causal_state(curr_causal_state, action_schemas_dict, chosen_action):
     """
     Returns the next state resulting from the execution of chosen_action, while ignoring its preconditions.
@@ -223,26 +308,262 @@ def is_causally_applicable(curr_causal_state, action_schemas_dict, chosen_action
     lifted_preconds = action_schemas_dict[chosen_action[0]][1]
     ground_preconds = [(pre[0], pre[1], tuple([chosen_action[1][i] for i in pre[2]])) for pre in lifted_preconds]
 
+    # We make sure that all the preconditions are positive! (we do not allow STRIPS with negative preconditions)
+    assert all(pre[0] for pre in ground_preconds), f"There are negative preconditions!! - Preconditions: {ground_preconds}"
+
     # Check if the ground preconditions are either true or unknown in curr_causal_state
     # This is equivalent to checking that the opposite of the precondition is not in curr_causal_state
-    is_applicable = all((not pre[0], pre[1], pre[2]) not in curr_causal_state for pre in ground_preconds)
+    is_applicable = all((False, pre[1], pre[2]) not in curr_causal_state for pre in ground_preconds)
     return is_applicable
 
-def generate_random_traces(args, parsers, ground_actions, seed):
+def _get_truth_value_goal_atoms(parser, setup_goal_atoms):
+    """
+    Auxiliary function that returns a list where the ith position contains 0 if the ith atom in setup_goal_atoms is true in the current state of the parser
+    (given by parser.atoms) and 1 if it is false.
+    """
+    curr_state = parser.atoms
+    goal_atoms_truth = [0 if (goal_atom in curr_state) else 1 for goal_atom in setup_goal_atoms]
+
+    return goal_atoms_truth
+
+def _generate_random_traces_one_problem(index, args, problem, min_length, max_length, action_schemas_dict, ground_actions, setup_init_atoms, setup_goal_atoms, valid_traces_per_problem, invalid_traces_per_problem, max_retries=100):
+    """
+    Generate traces for one problem (the one given by parser).
+    """
+    use_IC = (args.setup_init == 'all_true') # We use IC for applicability only if we set the init state to all true
+
+    # Parse the current problem
+    parser = Parser()
+    parser.parse_domain(args.domain)
+    parser.parse_problem(problem)
+    parser_init_state = deepcopy(parser.atoms)
+
+    # We use a different seed for the traces in each problem, which is obtained from args.seed of the script arguments
+    seed_curr_problem = ((args.seed * 1000003) ^ index) % (2**32)
+    seed_everything(seed_curr_problem)
+
+    total_num_traces_per_problem = valid_traces_per_problem + invalid_traces_per_problem 
+    valid_traces_curr_problem, invalid_traces_curr_problem = [], []
+    goal_truth_vals_valid_traces, goal_truth_vals_invalid_traces = [], []
+
+    while len(valid_traces_curr_problem) + len(invalid_traces_curr_problem) < total_num_traces_per_problem:
+        label = 'valid' if len(valid_traces_curr_problem) < valid_traces_per_problem else 'invalid' # Check if we are generating a valid or invalid trace     
+        
+        # For IC, we need at least 2 actions to generate an invalid trace, so we set the minimum length to 2
+        # NOTE: if we use setup init actions, now the first action of the trace can be invalid! So we set min_length to 1 
+        if label == 'invalid':
+            if use_IC:
+                _min_length = max(2, min_length)
+            else:
+                _min_length = max(1, min_length)
+        else:
+            _min_length = min_length
+        
+        # Obtain the length of the current trace -> without considering setup actions
+        intended_length = randint(_min_length, max_length) # Length of the trace we want to generate
+        num_valid_actions = intended_length if label == 'valid' else intended_length-1 # If label=='invalid', then the last action must be invalid so we execute one fewer valid action
+
+        # We try to generate a valid/invalid trace of the intended length, up to a maximum number of retries
+        for _ in range(max_retries):
+            # Reset to the initial state of the problem
+            parser.set_current_state(parser_init_state)
+
+            # Add setup init actions
+            if args.setup_init == 'all_true':
+                curr_trace = [] # Since we also asume now the init-state is all-true, we do not need to add the setup action to the trace
+            elif args.setup_init == 'state':
+                curr_trace = [f"init-s{index}"]
+            elif args.setup_init == 'atoms': # We add init-start and then init-<atom> for each atom in the init state of the problem that is in setup_init_atoms
+                curr_trace = ['init-start']
+                setup_init_atoms_random = sample(list(setup_init_atoms), len(setup_init_atoms)) # Randomize the order of the init atoms
+
+                for atom in setup_init_atoms_random:
+                    if atom in parser_init_state:
+                        curr_trace.append(f"init-{atom_to_str(atom)}")
+
+            num_setup_init_actions = len(curr_trace)
+
+            # curr_causal_state contains the truth value of all atoms that have been affected by at least one action in the trace
+            # If an atom is not in curr_causal_state, then its truth value is unknown. If an action's precondition is not in curr_causal_state, then we assume it is satisfied.
+            curr_causal_state = set()
+
+            # Execute the valid actions
+            for i in range(num_valid_actions):
+                # Apply a random (applicable) action at the current state
+                applicable_actions = get_applicable_actions_as_list(parser) # NOTE: we know that applicable_actions will always be contained in the set of partial_ground actions (in case we use --partial-grounding)
+
+                if applicable_actions:
+                    chosen_action = choice(applicable_actions)
+
+                    curr_trace.append(action_to_str(chosen_action))
+                    parser.set_current_state(parser.get_next_state(chosen_action[0], chosen_action[1], check_action_applicability=False))
+
+                    # Apply the effects of the action to the current_causal_state -> only if we are using IC
+                    if use_IC:
+                        get_next_causal_state(curr_causal_state, action_schemas_dict, chosen_action)
+                else:
+                    break # No applicable actions, we stop here
+
+            # If the trace must be invalid, try to execute a final invalid action
+            # If we are using IC, an invalid action means one whose preconditions have been made false by previous actions in the trace
+            if label == 'invalid' and (len(curr_trace) - num_setup_init_actions) == num_valid_actions:
+               
+                if use_IC:              
+                    inapplicable_actions = [action for action in ground_actions if not is_causally_applicable(curr_causal_state, action_schemas_dict, action)]
+                else:
+                    applicable_actions = get_applicable_actions_as_list(parser)
+                    inapplicable_actions = [action for action in ground_actions if action not in applicable_actions]
+
+                if inapplicable_actions:
+                    chosen_action = choice(inapplicable_actions)
+                    curr_trace.append(action_to_str(chosen_action))
+
+            # We have a trace of the intended length, so we can stop here and append it to the set of (valid or invalid) generated traces
+            if (len(curr_trace) - num_setup_init_actions) == intended_length:
+                if label == 'valid' and curr_trace not in valid_traces_curr_problem: # We make sure the trace is not repeated
+                    valid_traces_curr_problem.append(curr_trace)
+
+                    # Compute the truth value of the goal atoms
+                    if args.setup_goal == 'atoms':
+                        goal_truth_vals = _get_truth_value_goal_atoms(parser, setup_goal_atoms)
+                        goal_truth_vals_valid_traces.append(goal_truth_vals)
+
+                elif label == 'invalid' and curr_trace not in invalid_traces_curr_problem:
+                    invalid_traces_curr_problem.append(curr_trace)
+
+                    # Compute the truth value of the goal atoms
+                    # Note that, even if label=='invalid', the state of the parser is the one before the invalid action
+                    if args.setup_goal == 'atoms':
+                        goal_truth_vals = _get_truth_value_goal_atoms(parser, setup_goal_atoms)
+                        goal_truth_vals_invalid_traces.append(goal_truth_vals)
+                
+                break 
+
+    print(f"\n> Finished generating traces for problem {problem.name}", flush=True)
+    
+    return valid_traces_curr_problem, invalid_traces_curr_problem, goal_truth_vals_valid_traces, goal_truth_vals_invalid_traces
+
+
+def _generate_mixed_traces_one_problem(index, args, problem, min_length, max_length, action_schemas_dict, ground_actions, setup_init_atoms, setup_goal_atoms, mixed_traces_per_problem):
+    """
+    Generates mixed traces for one problem, where traces can contain valid and invalid actions at any position.
+    """
+    use_IC = (args.setup_init == 'all_true') # We use IC for applicability only if we set the init state to all true
+
+    # Parse the current problem
+    parser = Parser()
+    parser.parse_domain(args.domain)
+    parser.parse_problem(problem)
+    parser_init_state = deepcopy(parser.atoms)
+
+    # We use a different seed for the traces in each problem, which is obtained from args.seed of the script arguments
+    seed_curr_problem = ((args.seed * 1000003) ^ index) % (2**32)
+    seed_everything(seed_curr_problem)
+
+    mixed_traces = []
+    goal_truth_vals = []
+    trace_labels = [] # 0 if an action is applicable and 1 if inapplicable
+
+    while len(mixed_traces) < mixed_traces_per_problem:
+        intended_length = randint(min_length, max_length) 
+
+        # Reset to the initial state of the problem
+        parser.set_current_state(parser_init_state)
+
+        # Add setup init actions
+        if args.setup_init == 'all_true':
+            curr_trace = [] # Since we also asume now the init-state is all-true, we do not need to add the setup action to the trace
+        elif args.setup_init == 'state':
+            curr_trace = [f"init-s{index}"]
+        elif args.setup_init == 'atoms': # We add init-start and then init-<atom> for each atom in the init state of the problem that is in setup_init_atoms
+            curr_trace = ['init-start']
+            setup_init_atoms_random = sample(list(setup_init_atoms), len(setup_init_atoms)) # Randomize the order of the init atoms
+
+            for atom in setup_init_atoms_random:
+                if atom in parser_init_state:
+                    curr_trace.append(f"init-{atom_to_str(atom)}")
+
+        num_setup_init_actions = len(curr_trace)
+        labels_curr_trace = [0]*num_setup_init_actions
+
+        curr_causal_state = set()
+        last_invalid_actions = set() # Used to avoid repeating the same invalid action in the same state
+
+        # Execute the actions
+        for i in range(intended_length):
+            # Choose a random action, regardless of whether it is applicable or not
+            # This way, we match the true underlying distribution
+            if args.mixed_traces_valid_perc == -1:
+                chosen_action = choice(ground_actions)
+                is_applicable = parser.is_action_applicable(chosen_action[0], chosen_action[1])
+
+                while not is_applicable and chosen_action in last_invalid_actions:
+                    chosen_action = choice(ground_actions)
+                    is_applicable = parser.is_action_applicable(chosen_action[0], chosen_action[1])
+ 
+            else: # Choose a valid action with prob args.mixed_traces_valid_perc           
+                applicable_actions = get_applicable_actions_as_list(parser) if not use_IC else \
+                                    [action for action in ground_actions if is_causally_applicable(curr_causal_state, action_schemas_dict, action)]
+                inapplicable_actions = [action for action in ground_actions if action not in applicable_actions]
+
+                assert applicable_actions or inapplicable_actions, "There are no applicable or inapplicable actions!"
+
+                # If there are only applicable actions, we sample from them. If there are only inapplicable actions, we sample from inapplicable actions.
+                # We assume there are always at least one applicable or inapplicable action
+                if (random() < args.mixed_traces_valid_perc and applicable_actions) or not inapplicable_actions:
+                    is_applicable = True
+                    chosen_action = choice(applicable_actions)
+                else:
+                    is_applicable = False
+                    chosen_action = choice(inapplicable_actions)
+                    while chosen_action in last_invalid_actions:
+                        chosen_action = choice(inapplicable_actions)
+
+            curr_trace.append(action_to_str(chosen_action))
+            labels_curr_trace.append(0 if is_applicable else 1)
+
+            if is_applicable:
+                parser.set_current_state(parser.get_next_state(chosen_action[0], chosen_action[1], check_action_applicability=False))
+                last_invalid_actions = set() # Reset invalid actions once the current state changes
+
+                if use_IC:
+                    get_next_causal_state(curr_causal_state, action_schemas_dict, chosen_action)
+            else:
+                last_invalid_actions.add(chosen_action)
+
+        # Compute truth value of goal actions
+        if args.setup_goal == 'atoms':
+            goal_truth_vals_curr_trace = _get_truth_value_goal_atoms(parser, setup_goal_atoms)
+            goal_truth_vals.append(goal_truth_vals_curr_trace)
+
+        # We append the info of the current trace to the info of all traces
+        mixed_traces.append(curr_trace)
+        trace_labels.append(labels_curr_trace)
+
+    print(f"\n> Finished generating mixed traces for problem {problem.name}", flush=True)
+
+    return mixed_traces, goal_truth_vals, trace_labels
+
+
+def generate_random_traces(args, parsers, ground_actions, setup_init_atoms, setup_goal_atoms, max_workers=-1):
     """
     Generate valid and invalid traces, according to the command line arguments, from the ground tasks associated with the PDDL domain and problems provided.
     Traces start from the initial state of a PDDL problem, so different traces may have different initial states.
 
-    <Applicability>
-    We only consider a trace inapplicable if it is internally inconsistent. In other words, an action is only considered inapplicable if a previous action
-    in the traces makes its preconditions false. In practice that means that:
-        - If an action is applicable from a given initial state, then it is applicable
-        - If an action is not applicable from a given initial state, then it is not applicable ONLY if a previous action makes its preconditions false. Therefore,
-          we only consider a subset of all the inapplicable actions (those due to internal trace inconsistencies).
+    If args.setup_init is all_true, we use internal consistency (IC) for applicability. Otherwise, we use standard applicability.
 
-    NOTE: when switching from one problem to another or from generating valid to invalid traces, we reset the random seed to @seed.
+    If args.setup_goal is 'atoms', we store the truth value of each atom in setup_goal_atoms in the final state of each valid trace, and the
+    before last final state of each invalid trace (i.e., before executing the invalid action).
+
+    @max_workers Number of parallel processes used for obtaining the traces. If -1, we use the number of CPUs.
+
+    NOTE: when switching from one problem to another or from generating valid to invalid traces, we reset the random seed to @args.seed.
           This is required to ensure that larger datasets contain all the traces of smaller datasets (e.g., toy_problem_100 contains all the traces of toy_problem_50).
     """
+    if max_workers == -1:
+        max_workers = int(os.environ.get("SLURM_CPUS_PER_TASK", os.cpu_count() or 1)) # If the variable SLURM_CPUS_PER_TASK is not set, we use the number of CPUs available in the system
+    assert max_workers >= 1
+
     # Action schemas in the domain, as a dictionary
     # Each action schema is an element key:value, where key=action_name and value=(action_params, action_preconds, action_effects)
     # Preconditions and effects are represented as (truth_value, pred_name, param_idxs)
@@ -250,172 +571,110 @@ def generate_random_traces(args, parsers, ground_actions, seed):
     
     # If only the maximum trace lenght is provided, we generate traces of length 1 to max_length
     if isinstance(args.length, int):
-        min_length, max_length = 1, args.length
+        # For IC, we use trace lengths with at least one action (to avoid empty traces). With setup init actions, we allow traces with no domain actions
+        min_length, max_length = (1, args.length) if (args.setup_init == 'all_true') else (0, args.length)
     else:
         min_length, max_length = args.length
 
     # Generate the valid and invalid traces for each problem, each one associated with a different parser
     # We divide the number of valid and invalid traces by the number of problems, so that each problem contributes equally to the dataset
-    valid_traces, invalid_traces = [], []
     valid_traces_per_problem = args.valid_traces // len(parsers)
     invalid_traces_per_problem = args.invalid_traces // len(parsers)
-    total_num_traces_per_problem = valid_traces_per_problem + invalid_traces_per_problem
+    mixed_traces_per_problem = args.mixed_traces // len(parsers)
 
-    # Generate traces for the current problem/parser/initial state
-    for parser_idx, parser in enumerate(parsers):
-        valid_traces_curr_problem, invalid_traces_curr_problem = [], []
-        
-        seed_everything(seed) # Generating the first valid trace for the current problem -> we reset the random seed
-        generated_invalid_traces = False # Flag to check if we have generated at least one invalid trace for the current problem, to reset the random seed
+    # We assign one job to each problem (i.e., parser)
+    # This way we obtain the traces of the different problems in parallel
+    valid_traces = []
+    invalid_traces = []
+    valid_traces_problems = [] # For each valid trace, we store the index of the problem it belongs to
+    invalid_traces_problems = [] # For each invalid trace, we store the index of the problem it belongs to
+    goal_truth_vals_valid_traces = [] # If args.setup_goal is 'atoms', we store here the truth value of each goal atom in each valid trace
+    goal_truth_vals_invalid_traces = [] # and here for invalid traces
 
-        if args.verbose:
-            print(f"\n>> Generating traces for problem {args.problems[parser_idx].stem}")
+    with ProcessPoolExecutor(max_workers=max_workers) as executor:
+        futures = [executor.submit(_generate_random_traces_one_problem, ind, args, problem, min_length, max_length, action_schemas_dict, ground_actions, setup_init_atoms, setup_goal_atoms, valid_traces_per_problem, invalid_traces_per_problem) \
+                   for ind, problem in enumerate(args.problems)]
 
-        while len(valid_traces_curr_problem) + len(invalid_traces_curr_problem) < total_num_traces_per_problem:
-            label = 'valid' if len(valid_traces_curr_problem) < valid_traces_per_problem else 'invalid' # Check if we are generating a valid or invalid trace     
-            min_length = 2 if label == 'invalid' and min_length < 2 else min_length # We need at least 2 actions to generate an invalid trace, so we set the minimum length to 2 if it is smaller
-            
-            # We reset the random seed when generating the first invalid trace of each problem
-            if label == 'invalid' and not generated_invalid_traces:
-                seed_everything(seed)
-                generated_invalid_traces = True
+        for ind, f_normal in enumerate(futures):
+            try:
+                valid_traces_curr_problem, invalid_traces_curr_problem, goal_truth_vals_valid_traces_curr_problem, \
+                goal_truth_vals_invalid_traces_curr_problem = f_normal.result()
+            except Exception as e:
+                print(f">>> There was an exception when obtaining traces for one problem! -- Exception: {e}", flush=True)
+                continue    
 
-            # Obtain the length of the current trace
-            intended_length = randint(min_length, max_length) # Length of the trace we want to generate
-            num_valid_actions = intended_length if label == 'valid' else intended_length-1 # If label=='invalid', then the last action must be invalid so we execute one fewer valid action
-
-            # We try to generate a valid/invalid trace of the intended length, up to a maximum number of retries
-            MAX_RETRIES = 5
-            for _ in range(MAX_RETRIES):
-                curr_parser = deepcopy(parser) # We need to create a new parser for each trace, as the parser's current state is modified by the actions
-                curr_trace = []
-                # curr_causal_state contains the truth value of all atoms that have been affected by at least one action in the trace
-                # If an atom is not in curr_causal_state, then its truth value is unknown. If an action's precondition is not in curr_causal_state, then we assume it is satisfied.
-                curr_causal_state = set() 
-
-                # Execute the valid actions
-                for i in range(num_valid_actions):
-                    # Apply a random (applicable) action at the current state
-                    applicable_actions = get_applicable_actions_as_list(curr_parser)
-
-                    if applicable_actions:
-                        chosen_action = choice(applicable_actions)
-                        curr_trace.append(action_to_str(chosen_action))
-                        curr_parser.set_current_state(curr_parser.get_next_state(*chosen_action)) # We use "*" to unpack the elements of the chosen_action tuple
-
-                        # Apply the effects of the action to the current_causal_state
-                        if label == 'invalid': # We only need to track the causal state when generating invalid traces
-                            get_next_causal_state(curr_causal_state, action_schemas_dict, chosen_action)
-                    else:
-                        break # No applicable actions, we stop here
-                
-                # If the trace must be invalid, try to execute a final invalid action
-                # An "invalid action" in this context means an action whose preconditions are unsatisfied by a previous action in the trace
-                if label == 'invalid' and len(curr_trace) == num_valid_actions:
-                    applicable_actions = get_applicable_actions_as_list(curr_parser)
-
-                    # Filter the actions which are NOT applicable at the current state AND are causally inapplicable
-                    causally_inapplicable_actions = [action for action in ground_actions if action not in applicable_actions and \
-                                                    not is_causally_applicable(curr_causal_state, action_schemas_dict, action)]
-
-                    if causally_inapplicable_actions:
-                        chosen_action = choice(causally_inapplicable_actions)
-                        curr_trace.append(action_to_str(chosen_action))
-
-                # We have a trace of the intended length, so we can stop here
-                if len(curr_trace) == intended_length:
-                    break 
-
-            if len(curr_trace) == intended_length:
-                if label == 'valid' and curr_trace not in valid_traces_curr_problem: # We make sure the trace is not repeated
-                    valid_traces_curr_problem.append(curr_trace)
-                    if args.verbose:
-                        print("> Generated valid trace:", curr_trace)
-
-                elif label == 'invalid' and curr_trace not in invalid_traces_curr_problem:
-                    invalid_traces_curr_problem.append(curr_trace)
-                    if args.verbose:
-                        print("> Generated invalid trace:", curr_trace)
-
-        # Add the valid and invalid traces of the current problem to the global lists
-        valid_traces.extend(valid_traces_curr_problem)
-        invalid_traces.extend(invalid_traces_curr_problem)
-    
-    return valid_traces, invalid_traces
-
-def generate_exhaustive_traces(verbose, parser, ground_actions):
-    """
-    Generate the minimal, complete set of valid and invalid traces required to train the model, given the existing set of ground actions.
-    We follow a breadth-first search (BFS)-like process in which we incrementally generate all possible traces: a, ab, abc....
-    For each action x \in A, we generate all the traces [tau x], where tau contains a subset of the actions in A (or all the actions) in any existing order.
-    Therefore, the number of existing traces is equal to |A|! x |A|, where |A| is the number of ground actions.
-    To avoid generating all these traces, we prune traces as soon as they become inapplicable (i.e., internally inconsistent).
-    For instance: if we generated [a b], and this trace is inapplicable, then we avoid generating any subsequent trace [a b tau].
-    """
-    valid_traces, invalid_traces = [], []
-    # Action schemas in the domain, as a dictionary
-    # Each action schema is an element key:value, where key=action_name and value=(action_params, action_preconds, action_effects)
-    # Preconditions and effects are represented as (truth_value, pred_name, param_idxs)
-    action_schemas_dict = {a[0]:tuple(a[1:]) for a in parser.actions}
-    
-    def generate_traces(curr_causal_state, curr_trace, next_action):
-        """
-        Recursive auxiliary function used to generate traces.
-        """
-        nonlocal valid_traces, invalid_traces # valid_traces and invalid_traces are not local variables, as they belong to the parent function
-
-        # Append next_action to the current trace
-        curr_trace.append(action_to_str(next_action))
-        
-        # Check if the new action is causally applicable or not
-        is_applicable = is_causally_applicable(curr_causal_state, action_schemas_dict, next_action)
-
-        # Store the trace, according to whether it is applicable
-        # Also, if the trace is applicable, continue executing actions
-        if is_applicable:
-            valid_traces.append(curr_trace)
-        else:
-            invalid_traces.append(curr_trace)
-
-        if verbose:
-            str_valid = 'valid' if is_applicable else 'invalid'
-            print(f"> Generated {str_valid} trace:", curr_trace)
-
-        # Continue applying actions if the current trace is applicable and has no repeated actions
-        # (e.g., once we obtain a trace like [b,a,c,a] (note how "a" is repeated), we stop)
-        if is_applicable and len(curr_trace) == len(set(curr_trace)):
-            # Obtain the next causal state associated with the action
-            get_next_causal_state(curr_causal_state, action_schemas_dict, next_action)
-
-            for a in ground_actions:
-                generate_traces(deepcopy(curr_causal_state), deepcopy(curr_trace), a)
-
-        
-    # curr_causal_state contains the truth value of all atoms that have been affected by at least one action in the trace
-    # If an atom is not in curr_causal_state, then its truth value is unknown. If an action's precondition is not in curr_causal_state, then we assume it is satisfied.
-    curr_causal_state = set() 
-    curr_trace = []
-
-    for a in ground_actions:
-        generate_traces(deepcopy(curr_causal_state), deepcopy(curr_trace), a)
-
-    return valid_traces, invalid_traces
+            valid_traces.extend(valid_traces_curr_problem)
+            invalid_traces.extend(invalid_traces_curr_problem)
+            valid_traces_problems.extend([ind]*len(valid_traces_curr_problem))
+            invalid_traces_problems.extend([ind]*len(invalid_traces_curr_problem))
+            goal_truth_vals_valid_traces.extend(goal_truth_vals_valid_traces_curr_problem)
+            goal_truth_vals_invalid_traces.extend(goal_truth_vals_invalid_traces_curr_problem)
 
 
-def save_dataset(ground_actions, valid_traces, invalid_traces, dataset_path):
+    # NEW
+    # Now we also obtain mixed traces, with possibly multiple invalid actions
+    mixed_traces = []
+    mixed_traces_problems = []
+    goal_truth_vals_mixed_traces = []
+    labels_mixed_traces = [] # For each action and trace, 0 if the action is valid and 1 if it is invalid
+
+    with ProcessPoolExecutor(max_workers=max_workers) as executor:
+        futures = [executor.submit(_generate_mixed_traces_one_problem, ind, args, problem, min_length, max_length, action_schemas_dict, ground_actions, setup_init_atoms, setup_goal_atoms, mixed_traces_per_problem) \
+                   for ind, problem in enumerate(args.problems)]
+
+        for ind, f_normal in enumerate(futures):
+            try:
+                mixed_traces_curr_problem, goal_truth_vals_curr_problem, labels_curr_problem = f_normal.result()
+            except Exception as e:
+                print(f">>> There was an exception when obtaining mixed traces for one problem! -- Exception: {e}", flush=True)
+                continue    
+
+            mixed_traces.extend(mixed_traces_curr_problem)
+            mixed_traces_problems.extend([ind]*len(mixed_traces_curr_problem))
+            goal_truth_vals_mixed_traces.extend(goal_truth_vals_curr_problem)
+            labels_mixed_traces.extend(labels_curr_problem)
+
+    return valid_traces, invalid_traces, mixed_traces, valid_traces_problems, invalid_traces_problems, mixed_traces_problems, goal_truth_vals_valid_traces, goal_truth_vals_invalid_traces, goal_truth_vals_mixed_traces, labels_mixed_traces
+
+
+def save_dataset(args, ground_actions, setup_init_atoms, setup_goal_atoms, valid_traces, invalid_traces, mixed_traces, valid_traces_problems, invalid_traces_problems, mixed_traces_problems,
+                 goal_truth_vals_valid_traces, goal_truth_vals_invalid_traces, goal_truth_vals_mixed_traces, labels_mixed_traces, dataset_path):
     """
     Saves the valid and invalid traces to a file in YAML format.
-    It also saves the list of ground actions.
+    It also saves the list of ground actions, including setup actions.
     """
     # Represent the traces in human-readable YAML format
     # FlowStyleList is used so that lists are saved to YAML as [...] instead of - ...
     str_ground_actions = [action_to_str(a) for a in ground_actions]
     valid_traces = [FlowStyleList(t) for t in valid_traces]
     invalid_traces = [FlowStyleList(t) for t in invalid_traces]
+    mixed_traces = [FlowStyleList(t) for t in mixed_traces]
 
-    data = {'actions':str_ground_actions,
+    if args.setup_init == 'all_true':
+        str_init_actions = [] # Since we also asume now the init-state is all-true, we do not need to add the setup actions to the trace
+    elif args.setup_init == 'state':
+        str_init_actions = [f"init-s{ind}" for ind in range(len(args.problems))]
+    elif args.setup_init == 'atoms':
+        str_init_actions = ['init-start'] + sorted([f"init-{atom_to_str(atom)}" for atom in setup_init_atoms]) # Order is important!
+
+    if args.setup_goal == 'atoms':
+        str_goal_actions = [f"goal-{atom_to_str(atom)}" for atom in setup_goal_atoms] # Setup_goal_atoms is already sorted
+    elif args.setup_goal == 'none':
+        str_goal_actions = []
+
+    data = {'domain_actions':str_ground_actions,
+            'init_actions':str_init_actions,
+            'goal_actions':str_goal_actions,
+            'valid_traces_problems':valid_traces_problems,
+            'invalid_traces_problems':invalid_traces_problems,
+            'mixed_traces_problems':mixed_traces_problems,
+            'valid_traces_goal_truth_vals':goal_truth_vals_valid_traces,
+            'invalid_traces_goal_truth_vals':goal_truth_vals_invalid_traces,
+            'mixed_traces_goal_truth_vals':goal_truth_vals_mixed_traces,
             'valid_traces':valid_traces,
-            'invalid_traces':invalid_traces}
+            'invalid_traces':invalid_traces,
+            'mixed_traces':mixed_traces,
+            'labels_mixed_traces':labels_mixed_traces}
     
     with open(dataset_path, 'w') as file:
         yaml.dump(data, file, width=float("inf"), default_flow_style=False, sort_keys=False) # default_flow_style=False for human-readable YAML format
@@ -424,24 +683,23 @@ def save_dataset_info(args, dataset_info_path):
     """
     Saves the info of the dataset to a JSON file. This info includes the generation arguments provided in the command line.
     """
-    if args.generation_mode == 'random':
-        dataset_info = {
+    dataset_info = {
             'name':args.name,
             'domain':args.domain.stem,
-            'generation_mode':args.generation_mode,
-            'problems':[problem.stem for problem in args.problems],
+            'setup-init':args.setup_init,
+            'setup-goal':args.setup_goal,
+            'domains_dir':str(args.domains_dir),
+            'problems_dir':str(args.problems_dir),
+            'datasets_dir':str(args.datasets_dir),
+            'partial_grounding':str(args.partial_grounding),
             'valid_traces':args.valid_traces,
             'invalid_traces':args.invalid_traces,
+            'mixed_traces':args.mixed_traces,
+            'mixed_traces_valid_perc':args.mixed_traces_valid_perc,
             'length':args.length,
-            'seed':args.seed
-        }
-    else:
-        dataset_info = {
-            'name':args.name,
-            'domain':args.domain.stem,
-            'generation_mode':args.generation_mode,
-            'problem':args.problems[0].stem
-        }
+            'seed':args.seed,
+            'problems':[problem.stem for problem in args.problems]
+    }
 
     with open(dataset_info_path, 'w') as file:
         json.dump(dataset_info, file, indent=2)
@@ -455,10 +713,47 @@ def parse_domain_and_problems(args):
         parsers.append(parser)
 
     # All problems must have the same objects, including their types, and in the same order -> the (:objects ...) section of the PDDL problems must be identical
-    if not all(parser.object_types == parsers[0].object_types for parser in parsers):
+    if not all((parser.object_types == parsers[0].object_types and parser.object_names == parsers[0].object_names) for parser in parsers):
         raise ValueError("All PDDL problems must have the same objects, i.e., identical (:objects ...) sections.")
     
     return parsers
+
+def get_setup_init_atoms(args, parsers_dataset):
+    """
+    Obtains the set of atoms used for creating the init-<atom> setup actions from the init_atoms_problem provided.
+    Also, ensures that the objects of init_atoms_problem are the same as those of the other problems.
+    """
+    parser_init = Parser()
+    parser_init.parse_domain(args.domain)
+    parser_init.parse_problem(args.init_atoms_problem)
+
+    assert parser_init.object_types == parsers_dataset[0].object_types and parser_init.object_names == parsers_dataset[0].object_names, \
+        "The (:objects ...) section of the init-atoms-problem must be identical to that of the other problems."
+    
+    # Ensure that each atom in parser_init appears at least in one of the dataset problems' init states
+    dataset_init_atoms = set()
+    for parser in parsers_dataset:
+        dataset_init_atoms.update(parser.atoms)
+
+    for atom in parser_init.atoms:
+        if atom not in dataset_init_atoms:
+            raise ValueError(f"Atom {atom} in init-atoms-problem does not appear in the init state of any of the dataset problems.")
+
+    return parser_init.atoms
+
+def get_setup_goal_atoms(args, parsers_dataset):
+    """
+    Obtains the set of atoms used for creating the goal-<atom> setup actions from the goal_atoms_problem provided.
+    Also, ensures that the objects of goal_atoms_problem are the same as those of the other problems.
+    """
+    parser_goal = Parser()
+    parser_goal.parse_domain(args.domain)
+    parser_goal.parse_problem(args.goal_atoms_problem)
+
+    assert parser_goal.object_types == parsers_dataset[0].object_types and parser_goal.object_names == parsers_dataset[0].object_names, \
+        "The (:objects ...) section of the goal-atoms-problem must be identical to that of the other problems."
+    
+    return parser_goal.atoms
 
 def main(args):
     # Obtain dataset name from the command line arguments and check if it already exists
@@ -476,10 +771,24 @@ def main(args):
 
     # Parse PDDL domain and all problems
     parsers = parse_domain_and_problems(args)
-    
-    # Obtain the list of all ground actions in each task
-    # NOTE: every task (among training and testing) must have the same set of ground actions (they must only differ in their initial state atoms)
-    ground_actions = get_ground_actions(parsers)
+
+    # If setup_init is 'atoms', we parse the init_atoms_problem to obtain the set of atoms used for creating the init-<atom> setup actions
+    # We also ensure that the objects of init_atoms_problem are the same as those of the other problems
+    # NOTE: we also check that each atom in init_atoms_problem appears at least in one of the dataset problems' (args.problems) init states. Otherwise, we raise an Exception
+    setup_init_atoms = get_setup_init_atoms(args, parsers) if args.setup_init == 'atoms' else None
+
+    # Same for the goal setup actions, if any
+    # Also, we always use the same order for the setup goal actions
+    setup_goal_atoms = sorted(get_setup_goal_atoms(args, parsers)) if args.setup_goal == 'atoms' else None
+
+    # <Partial grounding>
+    # If --partial-grounding is provided, we select from ground_actions the subset of actions that are applicable in some valid state, i.e., in a state reachable from the initial state of the problems
+    # For that, we execute N traces with M actions each from the init state of each problem provided (--problems), storing as the set of ground actions those applicable in at least one state of the trace
+    # Also, we ensure that the set of ground actions is the same for each problem, raising an exception otherwise
+    if args.partial_grounding:
+        ground_actions = get_partial_grounding(args, num_traces=200, num_actions=2000)
+    else: # We use as ground actions the set of all possible actions with non-repeated parameters and arguments of the correct type
+        ground_actions = get_ground_actions(parsers)
 
     if args.verbose:
         print(f"\n>>> Domain: {args.domain.stem}")
@@ -489,18 +798,15 @@ def main(args):
         print(f"\n>>> Starting {args.generation_mode} trace generation...\n")
    
     # <Random trace generation>
-    if args.generation_mode == 'random': 
-        valid_traces, invalid_traces = generate_random_traces(args, parsers, ground_actions, args.seed)
+    valid_traces, invalid_traces, mixed_traces, valid_traces_problems, invalid_traces_problems, mixed_traces_problems, \
+    goal_truth_vals_valid_traces, goal_truth_vals_invalid_traces, goal_truth_vals_mixed_traces, labels_mixed_traces = generate_random_traces(args, parsers, ground_actions, setup_init_atoms, setup_goal_atoms)
 
-    # <Exhaustive trace generation>
-    else:
-        valid_traces, invalid_traces = generate_exhaustive_traces(args.verbose, parsers[0], ground_actions)
-        
     if args.verbose:
-        print(f"\n>>> Finished generating traces. Num total traces: {len(valid_traces) + len(invalid_traces)}")
+        print(f"\n>>> Finished generating traces. Num total traces: {len(valid_traces) + len(invalid_traces) + len(mixed_traces)}")
 
     # Save the dataset to a YAML file
-    save_dataset(ground_actions, valid_traces, invalid_traces, dataset_path)
+    save_dataset(args, ground_actions, setup_init_atoms, setup_goal_atoms, valid_traces, invalid_traces, mixed_traces, valid_traces_problems, invalid_traces_problems, mixed_traces_problems,
+                 goal_truth_vals_valid_traces, goal_truth_vals_invalid_traces, goal_truth_vals_mixed_traces, labels_mixed_traces, dataset_path)
     # Save dataset info to a JSON file
     save_dataset_info(args, dataset_info_path)
 
@@ -514,7 +820,6 @@ if __name__ == '__main__':
     validate_and_process_args(args)
     
     # Set seed for reproducibility
-    if args.generation_mode == 'random':
-        seed_everything(args.seed)
+    seed_everything(args.seed)
 
     main(args)

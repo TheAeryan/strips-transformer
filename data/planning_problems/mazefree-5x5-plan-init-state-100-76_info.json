@@ -1,0 +1,62 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 20,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p1 p2)",
+        "(move p2 p3)",
+        "(move p3 p4)",
+        "(move p4 p5)",
+        "(move p5 p10)",
+        "(move p10 p15)",
+        "(move p15 p14)",
+        "(move p14 p19)",
+        "(move p19 p18)"
+      ],
+      "search": "bfs",
+      "status": "solved",
+      "wall_time_sec": 0.0003096750006079674
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 9,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p1 p2)",
+        "(move p2 p3)",
+        "(move p3 p4)",
+        "(move p4 p5)",
+        "(move p5 p10)",
+        "(move p10 p15)",
+        "(move p15 p14)",
+        "(move p14 p19)",
+        "(move p19 p18)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.0008405351545661688
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 9,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p1 p2)",
+        "(move p2 p3)",
+        "(move p3 p4)",
+        "(move p4 p5)",
+        "(move p5 p10)",
+        "(move p10 p15)",
+        "(move p15 p14)",
+        "(move p14 p19)",
+        "(move p19 p18)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.00039316294714808464
+    }
+  }
+}

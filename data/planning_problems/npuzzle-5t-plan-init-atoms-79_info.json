@@ -1,0 +1,83 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 452,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move t4 p5 p4)",
+        "(move t2 p2 p5)",
+        "(move t1 p3 p2)",
+        "(move t3 p6 p3)",
+        "(move t2 p5 p6)",
+        "(move t1 p2 p5)",
+        "(move t5 p1 p2)",
+        "(move t4 p4 p1)",
+        "(move t1 p5 p4)",
+        "(move t5 p2 p5)",
+        "(move t3 p3 p2)",
+        "(move t2 p6 p3)",
+        "(move t5 p5 p6)",
+        "(move t1 p4 p5)"
+      ],
+      "search": "bfs",
+      "status": "solved",
+      "wall_time_sec": 0.009722440969198942
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 53,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move t4 p5 p4)",
+        "(move t2 p2 p5)",
+        "(move t5 p1 p2)",
+        "(move t4 p4 p1)",
+        "(move t2 p5 p4)",
+        "(move t3 p6 p5)",
+        "(move t1 p3 p6)",
+        "(move t5 p2 p3)",
+        "(move t3 p5 p2)",
+        "(move t2 p4 p5)",
+        "(move t4 p1 p4)",
+        "(move t3 p2 p1)",
+        "(move t2 p5 p2)",
+        "(move t1 p6 p5)",
+        "(move t5 p3 p6)",
+        "(move t2 p2 p3)",
+        "(move t3 p1 p2)",
+        "(move t4 p4 p1)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.003477661870419979
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 107,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move t4 p5 p4)",
+        "(move t3 p6 p5)",
+        "(move t1 p3 p6)",
+        "(move t2 p2 p3)",
+        "(move t3 p5 p2)",
+        "(move t1 p6 p5)",
+        "(move t2 p3 p6)",
+        "(move t3 p2 p3)",
+        "(move t5 p1 p2)",
+        "(move t4 p4 p1)",
+        "(move t1 p5 p4)",
+        "(move t5 p2 p5)",
+        "(move t3 p3 p2)",
+        "(move t2 p6 p3)",
+        "(move t5 p5 p6)",
+        "(move t1 p4 p5)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.0018375511281192303
+    }
+  }
+}

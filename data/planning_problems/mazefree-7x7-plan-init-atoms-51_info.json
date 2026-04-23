@@ -1,0 +1,86 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 49,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p9 p8)",
+        "(move p8 p15)",
+        "(move p15 p22)",
+        "(move p22 p29)",
+        "(move p29 p36)",
+        "(move p36 p37)",
+        "(move p37 p44)",
+        "(move p44 p45)",
+        "(move p45 p46)",
+        "(move p46 p47)",
+        "(move p47 p40)",
+        "(move p40 p33)",
+        "(move p33 p26)",
+        "(move p26 p25)",
+        "(move p25 p18)",
+        "(move p18 p11)",
+        "(move p11 p12)"
+      ],
+      "search": "bfs",
+      "status": "solved",
+      "wall_time_sec": 0.0008157261181622744
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 21,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p9 p8)",
+        "(move p8 p15)",
+        "(move p15 p22)",
+        "(move p22 p29)",
+        "(move p29 p36)",
+        "(move p36 p37)",
+        "(move p37 p44)",
+        "(move p44 p45)",
+        "(move p45 p46)",
+        "(move p46 p47)",
+        "(move p47 p40)",
+        "(move p40 p33)",
+        "(move p33 p26)",
+        "(move p26 p25)",
+        "(move p25 p18)",
+        "(move p18 p11)",
+        "(move p11 p12)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.001981046050786972
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 22,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p9 p8)",
+        "(move p8 p15)",
+        "(move p15 p22)",
+        "(move p22 p29)",
+        "(move p29 p36)",
+        "(move p36 p37)",
+        "(move p37 p44)",
+        "(move p44 p45)",
+        "(move p45 p46)",
+        "(move p46 p47)",
+        "(move p47 p40)",
+        "(move p40 p33)",
+        "(move p33 p26)",
+        "(move p26 p25)",
+        "(move p25 p18)",
+        "(move p18 p11)",
+        "(move p11 p12)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.001969320001080632
+    }
+  }
+}

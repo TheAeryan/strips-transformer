@@ -1,0 +1,88 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 4505828,
+      "max_nodes": 1000000,
+      "plan": null,
+      "search": "bfs",
+      "status": "out_of_states",
+      "wall_time_sec": 18.76726637966931
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 123,
+      "max_nodes": 1000000,
+      "plan": [
+        "(board c1 p1)",
+        "(sail p1 p4)",
+        "(debark c1 p4)",
+        "(board c2 p4)",
+        "(sail p4 p6)",
+        "(debark c2 p6)",
+        "(board c0 p6)",
+        "(sail p6 p1)",
+        "(debark c0 p1)",
+        "(board c4 p1)",
+        "(sail p1 p5)",
+        "(debark c4 p5)",
+        "(board c5 p5)",
+        "(sail p5 p3)",
+        "(debark c5 p3)",
+        "(sail p3 p1)",
+        "(board c6 p1)",
+        "(sail p1 p0)",
+        "(debark c6 p0)",
+        "(sail p0 p2)",
+        "(board c3 p2)",
+        "(sail p2 p0)",
+        "(debark c3 p0)",
+        "(sail p0 p4)",
+        "(board c7 p4)",
+        "(sail p4 p0)",
+        "(debark c7 p0)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.004995589144527912
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 218,
+      "max_nodes": 1000000,
+      "plan": [
+        "(board c1 p1)",
+        "(sail p1 p4)",
+        "(debark c1 p4)",
+        "(board c2 p4)",
+        "(sail p4 p6)",
+        "(debark c2 p6)",
+        "(board c0 p6)",
+        "(sail p6 p1)",
+        "(debark c0 p1)",
+        "(board c4 p1)",
+        "(sail p1 p5)",
+        "(debark c4 p5)",
+        "(board c5 p5)",
+        "(sail p5 p3)",
+        "(debark c5 p3)",
+        "(sail p3 p1)",
+        "(board c6 p1)",
+        "(sail p1 p0)",
+        "(debark c6 p0)",
+        "(sail p0 p2)",
+        "(board c3 p2)",
+        "(sail p2 p0)",
+        "(debark c3 p0)",
+        "(sail p0 p4)",
+        "(board c7 p4)",
+        "(sail p4 p0)",
+        "(debark c7 p0)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.004542727954685688
+    }
+  }
+}

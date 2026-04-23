@@ -1,5 +1,5 @@
 (define (domain ferry)
-  (:requirements :strips :typing)
+  (:requirements :strips :typing :negative-preconditions)
   (:types
     car
     port)

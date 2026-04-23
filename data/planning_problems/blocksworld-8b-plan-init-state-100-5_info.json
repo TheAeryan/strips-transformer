@@ -1,0 +1,103 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 702836,
+      "max_nodes": 1000000,
+      "plan": [
+        "(unstack b1 b2)",
+        "(put-down b1)",
+        "(unstack b2 b5)",
+        "(stack b2 b6)",
+        "(pick-up b8)",
+        "(stack b8 b2)",
+        "(pick-up b1)",
+        "(stack b1 b8)",
+        "(unstack b5 b4)",
+        "(stack b5 b1)",
+        "(unstack b4 b7)",
+        "(put-down b4)",
+        "(unstack b7 b3)",
+        "(put-down b7)",
+        "(pick-up b3)",
+        "(stack b3 b4)"
+      ],
+      "search": "bfs",
+      "status": "solved",
+      "wall_time_sec": 3.561425399966538
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 260,
+      "max_nodes": 1000000,
+      "plan": [
+        "(unstack b1 b2)",
+        "(stack b1 b8)",
+        "(unstack b2 b5)",
+        "(stack b2 b6)",
+        "(unstack b5 b4)",
+        "(stack b5 b1)",
+        "(unstack b4 b7)",
+        "(put-down b4)",
+        "(unstack b7 b3)",
+        "(put-down b7)",
+        "(pick-up b3)",
+        "(stack b3 b4)",
+        "(unstack b5 b1)",
+        "(put-down b5)",
+        "(unstack b1 b8)",
+        "(put-down b1)",
+        "(pick-up b5)",
+        "(stack b5 b1)",
+        "(pick-up b8)",
+        "(stack b8 b2)",
+        "(unstack b5 b1)",
+        "(put-down b5)",
+        "(pick-up b1)",
+        "(stack b1 b8)",
+        "(pick-up b5)",
+        "(stack b5 b1)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.009482108987867832
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 2854,
+      "max_nodes": 1000000,
+      "plan": [
+        "(unstack b1 b2)",
+        "(stack b1 b8)",
+        "(unstack b2 b5)",
+        "(stack b2 b6)",
+        "(unstack b5 b4)",
+        "(put-down b5)",
+        "(unstack b4 b7)",
+        "(stack b4 b5)",
+        "(unstack b7 b3)",
+        "(put-down b7)",
+        "(pick-up b3)",
+        "(stack b3 b4)",
+        "(unstack b1 b8)",
+        "(put-down b1)",
+        "(pick-up b8)",
+        "(stack b8 b2)",
+        "(pick-up b1)",
+        "(stack b1 b8)",
+        "(unstack b3 b4)",
+        "(put-down b3)",
+        "(unstack b4 b5)",
+        "(put-down b4)",
+        "(pick-up b3)",
+        "(stack b3 b4)",
+        "(pick-up b5)",
+        "(stack b5 b1)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.03091838490217924
+    }
+  }
+}

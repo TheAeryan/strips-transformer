@@ -14,15 +14,12 @@ import errno
 # Thanks to the use of the Path library, we can use both forward and backward slashes in the paths (i.e., they are cross-platform)
 DATASET_EXTENSION = '.yaml'
 
-# We now use command line arguments for these folders
-# DATASETS_DIR = Path('data/datasets')
-# DOMAINS_DIR = Path('data/domains')
-# PROBLEMS_DIR = Path('data/problems')
-# EXPERIMENTS_DIR = Path('experiments')
-
 MODEL_NAME = 'model.yaml' # Name of the file used for storying the model (in YAML format) inside each experiment subfolder
-LEARNED_DOMAIN_NAME = 'learned_domain.pddl' # Name of the file used for storing the domain learned by the transformer (in PDDL format) inside each experiment subfolder
+LEARNED_DOMAIN_NAME = 'learned_domain.pddl' # Name of the file used for storing the propositional domain learned by the transformer (in PDDL format) inside each experiment subfolder
 
+PLANNING_FOLDER_NAME = 'planning' # Name of the subfolder inside each experiment folder where planning results (and state mapping) are stored
+MAPPING_FILE_NAME = 'mapping.pkl' # Name of the file inside PLANNING_FOLDER where the state mapping is stored
+PLANNING_RESULTS_FILE_NAME = 'results.json' # Name of the file inside PLANNING_FOLDER where the summary of planning results is stored
 
 # --- YAML format ---
 

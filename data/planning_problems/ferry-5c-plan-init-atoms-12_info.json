@@ -1,0 +1,89 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 153949,
+      "max_nodes": 1000000,
+      "plan": [
+        "(board c2 p4)",
+        "(sail p4 p0)",
+        "(debark c2 p0)",
+        "(sail p0 p1)",
+        "(board c1 p1)",
+        "(sail p1 p2)",
+        "(debark c1 p2)",
+        "(board c0 p2)",
+        "(sail p2 p0)",
+        "(debark c0 p0)",
+        "(sail p0 p2)",
+        "(board c3 p2)",
+        "(sail p2 p0)",
+        "(debark c3 p0)",
+        "(sail p0 p2)",
+        "(board c4 p2)",
+        "(sail p2 p0)",
+        "(debark c4 p0)"
+      ],
+      "search": "bfs",
+      "status": "solved",
+      "wall_time_sec": 0.5885538482107222
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 60,
+      "max_nodes": 1000000,
+      "plan": [
+        "(board c2 p4)",
+        "(sail p4 p0)",
+        "(debark c2 p0)",
+        "(sail p0 p1)",
+        "(board c1 p1)",
+        "(sail p1 p2)",
+        "(debark c1 p2)",
+        "(board c0 p2)",
+        "(sail p2 p0)",
+        "(debark c0 p0)",
+        "(sail p0 p2)",
+        "(board c3 p2)",
+        "(sail p2 p0)",
+        "(debark c3 p0)",
+        "(sail p0 p2)",
+        "(board c4 p2)",
+        "(sail p2 p0)",
+        "(debark c4 p0)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.0021141970064491034
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 90,
+      "max_nodes": 1000000,
+      "plan": [
+        "(board c2 p4)",
+        "(sail p4 p0)",
+        "(debark c2 p0)",
+        "(sail p0 p1)",
+        "(board c1 p1)",
+        "(sail p1 p2)",
+        "(debark c1 p2)",
+        "(board c0 p2)",
+        "(sail p2 p0)",
+        "(debark c0 p0)",
+        "(sail p0 p2)",
+        "(board c3 p2)",
+        "(sail p2 p0)",
+        "(debark c3 p0)",
+        "(sail p0 p2)",
+        "(board c4 p2)",
+        "(sail p2 p0)",
+        "(debark c4 p0)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.0016943220980465412
+    }
+  }
+}

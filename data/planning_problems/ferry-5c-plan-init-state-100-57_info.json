@@ -1,0 +1,77 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 94026,
+      "max_nodes": 1000000,
+      "plan": [
+        "(board c0 p4)",
+        "(sail p4 p1)",
+        "(debark c0 p1)",
+        "(board c4 p1)",
+        "(sail p1 p4)",
+        "(debark c4 p4)",
+        "(sail p4 p0)",
+        "(board c2 p0)",
+        "(sail p0 p4)",
+        "(debark c2 p4)",
+        "(sail p4 p3)",
+        "(board c1 p3)",
+        "(sail p3 p2)",
+        "(debark c1 p2)"
+      ],
+      "search": "bfs",
+      "status": "solved",
+      "wall_time_sec": 0.35018394608050585
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 44,
+      "max_nodes": 1000000,
+      "plan": [
+        "(board c0 p4)",
+        "(sail p4 p1)",
+        "(debark c0 p1)",
+        "(board c4 p1)",
+        "(sail p1 p4)",
+        "(debark c4 p4)",
+        "(sail p4 p0)",
+        "(board c2 p0)",
+        "(sail p0 p4)",
+        "(debark c2 p4)",
+        "(sail p4 p3)",
+        "(board c1 p3)",
+        "(sail p3 p2)",
+        "(debark c1 p2)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.0018327608704566956
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 65,
+      "max_nodes": 1000000,
+      "plan": [
+        "(board c0 p4)",
+        "(sail p4 p1)",
+        "(debark c0 p1)",
+        "(board c4 p1)",
+        "(sail p1 p4)",
+        "(debark c4 p4)",
+        "(sail p4 p0)",
+        "(board c2 p0)",
+        "(sail p0 p4)",
+        "(debark c2 p4)",
+        "(sail p4 p3)",
+        "(board c1 p3)",
+        "(sail p3 p2)",
+        "(debark c1 p2)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.0012933877296745777
+    }
+  }
+}

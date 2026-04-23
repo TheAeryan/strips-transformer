@@ -3,7 +3,7 @@
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
 (define (domain blocksworld)
-  (:requirements :strips :typing)
+  (:requirements :strips :typing :negative-preconditions)
   (:types block)
   (:predicates (on ?x - block ?y - block)
 	       (ontable ?x - block)

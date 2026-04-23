@@ -1,0 +1,86 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 49,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p5 p6)",
+        "(move p6 p7)",
+        "(move p7 p14)",
+        "(move p14 p21)",
+        "(move p21 p28)",
+        "(move p28 p35)",
+        "(move p35 p34)",
+        "(move p34 p33)",
+        "(move p33 p40)",
+        "(move p40 p47)",
+        "(move p47 p46)",
+        "(move p46 p45)",
+        "(move p45 p44)",
+        "(move p44 p37)",
+        "(move p37 p30)",
+        "(move p30 p31)",
+        "(move p31 p24)"
+      ],
+      "search": "bfs",
+      "status": "solved",
+      "wall_time_sec": 0.000750106992200017
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 22,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p5 p6)",
+        "(move p6 p7)",
+        "(move p7 p14)",
+        "(move p14 p21)",
+        "(move p21 p28)",
+        "(move p28 p35)",
+        "(move p35 p34)",
+        "(move p34 p33)",
+        "(move p33 p40)",
+        "(move p40 p47)",
+        "(move p47 p46)",
+        "(move p46 p45)",
+        "(move p45 p44)",
+        "(move p44 p37)",
+        "(move p37 p30)",
+        "(move p30 p31)",
+        "(move p31 p24)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.0030933208763599396
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 22,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p5 p6)",
+        "(move p6 p7)",
+        "(move p7 p14)",
+        "(move p14 p21)",
+        "(move p21 p28)",
+        "(move p28 p35)",
+        "(move p35 p34)",
+        "(move p34 p33)",
+        "(move p33 p40)",
+        "(move p40 p47)",
+        "(move p47 p46)",
+        "(move p46 p45)",
+        "(move p45 p44)",
+        "(move p44 p37)",
+        "(move p37 p30)",
+        "(move p30 p31)",
+        "(move p31 p24)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.0008744639344513416
+    }
+  }
+}

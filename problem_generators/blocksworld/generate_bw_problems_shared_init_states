@@ -1,0 +1,159 @@
+#! /bin/bash
+# Usage:
+#   ./generate_bw_problems_shared_init_states \
+#       num-ops num-blocks num-problems num-init-states prefix out-dir init-initial-seed goal-initial-seed
+#
+# Example:
+#   ./generate_bw_problems_shared_init_states 4 5 10 2 shared . 5 123
+#
+# Notes:
+# - Init seeds are generated from init-initial-seed with Python random.Random(seed) + randrange(1e9).
+# - Goals use goal-initial-seed (independent stream). No requirement to match old script.
+
+set -euo pipefail
+
+if [ "$#" -ne 8 ]; then
+    echo "Usage: $0 num-ops num-blocks num-problems num-init-states prefix out-dir init-initial-seed goal-initial-seed"
+    exit 1
+fi
+
+OPS="$1"              # Either 3 or 4
+BLOCKS="$2"
+NUM_PROBLEMS="$3"
+NUM_INIT_STATES="$4"  # 1..NUM_PROBLEMS
+PREFIX="$5"
+OUT_DIR="$6"
+INIT_INITIAL_SEED="$7"
+GOAL_INITIAL_SEED="$8"
+
+if [ "${NUM_INIT_STATES}" -lt 1 ] || [ "${NUM_INIT_STATES}" -gt "${NUM_PROBLEMS}" ]; then
+    echo "Error: num-init-states must be in [1, num-problems]. Got ${NUM_INIT_STATES} vs ${NUM_PROBLEMS}."
+    exit 1
+fi
+
+# Get full directory name of the script (https://stackoverflow.com/a/246128).
+SCRIPT_DIR="$( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )"
+
+BS="${SCRIPT_DIR}/bwstates.1/bwstates"
+TR="${SCRIPT_DIR}/${OPS}ops/2pddl/2pddl"
+
+mkdir -p "${OUT_DIR}"
+
+# Track temp files for cleanup
+TMP_FILES=()
+cleanup() {
+    for f in "${TMP_FILES[@]:-}"; do
+        rm -f "$f" 2>/dev/null || true
+    done
+}
+trap cleanup EXIT
+
+# ----------------------------
+# Init seeds: EXACT same method as original, but seeded with INIT_INITIAL_SEED
+# ----------------------------
+mapfile -t SEEDS < <(
+python - "$INIT_INITIAL_SEED" "$NUM_PROBLEMS" << 'EOF'
+import random
+import sys
+
+initial_seed = int(sys.argv[1])
+n = int(sys.argv[2])
+
+rng = random.Random(initial_seed)
+for _ in range(n):
+    print(rng.randrange(1_000_000_000))
+EOF
+)
+
+# ----------------------------
+# Goal seeds: deterministic, distinct, seeded with GOAL_INITIAL_SEED
+# ----------------------------
+mapfile -t GOAL_SEEDS < <(
+python - "$GOAL_INITIAL_SEED" "$NUM_PROBLEMS" << 'EOF'
+import random
+import sys
+
+initial_seed = int(sys.argv[1])
+n = int(sys.argv[2])
+
+rng = random.Random(initial_seed)
+used = set()
+out = []
+while len(out) < n:
+    s = rng.randrange(1_000_000_000)
+    if s in used:
+        continue
+    used.add(s)
+    out.append(s)
+
+for s in out:
+    print(s)
+EOF
+)
+
+# ----------------------------
+# Pre-generate init-state files for each group
+# Group g uses SEEDS[g], so:
+# - if num-init-states == num-problems => problem i uses SEEDS[i-1] (matches old script init states)
+# - if num-init-states == 2 => group1 uses SEEDS[0], group2 uses SEEDS[1], etc.
+# ----------------------------
+GROUP_STARTS=()
+GROUP_SIZES=()
+INIT_STATE_FILES=()
+
+base=$((NUM_PROBLEMS / NUM_INIT_STATES))
+rem=$((NUM_PROBLEMS % NUM_INIT_STATES))
+
+start=0
+for ((g=0; g<NUM_INIT_STATES; g++)); do
+    size=$base
+    if (( g < rem )); then
+        size=$((size + 1))
+    fi
+
+    init_seed="${SEEDS[$g]}"
+
+    init_file="$(mktemp)"
+    TMP_FILES+=("$init_file")
+
+    # Keep only the 2 lines needed for 2pddl: header + state vector line
+    "${BS}" -s 1 -n "${BLOCKS}" -r "${init_seed}" | sed -n '1,2p' > "${init_file}"
+
+    GROUP_STARTS+=("$start")
+    GROUP_SIZES+=("$size")
+    INIT_STATE_FILES+=("$init_file")
+
+    start=$((start + size))
+done
+
+# ----------------------------
+# Generate problems
+# ----------------------------
+g=0
+group_end=$(( GROUP_STARTS[0] + GROUP_SIZES[0] ))
+
+for i in $(seq 1 "${NUM_PROBLEMS}"); do
+    idx=$((i - 1))
+
+    while (( idx >= group_end )); do
+        g=$((g + 1))
+        group_end=$(( GROUP_STARTS[g] + GROUP_SIZES[g] ))
+    done
+
+    init_file="${INIT_STATE_FILES[$g]}"
+    init_seed_for_info="${SEEDS[$g]}"
+    goal_seed="${GOAL_SEEDS[$idx]}"
+
+    echo "Problem ${i}: init-seed=${init_seed_for_info} (group $((g+1))/${NUM_INIT_STATES}), goal-seed=${goal_seed}"
+
+    goal_file="$(mktemp)"
+    states_file="$(mktemp)"
+    TMP_FILES+=("$goal_file" "$states_file")
+
+    "${BS}" -s 1 -n "${BLOCKS}" -r "${goal_seed}" | sed -n '1,2p' > "${goal_file}"
+
+    # Build the 4-line file expected by 2pddl
+    cat "${init_file}" "${goal_file}" > "${states_file}"
+
+    "${TR}" -d "${states_file}" -n "${BLOCKS}" > "${OUT_DIR}/${PREFIX}-${i}.pddl"
+done

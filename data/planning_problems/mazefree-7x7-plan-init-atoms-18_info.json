@@ -1,0 +1,86 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 49,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p14 p13)",
+        "(move p13 p6)",
+        "(move p6 p5)",
+        "(move p5 p4)",
+        "(move p4 p3)",
+        "(move p3 p10)",
+        "(move p10 p17)",
+        "(move p17 p24)",
+        "(move p24 p25)",
+        "(move p25 p32)",
+        "(move p32 p39)",
+        "(move p39 p46)",
+        "(move p46 p47)",
+        "(move p47 p48)",
+        "(move p48 p49)",
+        "(move p49 p42)",
+        "(move p42 p35)"
+      ],
+      "search": "bfs",
+      "status": "solved",
+      "wall_time_sec": 0.0007809540256857872
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 21,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p14 p13)",
+        "(move p13 p6)",
+        "(move p6 p5)",
+        "(move p5 p4)",
+        "(move p4 p3)",
+        "(move p3 p10)",
+        "(move p10 p17)",
+        "(move p17 p24)",
+        "(move p24 p25)",
+        "(move p25 p32)",
+        "(move p32 p39)",
+        "(move p39 p46)",
+        "(move p46 p47)",
+        "(move p47 p48)",
+        "(move p48 p49)",
+        "(move p49 p42)",
+        "(move p42 p35)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.0019225010182708502
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 22,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p14 p13)",
+        "(move p13 p6)",
+        "(move p6 p5)",
+        "(move p5 p4)",
+        "(move p4 p3)",
+        "(move p3 p10)",
+        "(move p10 p17)",
+        "(move p17 p24)",
+        "(move p24 p25)",
+        "(move p25 p32)",
+        "(move p32 p39)",
+        "(move p39 p46)",
+        "(move p46 p47)",
+        "(move p47 p48)",
+        "(move p48 p49)",
+        "(move p49 p42)",
+        "(move p42 p35)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.0008582440204918385
+    }
+  }
+}

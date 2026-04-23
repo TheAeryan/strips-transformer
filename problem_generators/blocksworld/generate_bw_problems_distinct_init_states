@@ -1,0 +1,56 @@
+#! /bin/bash
+
+# NOTE: we use a different initial state for each problem, i.e., the seed used for each problem is used to produce
+#       both the initial state and goal
+#       In order to produce problems that share their init states but have different goals, use generate_bw_problems_shared_init_states
+# Usage example for bw 5b: ./generate_bw_problems 4 5 10 blocksworld-5b-train data/dataset_problems 1
+
+set -euo pipefail
+
+if [ "$#" -ne 6 ]; then
+    echo "Usage: $0 num-ops num-blocks num-problems prefix out-dir initial-seed"
+    exit 1
+fi
+
+OPS="$1"            # Either 3 or 4
+BLOCKS="$2"
+NUM_PROBLEMS="$3"
+PREFIX="$4"
+OUT_DIR="$5"
+INITIAL_SEED="$6"
+
+# Get full directory name of the script (https://stackoverflow.com/a/246128).
+SCRIPT_DIR="$( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )"
+
+BS="${SCRIPT_DIR}/bwstates.1/bwstates"
+TR="${SCRIPT_DIR}/${OPS}ops/2pddl/2pddl"
+
+mkdir -p "${OUT_DIR}"
+
+# Pre-generate deterministic seeds using Python's RNG, seeded with INITIAL_SEED
+mapfile -t SEEDS < <(
+python - "$INITIAL_SEED" "$NUM_PROBLEMS" << 'EOF'
+import random
+import sys
+
+initial_seed = int(sys.argv[1])
+n = int(sys.argv[2])
+
+rng = random.Random(initial_seed)
+for _ in range(n):
+    # Use a large range for seeds
+    print(rng.randrange(1_000_000_000))
+EOF
+)
+
+# Generate problems
+for i in $(seq 1 "${NUM_PROBLEMS}"); do
+    SEED="${SEEDS[$((i-1))]}"
+
+    echo "Seed ${SEED} for problem ${i}"
+
+    STATES_FILE="$(mktemp)"
+    "${BS}" -s 2 -n "${BLOCKS}" -r "${SEED}" > "${STATES_FILE}"
+    "${TR}" -d "${STATES_FILE}" -n "${BLOCKS}" > "${OUT_DIR}/${PREFIX}-${i}.pddl"
+    rm -f "${STATES_FILE}"
+done

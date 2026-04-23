@@ -1,0 +1,86 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 4706891,
+      "max_nodes": 1000000,
+      "plan": null,
+      "search": "bfs",
+      "status": "out_of_states",
+      "wall_time_sec": 19.910496290773153
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 119,
+      "max_nodes": 1000000,
+      "plan": [
+        "(sail p0 p1)",
+        "(board c4 p1)",
+        "(sail p1 p3)",
+        "(debark c4 p3)",
+        "(board c3 p3)",
+        "(sail p3 p2)",
+        "(debark c3 p2)",
+        "(board c0 p2)",
+        "(sail p2 p5)",
+        "(debark c0 p5)",
+        "(sail p5 p1)",
+        "(board c6 p1)",
+        "(sail p1 p0)",
+        "(debark c6 p0)",
+        "(sail p0 p1)",
+        "(board c7 p1)",
+        "(sail p1 p2)",
+        "(debark c7 p2)",
+        "(sail p2 p3)",
+        "(board c5 p3)",
+        "(sail p3 p0)",
+        "(debark c5 p0)",
+        "(sail p0 p6)",
+        "(board c2 p6)",
+        "(sail p6 p3)",
+        "(debark c2 p3)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.0049730464816093445
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 230,
+      "max_nodes": 1000000,
+      "plan": [
+        "(sail p0 p1)",
+        "(board c4 p1)",
+        "(sail p1 p3)",
+        "(debark c4 p3)",
+        "(board c3 p3)",
+        "(sail p3 p2)",
+        "(debark c3 p2)",
+        "(board c0 p2)",
+        "(sail p2 p5)",
+        "(debark c0 p5)",
+        "(sail p5 p1)",
+        "(board c6 p1)",
+        "(sail p1 p0)",
+        "(debark c6 p0)",
+        "(sail p0 p1)",
+        "(board c7 p1)",
+        "(sail p1 p2)",
+        "(debark c7 p2)",
+        "(sail p2 p3)",
+        "(board c5 p3)",
+        "(sail p3 p0)",
+        "(debark c5 p0)",
+        "(sail p0 p6)",
+        "(board c2 p6)",
+        "(sail p6 p3)",
+        "(debark c2 p3)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.0036826590076088905
+    }
+  }
+}

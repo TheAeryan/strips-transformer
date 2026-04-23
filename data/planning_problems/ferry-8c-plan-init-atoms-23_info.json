@@ -1,0 +1,92 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 4705860,
+      "max_nodes": 1000000,
+      "plan": null,
+      "search": "bfs",
+      "status": "out_of_states",
+      "wall_time_sec": 19.362545588985085
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 135,
+      "max_nodes": 1000000,
+      "plan": [
+        "(sail p0 p1)",
+        "(board c1 p1)",
+        "(sail p1 p5)",
+        "(debark c1 p5)",
+        "(board c5 p5)",
+        "(sail p5 p0)",
+        "(debark c5 p0)",
+        "(sail p0 p1)",
+        "(board c4 p1)",
+        "(sail p1 p0)",
+        "(debark c4 p0)",
+        "(sail p0 p2)",
+        "(board c0 p2)",
+        "(sail p2 p4)",
+        "(debark c0 p4)",
+        "(sail p4 p3)",
+        "(board c3 p3)",
+        "(sail p3 p6)",
+        "(debark c3 p6)",
+        "(board c2 p6)",
+        "(sail p6 p1)",
+        "(debark c2 p1)",
+        "(sail p1 p3)",
+        "(board c7 p3)",
+        "(sail p3 p6)",
+        "(debark c7 p6)",
+        "(board c6 p6)",
+        "(sail p6 p3)",
+        "(debark c6 p3)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.005680004134774208
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 307,
+      "max_nodes": 1000000,
+      "plan": [
+        "(sail p0 p1)",
+        "(board c1 p1)",
+        "(sail p1 p5)",
+        "(debark c1 p5)",
+        "(board c5 p5)",
+        "(sail p5 p0)",
+        "(debark c5 p0)",
+        "(sail p0 p1)",
+        "(board c4 p1)",
+        "(sail p1 p0)",
+        "(debark c4 p0)",
+        "(sail p0 p2)",
+        "(board c0 p2)",
+        "(sail p2 p4)",
+        "(debark c0 p4)",
+        "(sail p4 p3)",
+        "(board c3 p3)",
+        "(sail p3 p6)",
+        "(debark c3 p6)",
+        "(board c2 p6)",
+        "(sail p6 p1)",
+        "(debark c2 p1)",
+        "(sail p1 p3)",
+        "(board c7 p3)",
+        "(sail p3 p6)",
+        "(debark c7 p6)",
+        "(board c6 p6)",
+        "(sail p6 p3)",
+        "(debark c6 p3)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.00470530241727829
+    }
+  }
+}

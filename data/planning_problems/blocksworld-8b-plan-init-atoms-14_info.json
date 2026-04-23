@@ -1,0 +1,91 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 68693,
+      "max_nodes": 1000000,
+      "plan": [
+        "(unstack b8 b3)",
+        "(put-down b8)",
+        "(unstack b3 b4)",
+        "(put-down b3)",
+        "(unstack b4 b5)",
+        "(stack b4 b3)",
+        "(unstack b5 b7)",
+        "(put-down b5)",
+        "(unstack b7 b1)",
+        "(put-down b7)",
+        "(pick-up b8)",
+        "(stack b8 b7)",
+        "(unstack b1 b6)",
+        "(stack b1 b8)",
+        "(pick-up b5)",
+        "(stack b5 b1)"
+      ],
+      "search": "bfs",
+      "status": "solved",
+      "wall_time_sec": 0.3319667289033532
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 76,
+      "max_nodes": 1000000,
+      "plan": [
+        "(unstack b8 b3)",
+        "(put-down b8)",
+        "(unstack b3 b4)",
+        "(put-down b3)",
+        "(unstack b4 b5)",
+        "(stack b4 b3)",
+        "(unstack b5 b7)",
+        "(put-down b5)",
+        "(unstack b7 b1)",
+        "(put-down b7)",
+        "(pick-up b5)",
+        "(stack b5 b1)",
+        "(pick-up b8)",
+        "(stack b8 b7)",
+        "(unstack b5 b1)",
+        "(put-down b5)",
+        "(unstack b1 b6)",
+        "(stack b1 b8)",
+        "(pick-up b5)",
+        "(stack b5 b1)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.0043618648778647184
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 155,
+      "max_nodes": 1000000,
+      "plan": [
+        "(unstack b8 b3)",
+        "(put-down b8)",
+        "(unstack b3 b4)",
+        "(put-down b3)",
+        "(unstack b4 b5)",
+        "(stack b4 b3)",
+        "(unstack b5 b7)",
+        "(put-down b5)",
+        "(unstack b7 b1)",
+        "(put-down b7)",
+        "(pick-up b5)",
+        "(stack b5 b1)",
+        "(pick-up b8)",
+        "(stack b8 b7)",
+        "(unstack b5 b1)",
+        "(put-down b5)",
+        "(unstack b1 b6)",
+        "(stack b1 b8)",
+        "(pick-up b5)",
+        "(stack b5 b1)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.0022351520601660013
+    }
+  }
+}

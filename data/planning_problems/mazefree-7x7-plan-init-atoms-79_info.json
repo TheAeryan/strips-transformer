@@ -1,0 +1,89 @@
+{
+  "bfs": {
+    "1000000": {
+      "generated_states": 45,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p25 p32)",
+        "(move p32 p33)",
+        "(move p33 p34)",
+        "(move p34 p35)",
+        "(move p35 p28)",
+        "(move p28 p21)",
+        "(move p21 p14)",
+        "(move p14 p7)",
+        "(move p7 p6)",
+        "(move p6 p5)",
+        "(move p5 p4)",
+        "(move p4 p3)",
+        "(move p3 p2)",
+        "(move p2 p1)",
+        "(move p1 p8)",
+        "(move p8 p15)",
+        "(move p15 p22)",
+        "(move p22 p29)"
+      ],
+      "search": "bfs",
+      "status": "solved",
+      "wall_time_sec": 0.0007788119837641716
+    }
+  },
+  "gbfs_ff": {
+    "1000000": {
+      "generated_states": 22,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p25 p32)",
+        "(move p32 p33)",
+        "(move p33 p34)",
+        "(move p34 p35)",
+        "(move p35 p28)",
+        "(move p28 p21)",
+        "(move p21 p14)",
+        "(move p14 p7)",
+        "(move p7 p6)",
+        "(move p6 p5)",
+        "(move p5 p4)",
+        "(move p4 p3)",
+        "(move p3 p2)",
+        "(move p2 p1)",
+        "(move p1 p8)",
+        "(move p8 p15)",
+        "(move p15 p22)",
+        "(move p22 p29)"
+      ],
+      "search": "gbfs_ff",
+      "status": "solved",
+      "wall_time_sec": 0.002030199160799384
+    }
+  },
+  "gbfs_goalcount": {
+    "1000000": {
+      "generated_states": 22,
+      "max_nodes": 1000000,
+      "plan": [
+        "(move p25 p32)",
+        "(move p32 p33)",
+        "(move p33 p34)",
+        "(move p34 p35)",
+        "(move p35 p28)",
+        "(move p28 p21)",
+        "(move p21 p14)",
+        "(move p14 p7)",
+        "(move p7 p6)",
+        "(move p6 p5)",
+        "(move p5 p4)",
+        "(move p4 p3)",
+        "(move p3 p2)",
+        "(move p2 p1)",
+        "(move p1 p8)",
+        "(move p8 p15)",
+        "(move p15 p22)",
+        "(move p22 p29)"
+      ],
+      "search": "gbfs_goalcount",
+      "status": "solved",
+      "wall_time_sec": 0.0008073530625551939
+    }
+  }
+}
